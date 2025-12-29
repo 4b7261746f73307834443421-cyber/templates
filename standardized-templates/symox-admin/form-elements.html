@@ -1,0 +1,1605 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Basic Elements | Symox - Admin &amp; Dashboard Template</title>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Premium Multipurpose Admin &amp; Dashboard Template" name="description"/>
+<meta content="Themesbrand" name="author">
+<!-- App favicon -->
+<link href="assets/images/favicon.ico" rel="shortcut icon"/>
+<!-- Bootstrap Css -->
+<link href="assets/css/bootstrap.min.css" id="bootstrap-style" rel="stylesheet" type="text/css"/>
+<!-- Icons Css -->
+<link href="assets/css/icons.min.css" rel="stylesheet" type="text/css">
+<!-- App Css-->
+<link href="assets/css/app.min.css" id="app-style" rel="stylesheet" type="text/css"/>
+</link></meta><style id="oxsasa-variables">
+/* Oxsasa Theme Variables - Customizable via config.json */
+:root {
+  /* Primary Colors */
+  --oxsasa-primary: #007bff;
+  --oxsasa-primary-dark: #0056b3;
+  --oxsasa-primary-light: #66b3ff;
+  
+  /* Secondary Colors */
+  --oxsasa-secondary: #6c757d;
+  --oxsasa-secondary-dark: #545b62;
+  --oxsasa-secondary-light: #adb5bd;
+  
+  /* Accent Colors */
+  --oxsasa-accent: #28a745;
+  --oxsasa-warning: #ffc107;
+  --oxsasa-danger: #dc3545;
+  --oxsasa-info: #17a2b8;
+  
+  /* Background Colors */
+  --oxsasa-bg-primary: #ffffff;
+  --oxsasa-bg-secondary: #f8f9fa;
+  --oxsasa-bg-dark: #343a40;
+  
+  /* Text Colors */
+  --oxsasa-text-primary: #212529;
+  --oxsasa-text-secondary: #6c757d;
+  --oxsasa-text-light: #ffffff;
+  --oxsasa-text-muted: #adb5bd;
+  
+  /* Typography */
+  --oxsasa-font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --oxsasa-font-secondary: 'Playfair Display', Georgia, serif;
+  --oxsasa-font-mono: 'Fira Code', 'Courier New', monospace;
+  
+  /* Spacing */
+  --oxsasa-spacing-xs: 0.25rem;
+  --oxsasa-spacing-sm: 0.5rem;
+  --oxsasa-spacing-md: 1rem;
+  --oxsasa-spacing-lg: 1.5rem;
+  --oxsasa-spacing-xl: 3rem;
+  
+  /* Border Radius */
+  --oxsasa-radius-sm: 0.25rem;
+  --oxsasa-radius-md: 0.5rem;
+  --oxsasa-radius-lg: 1rem;
+  --oxsasa-radius-full: 9999px;
+  
+  /* Shadows */
+  --oxsasa-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --oxsasa-shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --oxsasa-shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  
+  /* Transitions */
+  --oxsasa-transition-fast: 150ms ease;
+  --oxsasa-transition-normal: 300ms ease;
+  --oxsasa-transition-slow: 500ms ease;
+}
+
+/* Oxsasa Footer Branding */
+.oxsasa-footer-branding {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: var(--oxsasa-text-secondary);
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  margin-top: 1rem;
+}
+
+.oxsasa-footer-branding a {
+  color: var(--oxsasa-primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.oxsasa-footer-branding a:hover {
+  text-decoration: underline;
+}
+</style></head>
+<body data-layout="horizontal" data-topbar="dark">
+<!-- Begin page -->
+<div id="layout-wrapper">
+<header class="isvertical-topbar" id="page-topbar">
+<div class="navbar-header">
+<div class="d-flex">
+<!-- LOGO -->
+<div class="navbar-brand-box">
+<a class="logo logo-dark" href="index.html">
+<span class="logo-sm">
+<img alt="" height="22" src="assets/images/logo-sm.svg"/>
+</span>
+<span class="logo-lg">
+<img alt="" height="22" src="assets/images/logo-sm.svg"/> <span class="logo-txt">Symox</span>
+</span>
+</a>
+<a class="logo logo-light" href="index.html">
+<span class="logo-sm">
+<img alt="" height="22" src="assets/images/logo-sm.svg"/>
+</span>
+<span class="logo-lg">
+<img alt="" height="22" src="assets/images/logo-sm.svg"/> <span class="logo-txt">Symox</span>
+</span>
+</a>
+</div>
+<button class="btn btn-sm px-3 font-size-16 header-item vertical-menu-btn" type="button">
+<i class="fa fa-fw fa-bars"></i>
+</button>
+<!-- Search -->
+<form class="app-search d-none d-lg-block">
+<div class="position-relative">
+<input class="form-control" placeholder="Search..." type="text"/>
+<span class="bx bx-search"></span>
+</div>
+</form>
+</div>
+<div class="d-flex">
+<div class="dropdown d-inline-block d-lg-none">
+<button aria-expanded="false" aria-haspopup="true" class="btn header-item" data-bs-toggle="dropdown" type="button">
+<i class="icon-sm" data-feather="search"></i>
+</button>
+<div class="dropdown-menu dropdown-menu-lg dropdown-menu-end p-0">
+<form class="p-2">
+<div class="search-box">
+<div class="position-relative">
+<input class="form-control rounded bg-light border-0" placeholder="Search..." type="text"/>
+<i class="mdi mdi-magnify search-icon"></i>
+</div>
+</div>
+</form>
+</div>
+</div>
+<div class="dropdown d-inline-block language-switch">
+<button aria-expanded="false" aria-haspopup="true" class="btn header-item" data-bs-toggle="dropdown" type="button">
+<img alt="Header Language" class="header-lang-img" height="16" src="assets/images/flags/us.jpg"/>
+</button>
+<div class="dropdown-menu dropdown-menu-end">
+<!-- item-->
+<a class="dropdown-item notify-item language" data-lang="eng" href="javascript:void(0);">
+<img alt="user-image" class="me-1" height="12" src="assets/images/flags/us.jpg"/> <span class="align-middle">English</span>
+</a>
+<!-- item-->
+<a class="dropdown-item notify-item language" data-lang="sp" href="javascript:void(0);">
+<img alt="user-image" class="me-1" height="12" src="assets/images/flags/spain.jpg"/> <span class="align-middle">Spanish</span>
+</a>
+<!-- item-->
+<a class="dropdown-item notify-item language" data-lang="gr" href="javascript:void(0);">
+<img alt="user-image" class="me-1" height="12" src="assets/images/flags/germany.jpg"/> <span class="align-middle">German</span>
+</a>
+<!-- item-->
+<a class="dropdown-item notify-item language" data-lang="it" href="javascript:void(0);">
+<img alt="user-image" class="me-1" height="12" src="assets/images/flags/italy.jpg"/> <span class="align-middle">Italian</span>
+</a>
+<!-- item-->
+<a class="dropdown-item notify-item language" data-lang="ru" href="javascript:void(0);">
+<img alt="user-image" class="me-1" height="12" src="assets/images/flags/russia.jpg"/> <span class="align-middle">Russian</span>
+</a>
+</div>
+</div>
+<div class="dropdown d-inline-block">
+<button aria-expanded="false" aria-haspopup="true" class="btn header-item noti-icon" data-bs-toggle="dropdown" id="page-header-notifications-dropdown" type="button">
+<i class="icon-sm" data-feather="bell"></i>
+<span class="noti-dot bg-danger rounded-pill">3</span>
+</button>
+<div aria-labelledby="page-header-notifications-dropdown" class="dropdown-menu dropdown-menu-lg dropdown-menu-end p-0">
+<div class="p-3">
+<div class="row align-items-center">
+<div class="col">
+<h5 class="m-0 font-size-15"> Notifications </h5>
+</div>
+<div class="col-auto">
+<a class="small" href="#!"> Mark all as read</a>
+</div>
+</div>
+</div>
+<div data-simplebar="" style="max-height: 250px;">
+<h6 class="dropdown-header bg-light">New</h6>
+<a class="text-reset notification-item" href="">
+<div class="d-flex border-bottom align-items-start">
+<div class="flex-shrink-0">
+<img alt="user-pic" class="me-3 rounded-circle avatar-sm" src="assets/images/users/avatar-3.jpg"/>
+</div>
+<div class="flex-grow-1">
+<h6 class="mb-1">Justin Verduzco</h6>
+<div class="text-muted">
+<p class="mb-1 font-size-13">Your task changed an issue from "In Progress" to <span class="badge text-success bg-success-subtle">Review</span></p>
+<p class="mb-0 font-size-10 text-uppercase fw-bold"><i class="mdi mdi-clock-outline"></i> 1 hour ago</p>
+</div>
+</div>
+</div>
+</a>
+<a class="text-reset notification-item" href="">
+<div class="d-flex border-bottom align-items-start">
+<div class="flex-shrink-0">
+<div class="avatar-sm me-3">
+<span class="avatar-title bg-primary rounded-circle font-size-16">
+<i class="bx bx-shopping-bag"></i>
+</span>
+</div>
+</div>
+<div class="flex-grow-1">
+<h6 class="mb-1">New order has been placed</h6>
+<div class="text-muted">
+<p class="mb-1 font-size-13">Open the order confirmation or shipment confirmation.</p>
+<p class="mb-0 font-size-10 text-uppercase fw-bold"><i class="mdi mdi-clock-outline"></i> 5 hours ago</p>
+</div>
+</div>
+</div>
+</a>
+<h6 class="dropdown-header bg-light">Earlier</h6>
+<a class="text-reset notification-item" href="">
+<div class="d-flex border-bottom align-items-start">
+<div class="flex-shrink-0">
+<div class="avatar-sm me-3">
+<span class="avatar-title bg-success-subtle text-success rounded-circle font-size-16">
+<i class="bx bx-cart"></i>
+</span>
+</div>
+</div>
+<div class="flex-grow-1">
+<h6 class="mb-1">Your item is shipped</h6>
+<div class="text-muted">
+<p class="mb-1 font-size-13">Here is somthing that you might light like to know.</p>
+<p class="mb-0 font-size-10 text-uppercase fw-bold"><i class="mdi mdi-clock-outline"></i> 1 day ago</p>
+</div>
+</div>
+</div>
+</a>
+<a class="text-reset notification-item" href="">
+<div class="d-flex border-bottom align-items-start">
+<div class="flex-shrink-0">
+<img alt="user-pic" class="me-3 rounded-circle avatar-sm" src="assets/images/users/avatar-4.jpg"/>
+</div>
+<div class="flex-grow-1">
+<h6 class="mb-1">Salena Layfield</h6>
+<div class="text-muted">
+<p class="mb-1 font-size-13">Yay ! Everything worked!</p>
+<p class="mb-0 font-size-10 text-uppercase fw-bold"><i class="mdi mdi-clock-outline"></i> 3 days ago</p>
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="p-2 border-top d-grid">
+<a class="btn btn-sm btn-link font-size-14 btn-block text-center" href="javascript:void(0)">
+<i class="uil-arrow-circle-right me-1"></i> <span>View More..</span>
+</a>
+</div>
+</div>
+</div>
+<div class="dropdown d-none d-sm-inline-block">
+<button class="btn header-item light-dark" id="mode-setting-btn" type="button">
+<i class="icon-sm layout-mode-dark" data-feather="moon"></i>
+<i class="icon-sm layout-mode-light" data-feather="sun"></i>
+</button>
+</div>
+<div class="dropdown d-inline-block">
+<button aria-expanded="false" aria-haspopup="true" class="btn header-item user text-start d-flex align-items-center" data-bs-toggle="dropdown" id="page-header-user-dropdown" type="button">
+<img alt="Header Avatar" class="rounded-circle header-profile-user" src="assets/images/users/avatar-1.jpg"/>
+</button>
+<div class="dropdown-menu dropdown-menu-end pt-0">
+<a class="dropdown-item" href="contacts-profile.html"><i class="bx bx-user-circle text-muted font-size-18 align-middle me-1"></i> <span class="align-middle">My Account</span></a>
+<a class="dropdown-item" href="apps-chat.html"><i class="bx bx-chat text-muted font-size-18 align-middle me-1"></i> <span class="align-middle">Chat</span></a>
+<a class="dropdown-item" href="pages-faqs.html"><i class="bx bx-buoy text-muted font-size-18 align-middle me-1"></i> <span class="align-middle">Support</span></a>
+<div class="dropdown-divider"></div>
+<a class="dropdown-item" href="auth-lock-screen.html"><i class="bx bx-lock text-muted font-size-18 align-middle me-1"></i> <span class="align-middle">Lock screen</span></a>
+<a class="dropdown-item" href="auth-logout.html"><i class="bx bx-log-out text-muted font-size-18 align-middle me-1"></i> <span class="align-middle">Logout</span></a>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- ========== Left Sidebar Start ========== -->
+<div class="vertical-menu">
+<!-- LOGO -->
+<div class="navbar-brand-box">
+<a class="logo logo-dark" href="index.html">
+<span class="logo-sm">
+<img alt="" height="22" src="assets/images/logo-sm.svg"/>
+</span>
+<span class="logo-lg">
+<img alt="" height="22" src="assets/images/logo-sm.svg"/> <span class="logo-txt">Symox</span>
+</span>
+</a>
+<a class="logo logo-light" href="index.html">
+<span class="logo-lg">
+<img alt="" height="22" src="assets/images/logo-sm.svg"/> <span class="logo-txt">Symox</span>
+</span>
+<span class="logo-sm">
+<img alt="" height="22" src="assets/images/logo-sm.svg"/>
+</span>
+</a>
+</div>
+<button class="btn btn-sm px-3 font-size-16 header-item vertical-menu-btn" type="button">
+<i class="fa fa-fw fa-bars"></i>
+</button>
+<div class="sidebar-menu-scroll" data-simplebar="">
+<!--- Sidemenu -->
+<div id="sidebar-menu">
+<!-- Left Menu Start -->
+<ul class="metismenu list-unstyled" id="side-menu">
+<li class="menu-title" data-key="t-menu">Menu</li>
+<li>
+<a href="index.html">
+<i class="bx bx-tachometer icon nav-icon"></i>
+<span class="menu-item" data-key="t-dashboards">Dashboard</span>
+<span class="badge rounded-pill bg-success">5+</span>
+</a>
+</li>
+<li class="menu-title" data-key="t-applications">Applications</li>
+<li>
+<a href="apps-calendar.html">
+<i class="bx bx-calendar icon nav-icon"></i>
+<span class="menu-item" data-key="t-calendar">Calendar</span>
+</a>
+</li>
+<li>
+<a href="apps-chat.html">
+<i class="bx bx-chat icon nav-icon"></i>
+<span class="menu-item" data-key="t-chat">Chat</span>
+<span class="badge rounded-pill bg-danger" data-key="t-hot">Hot</span>
+</a>
+</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bx-envelope icon nav-icon"></i>
+<span class="menu-item" data-key="t-email">Email</span>
+</a>
+<ul aria-expanded="false" class="sub-menu">
+<li><a data-key="t-inbox" href="email-inbox.html">Inbox</a></li>
+<li><a data-key="t-read-email" href="email-read.html">Read Email</a></li>
+</ul>
+</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bx-store icon nav-icon"></i>
+<span class="menu-item" data-key="t-ecommerce">Ecommerce</span>
+</a>
+<ul aria-expanded="false" class="sub-menu">
+<li><a data-key="t-products" href="ecommerce-products.html">Products</a></li>
+<li><a data-key="t-product-detail" href="ecommerce-product-detail.html">Product Detail</a></li>
+<li><a data-key="t-orders" href="ecommerce-orders.html">Orders</a></li>
+<li><a data-key="t-customers" href="ecommerce-customers.html">Customers</a></li>
+<li><a data-key="t-cart" href="ecommerce-cart.html">Cart</a></li>
+<li><a data-key="t-checkout" href="ecommerce-checkout.html">Checkout</a></li>
+<li><a data-key="t-shops" href="ecommerce-shops.html">Shops</a></li>
+<li><a data-key="t-add-product" href="ecommerce-add-product.html">Add Product</a></li>
+</ul>
+</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bx-receipt icon nav-icon"></i>
+<span class="menu-item" data-key="t-invoices">Invoices</span>
+</a>
+<ul aria-expanded="false" class="sub-menu">
+<li><a data-key="t-invoice-list" href="invoices-list.html">Invoice List</a></li>
+<li><a data-key="t-invoice-detail" href="invoices-detail.html">Invoice Detail</a></li>
+</ul>
+</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bxs-user-detail icon nav-icon"></i>
+<span class="menu-item" data-key="t-contacts">Contacts</span>
+</a>
+<ul aria-expanded="false" class="sub-menu">
+<li><a data-key="t-user-grid" href="contacts-grid.html">User Grid</a></li>
+<li><a data-key="t-user-list" href="contacts-list.html">User List</a></li>
+<li><a data-key="t-user-profile" href="contacts-profile.html">User Profile</a></li>
+</ul>
+</li>
+<li class="menu-title" data-key="t-pages">Pages</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bx-user-circle icon nav-icon"></i>
+<span class="menu-item" data-key="t-authentication">Authentication</span>
+</a>
+<ul aria-expanded="false" class="sub-menu">
+<li><a data-key="t-login" href="auth-login.html">Login</a></li>
+<li><a data-key="t-register" href="auth-register.html">Register</a></li>
+<li><a data-key="t-recover-password" href="auth-recoverpw.html">Recover Password</a></li>
+<li><a data-key="t-lock-screen" href="auth-lock-screen.html">Lock Screen</a></li>
+<li><a data-key="t-logout" href="auth-logout.html">Log Out</a></li>
+<li><a data-key="t-confirm-mail" href="auth-confirm-mail.html">Confirm Mail</a></li>
+<li><a data-key="t-email-verification" href="auth-email-verification.html">Email Verification</a></li>
+<li><a data-key="t-two-step-verification" href="auth-two-step-verification.html">Two Step Verification</a></li>
+</ul>
+</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bx-file icon nav-icon"></i>
+<span class="menu-item" data-key="t-utility">Utility</span>
+</a>
+<ul aria-expanded="false" class="sub-menu">
+<li><a data-key="t-starter-page" href="pages-starter.html">Starter Page</a></li>
+<li><a data-key="t-maintenance" href="pages-maintenance.html">Maintenance</a></li>
+<li><a data-key="t-coming-soon" href="pages-comingsoon.html">Coming Soon</a></li>
+<li><a data-key="t-timeline" href="pages-timeline.html">Timeline</a></li>
+<li><a data-key="t-faqs" href="pages-faqs.html">FAQs</a></li>
+<li><a data-key="t-pricing" href="pages-pricing.html">Pricing</a></li>
+<li><a data-key="t-error-404" href="pages-404.html">Error 404</a></li>
+<li><a data-key="t-error-500" href="pages-500.html">Error 500</a></li>
+</ul>
+</li>
+<li>
+<a href="layouts-vertical.html">
+<i class="bx bx-layout icon nav-icon"></i>
+<span class="menu-item" data-key="t-vertical">Vertical</span>
+</a>
+</li>
+<li class="menu-title" data-key="t-components">Components</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bxl-bootstrap icon nav-icon"></i>
+<span class="menu-item" data-key="t-bootstrap">Bootstrap</span>
+</a>
+<ul aria-expanded="false" class="sub-menu">
+<li><a data-key="t-alerts" href="ui-alerts.html">Alerts</a></li>
+<li><a data-key="t-buttons" href="ui-buttons.html">Buttons</a></li>
+<li><a data-key="t-cards" href="ui-cards.html">Cards</a></li>
+<li><a data-key="t-carousel" href="ui-carousel.html">Carousel</a></li>
+<li><a data-key="t-dropdowns" href="ui-dropdowns.html">Dropdowns</a></li>
+<li><a data-key="t-grid" href="ui-grid.html">Grid</a></li>
+<li><a data-key="t-images" href="ui-images.html">Images</a></li>
+<li><a data-key="t-modals" href="ui-modals.html">Modals</a></li>
+<li><a data-key="t-offcanvas" href="ui-offcanvas.html">Offcanvas</a></li>
+<li><a data-key="t-placeholders" href="ui-placeholders.html">Placeholders</a></li>
+<li><a data-key="t-progress-bars" href="ui-progressbars.html">Progress Bars</a></li>
+<li><a data-key="t-tabs-accordions" href="ui-tabs-accordions.html">Tabs &amp; Accordions</a></li>
+<li><a data-key="t-typography" href="ui-typography.html">Typography</a></li>
+<li><a data-key="t-video" href="ui-video.html">Video</a></li>
+<li><a data-key="t-general" href="ui-general.html">General</a></li>
+<li><a data-key="t-colors" href="ui-colors.html">Colors</a></li>
+</ul>
+</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bx-disc icon nav-icon"></i>
+<span class="menu-item" data-key="t-extended">Extended</span>
+</a>
+<ul aria-expanded="false" class="sub-menu">
+<li><a data-key="t-lightbox" href="extended-lightbox.html">Lightbox</a></li>
+<li><a data-key="t-range-slider" href="extended-rangeslider.html">Range Slider</a></li>
+<li><a data-key="t-sweet-alert" href="extended-sweet-alert.html">SweetAlert 2</a></li>
+<li><a data-key="t-rating" href="extended-rating.html">Rating</a></li>
+<li><a data-key="t-notifications" href="extended-notifications.html">Notifications</a></li>
+</ul>
+</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bxs-eraser icon nav-icon"></i>
+<span class="menu-item" data-key="t-forms">Forms</span>
+</a>
+<ul aria-expanded="false" class="sub-menu">
+<li><a data-key="t-basic-elements" href="form-elements.html">Basic Elements</a></li>
+<li><a data-key="t-validation" href="form-validation.html">Validation</a></li>
+<li><a data-key="t-advanced-plugins" href="form-advanced.html">Advanced Plugins</a></li>
+<li><a data-key="t-editors" href="form-editors.html">Editors</a></li>
+<li><a data-key="t-file-upload" href="form-uploads.html">File Upload</a></li>
+<li><a data-key="t-wizard" href="form-wizard.html">Wizard</a></li>
+<li><a data-key="t-mask" href="form-mask.html">Mask</a></li>
+</ul>
+</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bx-list-ul icon nav-icon"></i>
+<span class="menu-item" data-key="t-tables">Tables</span>
+</a>
+<ul aria-expanded="false" class="sub-menu">
+<li><a data-key="t-bootstrap-basic" href="tables-basic.html">Bootstrap Basic</a></li>
+<li><a data-key="t-advanced-tables" href="tables-advanced.html">Advance Tables</a></li>
+</ul>
+</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bxs-bar-chart-alt-2 icon nav-icon"></i>
+<span class="menu-item" data-key="t-charts">Charts</span>
+</a>
+<ul aria-expanded="false" class="sub-menu">
+<li><a data-key="t-apex-charts" href="charts-apex.html">Apex</a></li>
+<li><a data-key="t-chartjs-charts" href="charts-chartjs.html">Chartjs</a></li>
+</ul>
+</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bx-aperture icon nav-icon"></i>
+<span class="menu-item" data-key="t-icons">Icons</span>
+</a>
+<ul aria-expanded="false" class="sub-menu">
+<li><a data-key="t-feather" href="icons-feather.html">Feather</a></li>
+<li><a data-key="t-boxicons" href="icons-boxicons.html">Boxicons</a></li>
+<li><a data-key="t-material-design" href="icons-materialdesign.html">Material Design</a></li>
+<li><a data-key="t-dripicons" href="icons-dripicons.html">Dripicons</a></li>
+<li><a data-key="t-font-awesome" href="icons-fontawesome.html">Font awesome</a></li>
+</ul>
+</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bx-map icon nav-icon"></i>
+<span class="menu-item" data-key="t-maps">Maps</span>
+</a>
+<ul aria-expanded="false" class="sub-menu">
+<li><a data-key="t-google" href="maps-google.html">Google</a></li>
+<li><a data-key="t-vector" href="maps-vector.html">Vector</a></li>
+<li><a data-key="t-leaflet" href="maps-leaflet.html">Leaflet</a></li>
+</ul>
+</li>
+<li>
+<a class="has-arrow" href="javascript: void(0);">
+<i class="bx bx-share-alt icon nav-icon"></i>
+<span class="menu-item" data-key="t-multi-level">Multi Level</span>
+</a>
+<ul aria-expanded="true" class="sub-menu">
+<li><a data-key="t-level-1.1" href="javascript: void(0);">Level 1.1</a></li>
+<li><a class="has-arrow" data-key="t-level-1.2" href="javascript: void(0);">Level 1.2</a>
+<ul aria-expanded="true" class="sub-menu">
+<li><a data-key="t-level-2.1" href="javascript: void(0);">Level 2.1</a></li>
+<li><a data-key="t-level-2.2" href="javascript: void(0);">Level 2.2</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+<!-- Sidebar -->
+</div>
+</div>
+<!-- Left Sidebar End -->
+<header class="ishorizontal-topbar" id="page-topbar">
+<div class="navbar-header">
+<div class="d-flex">
+<!-- LOGO -->
+<div class="navbar-brand-box">
+<a class="logo logo-dark" href="index.html">
+<span class="logo-sm">
+<img alt="" height="22" src="assets/images/logo-sm.svg"/>
+</span>
+<span class="logo-lg">
+<img alt="" height="22" src="assets/images/logo-sm.svg"/> <span class="logo-txt">Symox</span>
+</span>
+</a>
+<a class="logo logo-light" href="index.html">
+<span class="logo-sm">
+<img alt="" height="22" src="assets/images/logo-sm.svg"/>
+</span>
+<span class="logo-lg">
+<img alt="" height="22" src="assets/images/logo-sm.svg"/> <span class="logo-txt">Symox</span>
+</span>
+</a>
+</div>
+<button class="btn btn-sm px-3 font-size-16 d-lg-none header-item" data-bs-target="#topnav-menu-content" data-bs-toggle="collapse" type="button">
+<i class="fa fa-fw fa-bars"></i>
+</button>
+<div class="topnav">
+<nav class="navbar navbar-light navbar-expand-lg topnav-menu">
+<div class="collapse navbar-collapse" id="topnav-menu-content">
+<ul class="navbar-nav">
+<li class="nav-item">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle arrow-none" data-toggle="dropdown" href="index.html" id="topnav-dashboard" role="button">
+<i class="bx bx-tachometer"></i>
+<span data-key="t-dashboards">Dashboard</span>
+</a>
+</li>
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle arrow-none" href="#" id="topnav-pages" role="button">
+<i class="bx bx-grid-alt"></i>
+<span data-key="t-apps">Apps</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-pages" class="dropdown-menu">
+<a class="dropdown-item" data-key="t-calendar" href="apps-calendar.html">Calendar</a>
+<a class="dropdown-item" data-key="t-chat" href="apps-chat.html">Chat</a>
+<div class="dropdown">
+<a class="dropdown-item dropdown-toggle arrow-none" href="#" id="topnav-email" role="button">
+<span data-key="t-email">Email</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-email" class="dropdown-menu">
+<a class="dropdown-item" data-key="t-inbox" href="email-inbox.html">Inbox</a>
+<a class="dropdown-item" data-key="t-read-email" href="email-read.html">Read Email</a>
+</div>
+</div>
+<div class="dropdown">
+<a class="dropdown-item dropdown-toggle arrow-none" href="#" id="topnav-ecommerce" role="button">
+                                                        Ecommerce <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-ecommerce" class="dropdown-menu">
+<a class="dropdown-item" data-key="t-products" href="ecommerce-products.html">Products</a>
+<a class="dropdown-item" data-key="t-product-detail" href="ecommerce-product-detail.html">Product Detail</a>
+<a class="dropdown-item" data-key="t-orders" href="ecommerce-orders.html">Orders</a>
+<a class="dropdown-item" data-key="t-customers" href="ecommerce-customers.html">Customers</a>
+<a class="dropdown-item" data-key="t-cart" href="ecommerce-cart.html">Cart</a>
+<a class="dropdown-item" data-key="t-checkout" href="ecommerce-checkout.html">Checkout</a>
+<a class="dropdown-item" data-key="t-shops" href="ecommerce-shops.html">Shops</a>
+<a class="dropdown-item" data-key="t-add-product" href="ecommerce-add-product.html">Add Product</a>
+</div>
+</div>
+<div class="dropdown">
+<a class="dropdown-item dropdown-toggle arrow-none" href="#" id="topnav-invoice" role="button"><span data-key="t-invoices">Invoices</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-invoice" class="dropdown-menu">
+<a class="dropdown-item" data-key="t-invoice-list" href="invoices-list.html">Invoice List</a>
+<a class="dropdown-item" data-key="t-invoice-detail" href="invoices-detail.html">Invoice Detail</a>
+</div>
+</div>
+<div class="dropdown">
+<a class="dropdown-item dropdown-toggle arrow-none" href="#" id="topnav-contact" role="button">
+<span data-key="t-contacts">Contacts</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-contact" class="dropdown-menu">
+<a class="dropdown-item" data-key="t-user-grid" href="contacts-grid.html">User Grid</a>
+<a class="dropdown-item" data-key="t-user-list" href="contacts-list.html">User List</a>
+<a class="dropdown-item" data-key="t-user-profile" href="contacts-profile.html">User Profile</a>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item dropdown">
+<a aria-expanded="false" aria-haspopup="true" class="nav-link dropdown-toggle arrow-none" data-toggle="dropdown" href="#" id="topnav-uielement" role="button">
+<i class="bx bxl-bootstrap"></i>
+<span data-key="t-bootstrap">Bootstrap</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-uielement" class="dropdown-menu mega-dropdown-menu px-2 dropdown-mega-menu-xl">
+<div class="ps-2 p-lg-0">
+<div class="row">
+<div class="col-lg-12">
+<div>
+<div class="menu-title">Elements</div>
+<div class="row g-0">
+<div class="col-lg-4">
+<div>
+<a class="dropdown-item" data-key="t-alerts" href="ui-alerts.html">Alerts</a>
+<a class="dropdown-item" data-key="t-buttons" href="ui-buttons.html">Buttons</a>
+<a class="dropdown-item" data-key="t-cards" href="ui-cards.html">Cards</a>
+<a class="dropdown-item" data-key="t-carousel" href="ui-carousel.html">Carousel</a>
+<a class="dropdown-item" data-key="t-dropdowns" href="ui-dropdowns.html">Dropdowns</a>
+<a class="dropdown-item" data-key="t-grid" href="ui-grid.html">Grid</a>
+</div>
+</div>
+<div class="col-lg-4">
+<div>
+<a class="dropdown-item" data-key="t-images" href="ui-images.html">Images</a>
+<a class="dropdown-item" data-key="t-modals" href="ui-modals.html">Modals</a>
+<a class="dropdown-item" data-key="t-offcanvas" href="ui-offcanvas.html">Offcanvas</a>
+<a class="dropdown-item" data-key="t-placeholders" href="ui-placeholders.html">Placeholders</a>
+<a class="dropdown-item" data-key="t-progress-bars" href="ui-progressbars.html">Progress Bars</a>
+<a class="dropdown-item" data-key="t-tabs-accordions" href="ui-tabs-accordions.html">Tabs &amp; Accordions</a>
+</div>
+</div>
+<div class="col-lg-4">
+<a class="dropdown-item" data-key="t-typography" href="ui-typography.html">Typography</a>
+<a class="dropdown-item" data-key="t-video" href="ui-video.html">Video</a>
+<a class="dropdown-item" data-key="t-general" href="ui-general.html">General</a>
+<a class="dropdown-item" data-key="t-colors" href="ui-colors.html">Colors</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle arrow-none" href="#" id="topnav-components" role="button">
+<i class="bx bx-layer"></i>
+<span data-key="t-components">Components</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-components" class="dropdown-menu">
+<div class="dropdown">
+<a class="dropdown-item dropdown-toggle arrow-none" href="#" id="topnav-extended" role="button">
+<span data-key="t-extendeds">Extended</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-form" class="dropdown-menu">
+<a class="dropdown-item" data-key="t-lightbox" href="extended-lightbox.html">Lightbox</a>
+<a class="dropdown-item" data-key="t-range-slider" href="extended-rangeslider.html">Range Slider</a>
+<a class="dropdown-item" data-key="t-sweet-alert" href="extended-sweet-alert.html">SweetAlert 2</a>
+<a class="dropdown-item" data-key="t-rating" href="extended-rating.html">Rating</a>
+<a class="dropdown-item" data-key="t-notifications" href="extended-notifications.html">Notifications</a>
+</div>
+</div>
+<div class="dropdown">
+<a class="dropdown-item dropdown-toggle arrow-none" href="#" id="topnav-form" role="button">
+<span data-key="t-forms">Forms</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-form" class="dropdown-menu">
+<a class="dropdown-item" data-key="t-basic-elements" href="form-elements.html">Basic Elements</a>
+<a class="dropdown-item" data-key="t-validation" href="form-validation.html">Validation</a>
+<a class="dropdown-item" data-key="t-advanced-plugins" href="form-advanced.html">Advanced Plugins</a>
+<a class="dropdown-item" data-key="t-editors" href="form-editors.html">Editors</a>
+<a class="dropdown-item" data-key="t-file-upload" href="form-uploads.html">File Upload</a>
+<a class="dropdown-item" data-key="t-wizard" href="form-wizard.html">Wizard</a>
+<a class="dropdown-item" data-key="t-mask" href="form-mask.html">Mask</a>
+</div>
+</div>
+<div class="dropdown">
+<a class="dropdown-item dropdown-toggle arrow-none" href="#" id="topnav-table" role="button">
+<span data-key="t-tables">Tables</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-table" class="dropdown-menu">
+<a class="dropdown-item" data-key="t-bootstrap-basic" href="tables-basic.html">Bootstrap Basic</a>
+<a class="dropdown-item" data-key="t-advanced-tables" href="tables-advanced.html">Advance Tables</a>
+</div>
+</div>
+<div class="dropdown">
+<a class="dropdown-item dropdown-toggle arrow-none" href="#" id="topnav-charts" role="button">
+<span data-key="t-charts">Charts</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-charts" class="dropdown-menu">
+<a class="dropdown-item" data-key="t-apex-charts" href="charts-apex.html">Apex Charts</a>
+<a class="dropdown-item" data-key="t-chartjs-charts" href="charts-chartjs.html">Chartjs</a>
+</div>
+</div>
+<div class="dropdown">
+<a class="dropdown-item dropdown-toggle arrow-none" href="#" id="topnav-icons" role="button">
+<span data-key="t-icons">Icons</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-icons" class="dropdown-menu">
+<a class="dropdown-item" data-key="t-feather" href="icons-feather.html">Feather</a>
+<a class="dropdown-item" data-key="t-boxicons" href="icons-boxicons.html">Boxicons</a>
+<a class="dropdown-item" data-key="t-material-design" href="icons-materialdesign.html">Material Design</a>
+<a class="dropdown-item" data-key="t-dripicons" href="icons-dripicons.html">Dripicons</a>
+<a class="dropdown-item" data-key="t-font-awesome" href="icons-fontawesome.html">Font awesome</a>
+</div>
+</div>
+<div class="dropdown">
+<a class="dropdown-item dropdown-toggle arrow-none" href="#" id="topnav-map" role="button">
+<span data-key="t-maps">Maps</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-map" class="dropdown-menu">
+<a class="dropdown-item" data-key="t-google" href="maps-google.html">Google</a>
+<a class="dropdown-item" data-key="t-vector" href="maps-vector.html">Vector</a>
+<a class="dropdown-item" data-key="t-leaflet" href="maps-leaflet.html">Leaflet</a>
+</div>
+</div>
+</div>
+</li>
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle arrow-none" href="#" id="topnav-more" role="button">
+<i class="bx bx-file"></i>
+<span data-key="t-pages">Pages</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-more" class="dropdown-menu">
+<div class="dropdown">
+<a class="dropdown-item dropdown-toggle arrow-none" href="#" id="topnav-auth" role="button">
+<span data-key="t-authentication">Authentication</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-auth" class="dropdown-menu">
+<a class="dropdown-item" data-key="t-login" href="auth-login.html">Login</a>
+<a class="dropdown-item" data-key="t-register" href="auth-register.html">Register</a>
+<a class="dropdown-item" data-key="t-recover-password" href="auth-recoverpw.html">Recover Password</a>
+<a class="dropdown-item" data-key="t-lock-screen" href="auth-lock-screen.html">Lock Screen</a>
+<a class="dropdown-item" data-key="t-logout" href="auth-logout.html">Log Out</a>
+<a class="dropdown-item" data-key="t-confirm-mail" href="auth-confirm-mail.html">Confirm Mail</a>
+<a class="dropdown-item" data-key="t-email-verification" href="auth-email-verification.html">Email Verification</a>
+<a class="dropdown-item" data-key="t-two-step-verification" href="auth-two-step-verification.html">Two Step Verification</a>
+</div>
+</div>
+<div class="dropdown">
+<a class="dropdown-item dropdown-toggle arrow-none" href="#" id="topnav-utility" role="button">
+<span data-key="t-utility">Utility</span> <div class="arrow-down"></div>
+</a>
+<div aria-labelledby="topnav-utility" class="dropdown-menu">
+<a class="dropdown-item" data-key="t-starter-page" href="pages-starter.html">Starter Page</a>
+<a class="dropdown-item" data-key="t-maintenance" href="pages-maintenance.html">Maintenance</a>
+<a class="dropdown-item" data-key="t-coming-soon" href="pages-comingsoon.html">Coming Soon</a>
+<a class="dropdown-item" data-key="t-timeline" href="pages-timeline.html">Timeline</a>
+<a class="dropdown-item" data-key="t-faqs" href="pages-faqs.html">FAQs</a>
+<a class="dropdown-item" data-key="t-pricing" href="pages-pricing.html">Pricing</a>
+<a class="dropdown-item" data-key="t-error-404" href="pages-404.html">Error 404</a>
+<a class="dropdown-item" data-key="t-error-500" href="pages-500.html">Error 500</a>
+</div>
+</div>
+<a class="dropdown-item" data-key="t-vertical" href="layouts-vertical.html">Vertical</a>
+</div>
+</li>
+</ul>
+</div>
+</nav>
+</div>
+</div>
+<div class="d-flex">
+<div class="dropdown d-inline-block">
+<button aria-expanded="false" aria-haspopup="true" class="btn header-item" data-bs-toggle="dropdown" type="button">
+<i class="icon-sm" data-feather="search"></i>
+</button>
+<div class="dropdown-menu dropdown-menu-lg dropdown-menu-end p-0">
+<form class="p-3">
+<div class="search-box">
+<div class="position-relative">
+<input class="form-control rounded" placeholder="Search here..." type="text"/>
+<i class="mdi mdi-magnify search-icon"></i>
+</div>
+</div>
+</form>
+</div>
+</div>
+<div class="dropdown d-inline-block language-switch">
+<button aria-expanded="false" aria-haspopup="true" class="btn header-item" data-bs-toggle="dropdown" type="button">
+<img alt="Header Language" class="header-lang-img" height="16" src="assets/images/flags/us.jpg"/>
+</button>
+<div class="dropdown-menu dropdown-menu-end">
+<!-- item-->
+<a class="dropdown-item notify-item language" data-lang="eng" href="javascript:void(0);">
+<img alt="user-image" class="me-1" height="12" src="assets/images/flags/us.jpg"/> <span class="align-middle">English</span>
+</a>
+<!-- item-->
+<a class="dropdown-item notify-item language" data-lang="sp" href="javascript:void(0);">
+<img alt="user-image" class="me-1" height="12" src="assets/images/flags/spain.jpg"/> <span class="align-middle">Spanish</span>
+</a>
+<!-- item-->
+<a class="dropdown-item notify-item language" data-lang="gr" href="javascript:void(0);">
+<img alt="user-image" class="me-1" height="12" src="assets/images/flags/germany.jpg"/> <span class="align-middle">German</span>
+</a>
+<!-- item-->
+<a class="dropdown-item notify-item language" data-lang="it" href="javascript:void(0);">
+<img alt="user-image" class="me-1" height="12" src="assets/images/flags/italy.jpg"/> <span class="align-middle">Italian</span>
+</a>
+<!-- item-->
+<a class="dropdown-item notify-item language" data-lang="ru" href="javascript:void(0);">
+<img alt="user-image" class="me-1" height="12" src="assets/images/flags/russia.jpg"/> <span class="align-middle">Russian</span>
+</a>
+</div>
+</div>
+<div class="dropdown d-inline-block">
+<button aria-expanded="false" aria-haspopup="true" class="btn header-item noti-icon" data-bs-toggle="dropdown" id="page-header-notifications-dropdown" type="button">
+<i class="icon-sm" data-feather="bell"></i>
+<span class="noti-dot bg-danger rounded-pill">3</span>
+</button>
+<div aria-labelledby="page-header-notifications-dropdown" class="dropdown-menu dropdown-menu-lg dropdown-menu-end p-0">
+<div class="p-3">
+<div class="row align-items-center">
+<div class="col">
+<h5 class="m-0 font-size-15"> Notifications </h5>
+</div>
+<div class="col-auto">
+<a class="small" href="javascript:void(0);"> Mark all as read</a>
+</div>
+</div>
+</div>
+<div data-simplebar="" style="max-height: 250px;">
+<a class="text-reset notification-item" href="">
+<div class="d-flex border-bottom align-items-start bg-light">
+<div class="flex-shrink-0">
+<img alt="user-pic" class="me-3 rounded-circle avatar-sm" src="assets/images/users/avatar-3.jpg"/>
+</div>
+<div class="flex-grow-1">
+<h6 class="mb-1">Justin Verduzco</h6>
+<div class="text-muted">
+<p class="mb-1 font-size-13">Your task changed an issue from "In Progress" to <span class="badge text-success bg-success-subtle">Review</span></p>
+<p class="mb-0 font-size-10 text-uppercase fw-bold"><i class="mdi mdi-clock-outline"></i> 1 hour ago</p>
+</div>
+</div>
+</div>
+</a>
+<a class="text-reset notification-item" href="">
+<div class="d-flex border-bottom align-items-start">
+<div class="flex-shrink-0">
+<div class="avatar-sm me-3">
+<span class="avatar-title bg-primary rounded-circle font-size-16">
+<i class="bx bx-shopping-bag"></i>
+</span>
+</div>
+</div>
+<div class="flex-grow-1">
+<h6 class="mb-1">New order has been placed</h6>
+<div class="text-muted">
+<p class="mb-1 font-size-13">Open the order confirmation or shipment confirmation.</p>
+<p class="mb-0 font-size-10 text-uppercase fw-bold"><i class="mdi mdi-clock-outline"></i> 5 hours ago</p>
+</div>
+</div>
+</div>
+</a>
+<a class="text-reset notification-item" href="">
+<div class="d-flex border-bottom align-items-start">
+<div class="flex-shrink-0">
+<div class="avatar-sm me-3">
+<span class="avatar-title bg-success-subtle text-success rounded-circle font-size-16">
+<i class="bx bx-cart"></i>
+</span>
+</div>
+</div>
+<div class="flex-grow-1">
+<h6 class="mb-1">Your item is shipped</h6>
+<div class="text-muted">
+<p class="mb-1 font-size-13">Here is somthing that you might light like to know.</p>
+<p class="mb-0 font-size-10 text-uppercase fw-bold"><i class="mdi mdi-clock-outline"></i> 1 day ago</p>
+</div>
+</div>
+</div>
+</a>
+<a class="text-reset notification-item" href="">
+<div class="d-flex border-bottom align-items-start">
+<div class="flex-shrink-0">
+<img alt="user-pic" class="me-3 rounded-circle avatar-sm" src="assets/images/users/avatar-4.jpg"/>
+</div>
+<div class="flex-grow-1">
+<h6 class="mb-1">Salena Layfield</h6>
+<div class="text-muted">
+<p class="mb-1 font-size-13">Yay ! Everything worked!</p>
+<p class="mb-0 font-size-10 text-uppercase fw-bold"><i class="mdi mdi-clock-outline"></i> 3 days ago</p>
+</div>
+</div>
+</div>
+</a>
+</div>
+<div class="p-2 border-top d-grid">
+<a class="btn btn-sm btn-link font-size-14 btn-block text-decoration-underline fw-bold text-center" href="javascript:void(0)">
+<span>View All <i class="bx bx-right-arrow-alt"></i></span>
+</a>
+</div>
+</div>
+</div>
+<div class="dropdown d-none d-sm-inline-block">
+<button class="btn header-item light-dark" id="mode-setting-btn" type="button">
+<i class="icon-sm layout-mode-dark" data-feather="moon"></i>
+<i class="icon-sm layout-mode-light" data-feather="sun"></i>
+</button>
+</div>
+<div class="dropdown d-inline-block">
+<button aria-expanded="false" aria-haspopup="true" class="btn header-item user text-start d-flex align-items-center" data-bs-toggle="dropdown" id="page-header-user-dropdown" type="button">
+<img alt="Header Avatar" class="rounded-circle header-profile-user" src="assets/images/users/avatar-1.jpg"/>
+</button>
+<div class="dropdown-menu dropdown-menu-end pt-0">
+<a class="dropdown-item" href="contacts-profile.html"><i class="bx bx-user-circle text-muted font-size-18 align-middle me-1"></i> <span class="align-middle">My Account</span></a>
+<a class="dropdown-item" href="apps-chat.html"><i class="bx bx-chat text-muted font-size-18 align-middle me-1"></i> <span class="align-middle">Chat</span></a>
+<a class="dropdown-item" href="pages-faqs.html"><i class="bx bx-buoy text-muted font-size-18 align-middle me-1"></i> <span class="align-middle">Support</span></a>
+<div class="dropdown-divider"></div>
+<a class="dropdown-item" href="auth-lock-screen.html"><i class="bx bx-lock text-muted font-size-18 align-middle me-1"></i> <span class="align-middle">Lock screen</span></a>
+<a class="dropdown-item" href="auth-logout.html"><i class="bx bx-log-out text-muted font-size-18 align-middle me-1"></i> <span class="align-middle">Logout</span></a>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- ============================================================== -->
+<!-- Start right Content here -->
+<!-- ============================================================== -->
+<div class="main-content">
+<div class="page-content">
+<div class="container-fluid">
+<!-- start page title -->
+<div class="row">
+<div class="col-12">
+<div class="page-title-box d-flex align-items-center justify-content-between">
+<h4 class="mb-0">Basic Elements</h4>
+<div class="page-title-right">
+<ol class="breadcrumb m-0">
+<li class="breadcrumb-item"><a href="javascript: void(0);">Forms</a></li>
+<li class="breadcrumb-item active">Basic Elements</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+<!-- end page title -->
+<div class="row">
+<div class="col-12">
+<div class="card">
+<div class="card-header">
+<h4 class="card-title">Textual inputs</h4>
+<p class="card-title-desc">Here are examples of <code>.form-control</code> applied to each
+                                            textual HTML5 <code>&lt;input&gt;</code> <code>type</code>.</p>
+</div>
+<div class="card-body">
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label" for="example-text-input">Text</label>
+<div class="col-md-10">
+<input class="form-control" id="example-text-input" type="text" value="Artisanal kale"/>
+</div>
+</div>
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label" for="example-search-input">Search</label>
+<div class="col-md-10">
+<input class="form-control" id="example-search-input" type="search" value="How do I shoot web"/>
+</div>
+</div>
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label" for="example-email-input">Email</label>
+<div class="col-md-10">
+<input class="form-control" id="example-email-input" type="email" value="bootstrap@example.com"/>
+</div>
+</div>
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label" for="example-url-input">URL</label>
+<div class="col-md-10">
+<input class="form-control" id="example-url-input" type="url" value="https://getbootstrap.com"/>
+</div>
+</div>
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label" for="example-tel-input">Telephone</label>
+<div class="col-md-10">
+<input class="form-control" id="example-tel-input" type="tel" value="1-(555)-555-5555"/>
+</div>
+</div>
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label" for="example-password-input">Password</label>
+<div class="col-md-10">
+<input class="form-control" id="example-password-input" type="password" value="hunter2"/>
+</div>
+</div>
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label" for="example-number-input">Number</label>
+<div class="col-md-10">
+<input class="form-control" id="example-number-input" type="number" value="42"/>
+</div>
+</div>
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label" for="example-datetime-local-input">Date and time</label>
+<div class="col-md-10">
+<input class="form-control" id="example-datetime-local-input" type="datetime-local" value="2019-08-19T13:45:00"/>
+</div>
+</div>
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label" for="example-date-input">Date</label>
+<div class="col-md-10">
+<input class="form-control" id="example-date-input" type="date" value="2019-08-19"/>
+</div>
+</div>
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label" for="example-month-input">Month</label>
+<div class="col-md-10">
+<input class="form-control" id="example-month-input" type="month" value="2019-08"/>
+</div>
+</div>
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label" for="example-week-input">Week</label>
+<div class="col-md-10">
+<input class="form-control" id="example-week-input" type="week" value="2019-W33"/>
+</div>
+</div>
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label" for="example-time-input">Time</label>
+<div class="col-md-10">
+<input class="form-control" id="example-time-input" type="time" value="13:45:00"/>
+</div>
+</div>
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label" for="example-color-input">Color picker</label>
+<div class="col-md-10">
+<input class="form-control form-control-color" id="exampleColorInput" title="Choose your color" type="color" value="#3980c0"/>
+</div>
+</div>
+<div class="mb-3 row">
+<label class="col-md-2 col-form-label">Select</label>
+<div class="col-md-10">
+<select class="form-select">
+<option>Select</option>
+<option>Large select</option>
+<option>Small select</option>
+</select>
+</div>
+</div>
+<div class="row">
+<label class="col-md-2 col-form-label" for="exampleDataList">Datalist</label>
+<div class="col-md-10">
+<input class="form-control" id="exampleDataList" list="datalistOptions" placeholder="Type to search..."/>
+<datalist id="datalistOptions">
+<option value="San Francisco">
+<option value="New York">
+<option value="Seattle">
+<option value="Los Angeles">
+<option value="Chicago">
+</option></option></option></option></option></datalist>
+</div>
+</div>
+</div>
+</div>
+</div> <!-- end col -->
+</div>
+<!-- end row -->
+<div class="row">
+<div class="col-lg-12">
+<div class="card">
+<div class="card-header">
+<h4 class="card-title mb-0">Form layouts</h4>
+</div>
+<div class="card-body">
+<div class="row">
+<div class="col-lg-5">
+<div class="mt-4 mt-xl-0">
+<h5 class="font-size-14 mb-4"><i class="mdi mdi-arrow-right text-primary me-1"></i> Form groups</h5>
+<form>
+<div class="mb-3">
+<label class="form-label" for="formrow-firstname-input">First Name</label>
+<input class="form-control" id="formrow-firstname-input" placeholder="Enter First Name" type="text"/>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="mb-3">
+<label class="form-label" for="formrow-email-input">Email</label>
+<input class="form-control" id="formrow-email-input" placeholder="Enter Email" type="email"/>
+</div>
+</div>
+<div class="col-md-6">
+<div class="mb-3">
+<label class="form-label" for="formrow-password-input">Password</label>
+<input class="form-control" id="formrow-password-input" placeholder="Enter password" type="password"/>
+</div>
+</div>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="formrow-customCheck" type="checkbox"/>
+<label class="form-check-label" for="formrow-customCheck">Check me out</label>
+</div>
+<div class="mt-4">
+<button class="btn btn-primary w-md" type="submit">Submit</button>
+</div>
+</form>
+</div>
+</div>
+<div class="col-lg-6 ms-lg-auto">
+<div class="mt-5 mt-lg-4 mt-xl-0">
+<h5 class="font-size-14 mb-4"><i class="mdi mdi-arrow-right text-primary me-1"></i> Horizontal form</h5>
+<form>
+<div class="row mb-4">
+<label class="col-sm-3 col-form-label" for="horizontal-firstname-input">First name</label>
+<div class="col-sm-9">
+<input class="form-control" id="horizontal-firstname-input" placeholder="Enter First Name" type="text"/>
+</div>
+</div>
+<div class="row mb-4">
+<label class="col-sm-3 col-form-label" for="horizontal-email-input">Email</label>
+<div class="col-sm-9">
+<input class="form-control" id="horizontal-email-input" placeholder="Enter Email" type="email"/>
+</div>
+</div>
+<div class="row mb-4">
+<label class="col-sm-3 col-form-label" for="horizontal-password-input">Password</label>
+<div class="col-sm-9">
+<input class="form-control" id="horizontal-password-input" placeholder="Enter Password" type="password"/>
+</div>
+</div>
+<div class="row justify-content-end">
+<div class="col-sm-9">
+<div class="form-check mb-4">
+<input class="form-check-input" id="horizontal-customCheck" type="checkbox"/>
+<label class="form-check-label" for="horizontal-customCheck">Remember me</label>
+</div>
+<div>
+<button class="btn btn-primary w-md" type="submit">Submit</button>
+</div>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+<div class="mt-4">
+<h5 class="font-size-14 mb-4"><i class="mdi mdi-arrow-right text-primary me-1"></i> Inline forms layout</h5>
+<form class="row row-cols-lg-auto gx-3 gy-2 align-items-center">
+<div class="col-12">
+<label class="visually-hidden" for="specificSizeInputName">Name</label>
+<input class="form-control" id="specificSizeInputName" placeholder="Enter Name" type="text"/>
+</div>
+<div class="col-12">
+<label class="visually-hidden" for="specificSizeInputGroupUsername">Username</label>
+<div class="input-group">
+<div class="input-group-text">@</div>
+<input class="form-control" id="specificSizeInputGroupUsername" placeholder="Username" type="text"/>
+</div>
+</div>
+<div class="col-12">
+<div class="form-check">
+<input class="form-check-input" id="autoSizingCheck2" type="checkbox"/>
+<label class="form-check-label" for="autoSizingCheck2">
+                                                      Remember me
+                                                    </label>
+</div>
+</div>
+<div class="col-12">
+<button class="btn btn-primary" type="submit">Submit</button>
+</div>
+</form>
+</div>
+<div class="row mt-4">
+<div class="col-lg-6">
+<h5 class="font-size-14 mb-4"><i class="mdi mdi-arrow-right text-primary me-1"></i> Inline forms layout used by hstack</h5>
+<form class="row gx-3 gy-2 align-items-center">
+<div class="hstack gap-3">
+<input class="form-control me-auto" placeholder="Add your item here..." type="text"/>
+<button class="btn btn-secondary" type="button">Submit</button>
+<div class="vr"></div>
+<button class="btn btn-outline-danger" type="reset">Reset</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- End Form Layout -->
+<!-- Start Form Sizing -->
+<div class="row">
+<div class="col-xl-6">
+<div class="card">
+<div class="card-header">
+<h4 class="card-title">Sizing</h4>
+<p class="card-title-desc">Set heights using classes like <code>.form-control-lg</code> and <code>.form-control-sm</code>.</p>
+</div>
+<div class="card-body">
+<form>
+<div class="mb-4">
+<label class="form-label" for="default-input">Default input</label>
+<input class="form-control" id="default-input" placeholder="Default input" type="text"/>
+</div>
+<div class="mb-4 mt-4">
+<label class="form-label" for="form-sm-input">Form Small input</label>
+<input class="form-control form-control-sm" id="form-sm-input" placeholder=".form-control-sm" type="text"/>
+</div>
+<div class="mt-4 mb-0">
+<label class="form-label" for="form-lg-input">Form Large input</label>
+<input class="form-control form-control-lg" id="form-lg-input" placeholder=".form-control-lg" type="text"/>
+</div>
+</form>
+</div>
+</div>
+</div>
+<div class="col-xl-6">
+<div class="card">
+<div class="card-header">
+<h4 class="card-title">Range Inputs</h4>
+<p class="card-title-desc">Create custom <code>&lt;input type="range"&gt;</code>
+                                            controls with <code>.form-range</code>.</p>
+</div>
+<div class="card-body">
+<div class="mb-3">
+<label class="form-label" for="customRange1">Example range</label>
+<input class="form-range" id="customRange1" type="range"/>
+</div>
+<div class="mb-4">
+<h5 class="font-size-14 mb-1">Min and max</h5>
+<p class="card-title-desc mb-2">Range inputs have implicit values for min and
+                                                max—0 and 100, respectively.</p>
+<input class="form-range" id="customRange2" max="5" min="0" type="range"/>
+</div>
+<div>
+<h5 class="font-size-14 mb-1">Steps</h5>
+<p class="card-title-desc mb-2">By default, range inputs “snap” to integer
+                                                values. To change this, you can specify a <code>step</code> value.</p>
+<input class="form-range" id="customRange3" max="5" min="0" type="range"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- End Form Sizing -->
+<div class="row">
+<div class="col-xl-6">
+<div class="card">
+<div class="card-header">
+<h4 class="card-title mb-0">Checkboxes</h4>
+</div>
+<div class="card-body">
+<div class="row">
+<div class="col-md-5">
+<div>
+<h5 class="font-size-14 mb-4"><i class="mdi mdi-arrow-right text-primary me-1"></i> Form Checkboxes
+                                                    </h5>
+<div class="form-check mb-3">
+<input class="form-check-input" id="formCheck1" type="checkbox"/>
+<label class="form-check-label" for="formCheck1">
+                                                            Form Checkbox
+                                                        </label>
+</div>
+<div class="form-check">
+<input checked="" class="form-check-input" id="formCheck2" type="checkbox"/>
+<label class="form-check-label" for="formCheck2">
+                                                            Form Checkbox checked
+                                                        </label>
+</div>
+</div>
+</div>
+<div class="col-md-6 ms-auto">
+<div class="mt-md-0">
+<h5 class="font-size-14 mb-4"><i class="mdi mdi-arrow-right text-primary me-1"></i> Form Checkboxes
+                                                        Right</h5>
+<div>
+<div class="form-check form-check-right mb-3">
+<input class="form-check-input" id="formCheckRight1" type="checkbox"/>
+<label class="form-check-label" for="formCheckRight1">
+                                                                Form Checkbox Right
+                                                            </label>
+</div>
+</div>
+<div>
+<div class="form-check form-check-right">
+<input checked="" class="form-check-input" id="formCheckRight2" type="checkbox"/>
+<label class="form-check-label" for="formCheckRight2">
+                                                                Form Checkbox Right checked
+                                                            </label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-xl-6">
+<div class="card">
+<div class="card-header">
+<h4 class="card-title mb-0">Radios</h4>
+</div>
+<div class="card-body">
+<div class="row">
+<div class="col-md-5">
+<div>
+<h5 class="font-size-14 mb-4">Form Radios</h5>
+<div class="form-check mb-3">
+<input checked="" class="form-check-input" id="formRadios1" name="formRadios" type="radio"/>
+<label class="form-check-label" for="formRadios1">
+                                                            Form Radio
+                                                        </label>
+</div>
+<div class="form-check">
+<input class="form-check-input" id="formRadios2" name="formRadios" type="radio"/>
+<label class="form-check-label" for="formRadios2">
+                                                            Form Radio checked
+                                                        </label>
+</div>
+</div>
+</div>
+<div class="col-md-6 ms-auto">
+<div class="mt-lg-0">
+<h5 class="font-size-14 mb-4">Form Radios Right</h5>
+<div>
+<div class="form-check form-check-right mb-3">
+<input checked="" class="form-check-input" id="formRadiosRight1" name="formRadiosRight" type="radio"/>
+<label class="form-check-label" for="formRadiosRight1">
+                                                                Form Radio Right
+                                                            </label>
+</div>
+</div>
+<div>
+<div class="form-check form-check-right">
+<input class="form-check-input" id="formRadiosRight2" name="formRadiosRight" type="radio"/>
+<label class="form-check-label" for="formRadiosRight2">
+                                                                Form Radio Right checked
+                                                            </label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- end row -->
+<div class="row">
+<div class="col-lg-12">
+<div class="card">
+<div class="card-header">
+<h4 class="card-title">Switches</h4>
+<p class="card-title-desc">A switch has the markup of a custom
+                                             checkbox but uses the <code>.custom-switch</code> class to render a toggle switch. 
+                                             Switches also support the <code>disabled</code> attribute.</p>
+</div>
+<div class="card-body">
+<div class="row">
+<div class="col-md-6">
+<div>
+<h5 class="font-size-14 mb-3"><i class="mdi mdi-arrow-right text-primary me-1"></i> Switch examples</h5>
+<div class="form-check form-switch mb-3" dir="ltr">
+<input checked="" class="form-check-input" id="customSwitch1" type="checkbox"/>
+<label class="form-check-label" for="customSwitch1">Toggle this switch element</label>
+</div>
+<div class="form-check form-switch" dir="ltr">
+<input class="form-check-input" disabled="" id="customSwitch2" type="checkbox"/>
+<label class="form-check-label" for="customSwitch2">Disabled switch element</label>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="mt-4 mt-md-0">
+<h5 class="font-size-14 mb-3"><i class="mdi mdi-arrow-right text-primary me-1"></i> Switch sizes</h5>
+<div class="form-check form-switch mb-3" dir="ltr">
+<input checked="" class="form-check-input" id="customSwitchsizesm" type="checkbox"/>
+<label class="form-check-label" for="customSwitchsizesm">Small Size Switch</label>
+</div>
+<div class="form-check form-switch form-switch-md mb-3" dir="ltr">
+<input class="form-check-input" id="customSwitchsizemd" type="checkbox"/>
+<label class="form-check-label" for="customSwitchsizemd">Medium Size Switch</label>
+</div>
+<div class="form-check form-switch form-switch-lg mb-3" dir="ltr">
+<input checked="" class="form-check-input" id="customSwitchsizelg" type="checkbox"/>
+<label class="form-check-label" for="customSwitchsizelg">Large Size Switch</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- end row -->
+<div class="row">
+<div class="col-xl-12">
+<div class="card">
+<div class="card-header">
+<h4 class="card-title mb-0">File browser</h4>
+</div>
+<div class="card-body">
+<div class="row">
+<div class="col-xl-6">
+<div class="mt-4 mt-xl-0">
+<h5 class="font-size-14"><i class="mdi mdi-arrow-right text-primary"></i> Default file input</h5>
+<div class="mt-4">
+<label class="form-label" for="formFile">Default file input example</label>
+<input class="form-control" id="formFile" type="file"/>
+</div>
+<div class="mt-4">
+<div>
+<label class="form-label" for="formFileSm">Small file input example</label>
+<input class="form-control form-control-sm" id="formFileSm" type="file"/>
+</div>
+</div>
+<div class="mt-4">
+<div>
+<label class="form-label" for="formFileLg">Large file input example</label>
+<input class="form-control form-control-lg" id="formFileLg" type="file"/>
+</div>
+</div>
+</div>
+</div>
+<div class="col-xl-6">
+<div class="mt-4 mt-xl-0">
+<h5 class="font-size-14"><i class="mdi mdi-arrow-right text-primary"></i> Custom file input</h5>
+<div class="mt-4">
+<label class="form-label">With Label</label>
+<div class="input-group mb-3">
+<label class="input-group-text" for="inputGroupFile01">Upload</label>
+<input class="form-control" id="inputGroupFile01" type="file"/>
+</div>
+<div class="input-group">
+<input class="form-control" id="inputGroupFile02" type="file"/>
+<label class="input-group-text" for="inputGroupFile02">Upload</label>
+</div>
+</div>
+<div class="mt-4">
+<label class="form-label">With Button</label>
+<div class="input-group mb-3">
+<button class="btn btn-primary" id="inputGroupFileAddon03" type="button">Button</button>
+<input aria-describedby="inputGroupFileAddon03" aria-label="Upload" class="form-control" id="inputGroupFile03" type="file"/>
+</div>
+<div class="input-group">
+<input aria-describedby="inputGroupFileAddon04" aria-label="Upload" class="form-control" id="inputGroupFile04" type="file"/>
+<button class="btn btn-primary" id="inputGroupFileAddon04" type="button">Button</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div> <!-- container-fluid -->
+</div>
+<!-- End Page-content -->
+<footer class="footer">
+<div class="container-fluid">
+<div class="row">
+<div class="col-sm-6">
+<script>document.write(new Date().getFullYear())</script> © Symox.
+                            </div>
+<div class="col-sm-6">
+<div class="text-sm-end d-none d-sm-block">
+                                    Crafted with <i class="mdi mdi-heart text-danger"></i> by <a class="text-reset" href="https://Themesbrand.com/" target="_blank">Themesbrand</a>
+</div>
+</div>
+</div>
+</div>
+<div class="oxsasa-footer-branding">
+  Powered by <a href="https://oxsasa.com" rel="noopener" target="_blank">oxsasa</a>
+</div></footer>
+</div>
+<!-- end main content-->
+</div>
+<!-- END layout-wrapper -->
+<!-- Right Sidebar -->
+<a class="right-bar-toggle layout-setting-btn" href="#" id="right-bar-toggle">
+<i class="icon-sm mb-2" data-feather="settings"></i> <span class="align-middle">Settings</span>
+</a>
+<div class="right-bar">
+<div class="h-100" data-simplebar="">
+<div class="rightbar-title d-flex align-items-center bg-primary p-3">
+<h5 class="m-0 me-2 text-white">Settings</h5>
+<a class="right-bar-toggle-close ms-auto" href="javascript:void(0);">
+<i class="mdi mdi-close noti-icon"></i>
+</a>
+</div>
+<!-- Settings -->
+<hr class="m-0"/>
+<div class="p-4">
+<h6 class="mb-3">Choose Layout</h6>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="layout-vertical" name="layout" type="radio" value="vertical"/>
+<label class="form-check-label" for="layout-vertical">Vertical</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="layout-horizontal" name="layout" type="radio" value="horizontal"/>
+<label class="form-check-label" for="layout-horizontal">Horizontal</label>
+</div>
+<h6 class="mt-4 mb-3 pt-2">Theme Mode</h6>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="layout-mode-light" name="layout-mode" type="radio" value="light"/>
+<label class="form-check-label" for="layout-mode-light">Light</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="layout-mode-dark" name="layout-mode" type="radio" value="dark"/>
+<label class="form-check-label" for="layout-mode-dark">Dark</label>
+</div>
+<h6 class="mt-4 mb-3">Layout Width</h6>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="layout-width-fluid" name="layout-width" onchange="document.body.setAttribute('data-layout-size', 'fluid')" type="radio" value="fluid"/>
+<label class="form-check-label" for="layout-width-fluid">Fluid</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="layout-width-boxed" name="layout-width" onchange="document.body.setAttribute('data-layout-size', 'boxed')" type="radio" value="boxed"/>
+<label class="form-check-label" for="layout-width-boxed">Boxed</label>
+</div>
+<h6 class="mt-4 mb-3">Layout Position</h6>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="layout-position-fixed" name="layout-position" onchange="document.body.setAttribute('data-layout-scrollable', 'false')" type="radio" value="fixed"/>
+<label class="form-check-label" for="layout-position-fixed">Fixed</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="layout-position-scrollable" name="layout-position" onchange="document.body.setAttribute('data-layout-scrollable', 'true')" type="radio" value="scrollable"/>
+<label class="form-check-label" for="layout-position-scrollable">Scrollable</label>
+</div>
+<h6 class="mt-4 mb-3">Topbar Color</h6>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="topbar-color-light" name="topbar-color" onchange="document.body.setAttribute('data-topbar', 'light')" type="radio" value="light"/>
+<label class="form-check-label" for="topbar-color-light">Light</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="topbar-color-dark" name="topbar-color" onchange="document.body.setAttribute('data-topbar', 'dark')" type="radio" value="dark"/>
+<label class="form-check-label" for="topbar-color-dark">Dark</label>
+</div>
+<div id="sidebar-setting">
+<h6 class="mt-4 mb-3 sidebar-setting">Sidebar Size</h6>
+<div class="form-check sidebar-setting">
+<input class="form-check-input" id="sidebar-size-default" name="sidebar-size" onchange="document.body.setAttribute('data-sidebar-size', 'lg')" type="radio" value="default"/>
+<label class="form-check-label" for="sidebar-size-default">Default</label>
+</div>
+<div class="form-check sidebar-setting">
+<input class="form-check-input" id="sidebar-size-compact" name="sidebar-size" onchange="document.body.setAttribute('data-sidebar-size', 'md')" type="radio" value="compact"/>
+<label class="form-check-label" for="sidebar-size-compact">Compact</label>
+</div>
+<div class="form-check sidebar-setting">
+<input class="form-check-input" id="sidebar-size-small" name="sidebar-size" onchange="document.body.setAttribute('data-sidebar-size', 'sm')" type="radio" value="small"/>
+<label class="form-check-label" for="sidebar-size-small">Small (Icon View)</label>
+</div>
+<h6 class="mt-4 mb-3 sidebar-setting">Sidebar Color</h6>
+<div class="form-check sidebar-setting">
+<input class="form-check-input" id="sidebar-color-light" name="sidebar-color" onchange="document.body.setAttribute('data-sidebar', 'light')" type="radio" value="light"/>
+<label class="form-check-label" for="sidebar-color-light">Light</label>
+</div>
+<div class="form-check sidebar-setting">
+<input class="form-check-input" id="sidebar-color-dark" name="sidebar-color" onchange="document.body.setAttribute('data-sidebar', 'dark')" type="radio" value="dark"/>
+<label class="form-check-label" for="sidebar-color-dark">Dark</label>
+</div>
+<div class="form-check sidebar-setting">
+<input class="form-check-input" id="sidebar-color-brand" name="sidebar-color" onchange="document.body.setAttribute('data-sidebar', 'brand')" type="radio" value="brand"/>
+<label class="form-check-label" for="sidebar-color-brand">Brand</label>
+</div>
+</div>
+<h6 class="mt-4 mb-3">Direction</h6>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="layout-direction-ltr" name="layout-direction" type="radio" value="ltr"/>
+<label class="form-check-label" for="layout-direction-ltr">LTR</label>
+</div>
+<div class="form-check form-check-inline">
+<input class="form-check-input" id="layout-direction-rtl" name="layout-direction" type="radio" value="rtl"/>
+<label class="form-check-label" for="layout-direction-rtl">RTL</label>
+</div>
+</div>
+</div> <!-- end slimscroll-menu-->
+</div>
+<!-- /Right-bar -->
+<!-- Right bar overlay-->
+<div class="rightbar-overlay"></div>
+<!-- JAVASCRIPT -->
+<script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/libs/metismenujs/metismenujs.min.js"></script>
+<script src="assets/libs/simplebar/simplebar.min.js"></script>
+<script src="assets/libs/feather-icons/feather.min.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

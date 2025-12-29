@@ -1,0 +1,4142 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2025-12-29T03:29:06.330159",
+  "total_templates": 26,
+  "templates": [
+    {
+      "id": "opatix_admin_dashboard",
+      "name": "Opatix Admin Dashboard",
+      "slug": "opatix-admin-dashboard",
+      "description": "Modern admin dashboard template with horizontal and vertical layouts",
+      "category": "dashboard",
+      "tags": [
+        "dashboard",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/opatix-admin-dashboard",
+      "features": [
+        "Responsive Design",
+        "Multiple Layouts",
+        "Charts & Graphs",
+        "Dark/Light Mode"
+      ],
+      "pages": [
+        {
+          "name": "Charts Google",
+          "file": "charts-google.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Media Objects",
+          "file": "ui-media-objects.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Cards",
+          "file": "ui-cards.html",
+          "isIndex": false
+        },
+        {
+          "name": "Calendar",
+          "file": "calendar.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pages Invoice",
+          "file": "pages-invoice.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pages Pricing",
+          "file": "pages-pricing.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth 404",
+          "file": "auth-404.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui General",
+          "file": "ui-general.html",
+          "isIndex": false
+        },
+        {
+          "name": "Maps Vector",
+          "file": "maps-vector.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Carousel",
+          "file": "ui-carousel.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Embeds",
+          "file": "ui-embeds.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Spinners",
+          "file": "ui-spinners.html",
+          "isIndex": false
+        },
+        {
+          "name": "Icons Boxicons",
+          "file": "icons-boxicons.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Scrollspy",
+          "file": "ui-scrollspy.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Progressbars",
+          "file": "ui-progressbars.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth Lock Screen",
+          "file": "auth-lock-screen.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Modals",
+          "file": "ui-modals.html",
+          "isIndex": false
+        },
+        {
+          "name": "Forms Quilljs",
+          "file": "forms-quilljs.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth Register",
+          "file": "auth-register.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Buttons",
+          "file": "ui-buttons.html",
+          "isIndex": false
+        },
+        {
+          "name": "Charts Knob",
+          "file": "charts-knob.html",
+          "isIndex": false
+        },
+        {
+          "name": "Icons Materialdesign",
+          "file": "icons-materialdesign.html",
+          "isIndex": false
+        },
+        {
+          "name": "Tables Basic",
+          "file": "tables-basic.html",
+          "isIndex": false
+        },
+        {
+          "name": "Icons Fontawesome",
+          "file": "icons-fontawesome.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Tabs",
+          "file": "ui-tabs.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Tooltips Popovers",
+          "file": "ui-tooltips-popovers.html",
+          "isIndex": false
+        },
+        {
+          "name": "Tables Datatables",
+          "file": "tables-datatables.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth Recoverpw",
+          "file": "auth-recoverpw.html",
+          "isIndex": false
+        },
+        {
+          "name": "Forms Elements",
+          "file": "forms-elements.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Forms Validation",
+          "file": "forms-validation.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pages Faqs",
+          "file": "pages-faqs.html",
+          "isIndex": false
+        },
+        {
+          "name": "Team",
+          "file": "team.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pages Starter",
+          "file": "pages-starter.html",
+          "isIndex": false
+        },
+        {
+          "name": "Charts Sparkline",
+          "file": "charts-sparkline.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Toasts",
+          "file": "ui-toasts.html",
+          "isIndex": false
+        },
+        {
+          "name": "Forms Plugins",
+          "file": "forms-plugins.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth Login",
+          "file": "auth-login.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Grid",
+          "file": "ui-grid.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Sweetalerts",
+          "file": "ui-sweetalerts.html",
+          "isIndex": false
+        },
+        {
+          "name": "Forms Mask",
+          "file": "forms-mask.html",
+          "isIndex": false
+        },
+        {
+          "name": "Charts Chartjs",
+          "file": "charts-chartjs.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Typography",
+          "file": "ui-typography.html",
+          "isIndex": false
+        },
+        {
+          "name": "Maps Google",
+          "file": "maps-google.html",
+          "isIndex": false
+        },
+        {
+          "name": "Forms Uploads",
+          "file": "forms-uploads.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pages Maintenance",
+          "file": "pages-maintenance.html",
+          "isIndex": false
+        },
+        {
+          "name": "Charts Morris",
+          "file": "charts-morris.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth 500",
+          "file": "auth-500.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {
+        "horizontal": "Opatix-v1.0.0/Admin/horizontal",
+        "vertical": "Opatix-v1.0.0/Admin/vertical"
+      },
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:43.692321",
+      "updated_at": "2025-12-29T03:28:43.692328"
+    },
+    {
+      "id": "oxavia_landing",
+      "name": "Oxavia Landing Page",
+      "slug": "oxavia-landing",
+      "description": "Clean one-page landing template with Bootstrap 5",
+      "category": "landing",
+      "tags": [
+        "landing",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/oxavia-landing",
+      "features": [
+        "One Page Design",
+        "Bootstrap 5",
+        "Responsive",
+        "Modern UI"
+      ],
+      "pages": [
+        {
+          "name": "Index 3",
+          "file": "index-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 1",
+          "file": "index-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 5",
+          "file": "index-5.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 4",
+          "file": "index-4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 2",
+          "file": "index-2.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:43.881695",
+      "updated_at": "2025-12-29T03:28:43.881703"
+    },
+    {
+      "id": "butter_restaurant",
+      "name": "Butter Restaurant",
+      "slug": "butter-restaurant",
+      "description": "Professional restaurant template with multiple food industry variants",
+      "category": "restaurant",
+      "tags": [
+        "restaurant",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/butter-restaurant",
+      "features": [
+        "Menu Display",
+        "Reservation System",
+        "Gallery",
+        "Multiple Variants"
+      ],
+      "pages": [
+        {
+          "name": "Menu 3",
+          "file": "menu-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Shop",
+          "file": "shop.html",
+          "isIndex": false
+        },
+        {
+          "name": "Services",
+          "file": "services.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog2",
+          "file": "blog2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Menu 4",
+          "file": "menu-4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Reservation",
+          "file": "reservation.html",
+          "isIndex": false
+        },
+        {
+          "name": "Menu 5",
+          "file": "menu-5.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Post",
+          "file": "blog-post.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery",
+          "file": "gallery.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Our Chef",
+          "file": "our-chef.html",
+          "isIndex": false
+        },
+        {
+          "name": "Shortcodes",
+          "file": "shortcodes.html",
+          "isIndex": false
+        },
+        {
+          "name": "Menu",
+          "file": "menu.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index One Page",
+          "file": "index-one-page.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Register",
+          "file": "register.html",
+          "isIndex": false
+        },
+        {
+          "name": "About",
+          "file": "about.html",
+          "isIndex": false
+        },
+        {
+          "name": "Menu 2",
+          "file": "menu-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Login",
+          "file": "login.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {
+        "restaurant": "MainDownload-Butter-html5-template/html/restaurant",
+        "bakery": "MainDownload-Butter-html5-template/html/bakery",
+        "coffee": "MainDownload-Butter-html5-template/html/coffee",
+        "pizza": "MainDownload-Butter-html5-template/html/pizza",
+        "winery": "MainDownload-Butter-html5-template/html/winery"
+      },
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:44.317618",
+      "updated_at": "2025-12-29T03:28:44.317626"
+    },
+    {
+      "id": "carsore_automotive",
+      "name": "Carsore Automotive",
+      "slug": "carsore-automotive",
+      "description": "Car loan and insurance HTML template",
+      "category": "automotive",
+      "tags": [
+        "automotive",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/carsore-automotive",
+      "features": [
+        "Loan Calculator",
+        "Service Listings",
+        "Contact Forms",
+        "Responsive Design"
+      ],
+      "pages": [
+        {
+          "name": "Services",
+          "file": "services.html",
+          "isIndex": false
+        },
+        {
+          "name": "Services Detail",
+          "file": "services-detail.html",
+          "isIndex": false
+        },
+        {
+          "name": "News Detail",
+          "file": "news-detail.html",
+          "isIndex": false
+        },
+        {
+          "name": "Privacy",
+          "file": "privacy.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 2",
+          "file": "home-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Terms",
+          "file": "terms.html",
+          "isIndex": false
+        },
+        {
+          "name": "Team",
+          "file": "team.html",
+          "isIndex": false
+        },
+        {
+          "name": "Insurance Form",
+          "file": "insurance-form.html",
+          "isIndex": false
+        },
+        {
+          "name": "Team Detail",
+          "file": "team-detail.html",
+          "isIndex": false
+        },
+        {
+          "name": "About",
+          "file": "about.html",
+          "isIndex": false
+        },
+        {
+          "name": "Login",
+          "file": "login.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        },
+        {
+          "name": "Not Found",
+          "file": "not-found.html",
+          "isIndex": false
+        },
+        {
+          "name": "Signup",
+          "file": "signup.html",
+          "isIndex": false
+        },
+        {
+          "name": "Flaticon",
+          "file": "fonts/flaticon.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:45.071264",
+      "updated_at": "2025-12-29T03:28:45.071269"
+    },
+    {
+      "id": "constol_business",
+      "name": "Constol Business Consulting",
+      "slug": "constol-business",
+      "description": "Multi-purpose business consulting HTML5 template",
+      "category": "business",
+      "tags": [
+        "business",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/constol-business",
+      "features": [
+        "Service Showcase",
+        "Team Section",
+        "Portfolio",
+        "Blog"
+      ],
+      "pages": [
+        {
+          "name": "Faq",
+          "file": "faq.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog 2",
+          "file": "blog-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 3",
+          "file": "index-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "History",
+          "file": "history.html",
+          "isIndex": false
+        },
+        {
+          "name": "About 2",
+          "file": "about-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Service",
+          "file": "service.html",
+          "isIndex": false
+        },
+        {
+          "name": "Adviser",
+          "file": "adviser.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "404",
+          "file": "404.html",
+          "isIndex": false
+        },
+        {
+          "name": "Project Single",
+          "file": "project-single.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Single",
+          "file": "blog-single.html",
+          "isIndex": false
+        },
+        {
+          "name": "Adviser Single",
+          "file": "adviser-single.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Index 5",
+          "file": "index-5.html",
+          "isIndex": false
+        },
+        {
+          "name": "About",
+          "file": "about.html",
+          "isIndex": false
+        },
+        {
+          "name": "Appointment",
+          "file": "appointment.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog 3",
+          "file": "blog-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 4",
+          "file": "index-4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        },
+        {
+          "name": "Service Single",
+          "file": "service-single.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 2",
+          "file": "index-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Project",
+          "file": "project.html",
+          "isIndex": false
+        },
+        {
+          "name": "Jobs",
+          "file": "jobs.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:45.764761",
+      "updated_at": "2025-12-29T03:28:45.764770"
+    },
+    {
+      "id": "donafund_charity",
+      "name": "Donafund Charity",
+      "slug": "donafund-charity",
+      "description": "Fundraising and charity HTML template",
+      "category": "nonprofit",
+      "tags": [
+        "nonprofit",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/donafund-charity",
+      "features": [
+        "Donation System",
+        "Campaign Pages",
+        "Event Calendar",
+        "Volunteer Section"
+      ],
+      "pages": [
+        {
+          "name": "Faq",
+          "file": "faq.html",
+          "isIndex": false
+        },
+        {
+          "name": "About Me",
+          "file": "about-me.html",
+          "isIndex": false
+        },
+        {
+          "name": "Our Services",
+          "file": "our-services.html",
+          "isIndex": false
+        },
+        {
+          "name": "Our Volunteer",
+          "file": "our-volunteer.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 3",
+          "file": "index-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Donation Details",
+          "file": "donation-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Our Portfolio",
+          "file": "our-portfolio.html",
+          "isIndex": false
+        },
+        {
+          "name": "News Blog",
+          "file": "news-blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Service Details",
+          "file": "service-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Donation Listing",
+          "file": "donation-listing.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Details",
+          "file": "portfolio-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "About Foundation",
+          "file": "about-foundation.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact Us",
+          "file": "contact-us.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Details",
+          "file": "blog-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 2",
+          "file": "index-2.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:46.302968",
+      "updated_at": "2025-12-29T03:28:46.302977"
+    },
+    {
+      "id": "enfhess_nft",
+      "name": "Enfhess NFT Marketplace",
+      "slug": "enfhess-nft",
+      "description": "NFT marketplace HTML template with dark and light modes",
+      "category": "crypto",
+      "tags": [
+        "crypto",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/enfhess-nft",
+      "features": [
+        "NFT Listings",
+        "Wallet Integration UI",
+        "Auction System",
+        "Dark/Light Mode"
+      ],
+      "pages": [
+        {
+          "name": "Index 4",
+          "file": "index_4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Faq",
+          "file": "faq.html",
+          "isIndex": false
+        },
+        {
+          "name": "Create Items",
+          "file": "create-items.html",
+          "isIndex": false
+        },
+        {
+          "name": "Collection Details",
+          "file": "collection-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Help Details",
+          "file": "help-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Forget Password",
+          "file": "forget-password.html",
+          "isIndex": false
+        },
+        {
+          "name": "Live Action",
+          "file": "live-action.html",
+          "isIndex": false
+        },
+        {
+          "name": "Connect Wallet",
+          "file": "connect-wallet.html",
+          "isIndex": false
+        },
+        {
+          "name": "User Activity",
+          "file": "user-activity.html",
+          "isIndex": false
+        },
+        {
+          "name": "Collection",
+          "file": "collection.html",
+          "isIndex": false
+        },
+        {
+          "name": "How It Works",
+          "file": "how-it-works.html",
+          "isIndex": false
+        },
+        {
+          "name": "Help Center Browser By Category",
+          "file": "help-center-browser-by-category.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Help Center",
+          "file": "help-center.html",
+          "isIndex": false
+        },
+        {
+          "name": "404",
+          "file": "404.html",
+          "isIndex": false
+        },
+        {
+          "name": "Explore 1",
+          "file": "explore-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 5",
+          "file": "index_5.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog With Sidebar",
+          "file": "blog-with-sidebar.html",
+          "isIndex": false
+        },
+        {
+          "name": "Explore Details",
+          "file": "explore-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "User Profile",
+          "file": "user-profile.html",
+          "isIndex": false
+        },
+        {
+          "name": "User Account Settings",
+          "file": "user-account-settings.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Register",
+          "file": "register.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 3",
+          "file": "index_3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Privacy Policy",
+          "file": "privacy-policy.html",
+          "isIndex": false
+        },
+        {
+          "name": "About",
+          "file": "about.html",
+          "isIndex": false
+        },
+        {
+          "name": "Login",
+          "file": "login.html",
+          "isIndex": false
+        },
+        {
+          "name": "User Wallet",
+          "file": "user-wallet.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Details",
+          "file": "blog-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        },
+        {
+          "name": "Terms Condition",
+          "file": "terms-condition.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 2",
+          "file": "index_2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Activity",
+          "file": "activity.html",
+          "isIndex": false
+        },
+        {
+          "name": "User Items",
+          "file": "user-items.html",
+          "isIndex": false
+        },
+        {
+          "name": "Explore 2",
+          "file": "explore-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 4",
+          "file": "light-mode/index_4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Faq",
+          "file": "light-mode/faq.html",
+          "isIndex": false
+        },
+        {
+          "name": "Create Items",
+          "file": "light-mode/create-items.html",
+          "isIndex": false
+        },
+        {
+          "name": "Collection Details",
+          "file": "light-mode/collection-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Help Details",
+          "file": "light-mode/help-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Forget Password",
+          "file": "light-mode/forget-password.html",
+          "isIndex": false
+        },
+        {
+          "name": "Live Action",
+          "file": "light-mode/live-action.html",
+          "isIndex": false
+        },
+        {
+          "name": "Connect Wallet",
+          "file": "light-mode/connect-wallet.html",
+          "isIndex": false
+        },
+        {
+          "name": "User Activity",
+          "file": "light-mode/user-activity.html",
+          "isIndex": false
+        },
+        {
+          "name": "Collection",
+          "file": "light-mode/collection.html",
+          "isIndex": false
+        },
+        {
+          "name": "How It Works",
+          "file": "light-mode/how-it-works.html",
+          "isIndex": false
+        },
+        {
+          "name": "Help Center Browser By Category",
+          "file": "light-mode/help-center-browser-by-category.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "light-mode/blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Help Center",
+          "file": "light-mode/help-center.html",
+          "isIndex": false
+        },
+        {
+          "name": "404",
+          "file": "light-mode/404.html",
+          "isIndex": false
+        },
+        {
+          "name": "Explore 1",
+          "file": "light-mode/explore-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 5",
+          "file": "light-mode/index_5.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog With Sidebar",
+          "file": "light-mode/blog-with-sidebar.html",
+          "isIndex": false
+        },
+        {
+          "name": "Explore Details",
+          "file": "light-mode/explore-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "User Profile",
+          "file": "light-mode/user-profile.html",
+          "isIndex": false
+        },
+        {
+          "name": "User Account Settings",
+          "file": "light-mode/user-account-settings.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "light-mode/index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Register",
+          "file": "light-mode/register.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 3",
+          "file": "light-mode/index_3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Privacy Policy",
+          "file": "light-mode/privacy-policy.html",
+          "isIndex": false
+        },
+        {
+          "name": "About",
+          "file": "light-mode/about.html",
+          "isIndex": false
+        },
+        {
+          "name": "Login",
+          "file": "light-mode/login.html",
+          "isIndex": false
+        },
+        {
+          "name": "User Wallet",
+          "file": "light-mode/user-wallet.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Details",
+          "file": "light-mode/blog-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "light-mode/contact.html",
+          "isIndex": false
+        },
+        {
+          "name": "Terms Condition",
+          "file": "light-mode/terms-condition.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 2",
+          "file": "light-mode/index_2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Activity",
+          "file": "light-mode/activity.html",
+          "isIndex": false
+        },
+        {
+          "name": "User Items",
+          "file": "light-mode/user-items.html",
+          "isIndex": false
+        },
+        {
+          "name": "Explore 2",
+          "file": "light-mode/explore-2.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {
+        "dark": "Enfhess - Template",
+        "light": "Enfhess - Template/light-mode"
+      },
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:48.920786",
+      "updated_at": "2025-12-29T03:28:48.920795"
+    },
+    {
+      "id": "furea_ecommerce",
+      "name": "Furea Furniture E-commerce",
+      "slug": "furea-ecommerce",
+      "description": "Furniture e-commerce HTML template",
+      "category": "ecommerce",
+      "tags": [
+        "ecommerce",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/furea-ecommerce",
+      "features": [
+        "Product Catalog",
+        "Shopping Cart",
+        "Wishlist",
+        "Product Filters"
+      ],
+      "pages": [
+        {
+          "name": "Faq",
+          "file": "faq.html",
+          "isIndex": false
+        },
+        {
+          "name": "Product Left Sidebar",
+          "file": "product-left-sidebar.html",
+          "isIndex": false
+        },
+        {
+          "name": "Shop",
+          "file": "shop.html",
+          "isIndex": false
+        },
+        {
+          "name": "Product Variable",
+          "file": "product-variable.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 3",
+          "file": "index-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "My Account 2",
+          "file": "my-account-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Right Sidebar",
+          "file": "blog-right-sidebar.html",
+          "isIndex": false
+        },
+        {
+          "name": "Product Gallery",
+          "file": "product-gallery.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Shop Grid",
+          "file": "shop-grid.html",
+          "isIndex": false
+        },
+        {
+          "name": "404",
+          "file": "404.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Shop Grid List",
+          "file": "shop-grid-list.html",
+          "isIndex": false
+        },
+        {
+          "name": "Cart",
+          "file": "cart.html",
+          "isIndex": false
+        },
+        {
+          "name": "My Account",
+          "file": "my-account.html",
+          "isIndex": false
+        },
+        {
+          "name": "Wishlist",
+          "file": "wishlist.html",
+          "isIndex": false
+        },
+        {
+          "name": "Compare",
+          "file": "compare.html",
+          "isIndex": false
+        },
+        {
+          "name": "Privacy Policy",
+          "file": "privacy-policy.html",
+          "isIndex": false
+        },
+        {
+          "name": "About",
+          "file": "about.html",
+          "isIndex": false
+        },
+        {
+          "name": "Login",
+          "file": "login.html",
+          "isIndex": false
+        },
+        {
+          "name": "Shop Right Sidebar",
+          "file": "shop-right-sidebar.html",
+          "isIndex": false
+        },
+        {
+          "name": "Product Details",
+          "file": "product-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio",
+          "file": "portfolio.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Left Sidebar",
+          "file": "blog-left-sidebar.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Details",
+          "file": "blog-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        },
+        {
+          "name": "Checkout",
+          "file": "checkout.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 2",
+          "file": "index-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Shop List",
+          "file": "shop-list.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:51.824221",
+      "updated_at": "2025-12-29T03:28:51.824228"
+    },
+    {
+      "id": "gleam_photography",
+      "name": "Gleam Photography Portfolio",
+      "slug": "gleam-photography",
+      "description": "Elegant photography portfolio template",
+      "category": "portfolio",
+      "tags": [
+        "portfolio",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/gleam-photography",
+      "features": [
+        "Gallery Layouts",
+        "Lightbox",
+        "Portfolio Grid",
+        "About Section"
+      ],
+      "pages": [
+        {
+          "name": "Home 14",
+          "file": "home-14.html",
+          "isIndex": false
+        },
+        {
+          "name": "About Me",
+          "file": "about-me.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Masonry 3Cols",
+          "file": "albums-masonry-3cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Grid 3Cols Fullscreen",
+          "file": "portfolio-grid-3cols-fullscreen.html",
+          "isIndex": false
+        },
+        {
+          "name": "About Us",
+          "file": "about-us.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Grid 2Cols",
+          "file": "albums-grid-2cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Grid 4Cols",
+          "file": "portfolio-grid-4cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Classic",
+          "file": "blog-classic.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 3",
+          "file": "home-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Grid V4 Style 3",
+          "file": "albums-grid-v4-style-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact 2",
+          "file": "contact-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Meet The Team",
+          "file": "meet-the-team.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Masonry V2 4Cols",
+          "file": "albums-masonry-v2-4cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 12",
+          "file": "home-12.html",
+          "isIndex": false
+        },
+        {
+          "name": "Top Header 5",
+          "file": "top-header-5.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Masonry 2Cols",
+          "file": "albums-masonry-2cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 7",
+          "file": "home-7.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact 3",
+          "file": "contact-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Grid V3 Style 3",
+          "file": "albums-grid-v3-style-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Fullscreen Masonry",
+          "file": "albums-fullscreen-masonry.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Masonry V2 3Cols",
+          "file": "albums-masonry-v2-3cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Grid 3 Cols",
+          "file": "blog-grid-3-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Masonry 3Cols Fullscreen",
+          "file": "portfolio-masonry-3cols-fullscreen.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 2",
+          "file": "home-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact 4",
+          "file": "contact-4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Fullscreen",
+          "file": "albums-fullscreen.html",
+          "isIndex": false
+        },
+        {
+          "name": "Top Header 4",
+          "file": "top-header-4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Single Post",
+          "file": "blog-single-post.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Grid V3 Style 2",
+          "file": "albums-grid-v3-style-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Grid V4",
+          "file": "albums-grid-v4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Masonry 4Cols",
+          "file": "albums-masonry-4cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 5",
+          "file": "home-5.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 8",
+          "file": "home-8.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog List",
+          "file": "blog-list.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Grid 3Cols",
+          "file": "albums-grid-3cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Masonry 4Cols",
+          "file": "portfolio-masonry-4cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Masonry 2Cols",
+          "file": "portfolio-masonry-2cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Portfolio Grid 1Col",
+          "file": "portfolio-grid-1col.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pricing Packages",
+          "file": "pricing-packages.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Grid 2Cols",
+          "file": "portfolio-grid-2cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 13",
+          "file": "home-13.html",
+          "isIndex": false
+        },
+        {
+          "name": "Top Header 2",
+          "file": "top-header-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Grid V2 Style 3",
+          "file": "albums-grid-v2-style-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Grid V4 Style 2",
+          "file": "albums-grid-v4-style-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Top Header 3",
+          "file": "top-header-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 10",
+          "file": "home-10.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Grid V3",
+          "file": "albums-grid-v3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 4",
+          "file": "home-4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 6",
+          "file": "home-6.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Grid V2 Style 2",
+          "file": "albums-grid-v2-style-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Grid 4Cols",
+          "file": "albums-grid-4cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 9",
+          "file": "home-9.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Grid V2",
+          "file": "albums-grid-v2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Faq Page",
+          "file": "faq-page.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Masonry 4Cols Fullscreen",
+          "file": "portfolio-masonry-4cols-fullscreen.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Grid 4Cols Fullscreen",
+          "file": "portfolio-grid-4cols-fullscreen.html",
+          "isIndex": false
+        },
+        {
+          "name": "Albums Masonry V2 2Cols",
+          "file": "albums-masonry-v2-2cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Grid 3Cols",
+          "file": "portfolio-grid-3cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 11",
+          "file": "home-11.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        },
+        {
+          "name": "About Us 2",
+          "file": "about-us-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Masonry 3Cols",
+          "file": "portfolio-masonry-3cols.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:54.071318",
+      "updated_at": "2025-12-29T03:28:54.071326"
+    },
+    {
+      "id": "katerina_portfolio",
+      "name": "Katerina Photography Portfolio",
+      "slug": "katerina-portfolio",
+      "description": "Photography portfolio site template",
+      "category": "portfolio",
+      "tags": [
+        "portfolio",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/katerina-portfolio",
+      "features": [
+        "Photo Gallery",
+        "Portfolio Showcase",
+        "Contact Form",
+        "Responsive Design"
+      ],
+      "pages": [
+        {
+          "name": "Index Video",
+          "file": "index-video.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index Image",
+          "file": "index-image.html",
+          "isIndex": false
+        },
+        {
+          "name": "Shop",
+          "file": "shop.html",
+          "isIndex": false
+        },
+        {
+          "name": "Shop Checkout",
+          "file": "shop-checkout.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Justified",
+          "file": "portfolio-justified.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "404",
+          "file": "404.html",
+          "isIndex": false
+        },
+        {
+          "name": "Shop Cart",
+          "file": "shop-cart.html",
+          "isIndex": false
+        },
+        {
+          "name": "Single Project",
+          "file": "single-project.html",
+          "isIndex": false
+        },
+        {
+          "name": "Single Post",
+          "file": "single-post.html",
+          "isIndex": false
+        },
+        {
+          "name": "Shop Wide",
+          "file": "shop-wide.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Portfolio Sequential",
+          "file": "portfolio-sequential.html",
+          "isIndex": false
+        },
+        {
+          "name": "Single Product",
+          "file": "single-product.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio",
+          "file": "portfolio.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        },
+        {
+          "name": "Styleguide",
+          "file": "styleguide.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:54.357077",
+      "updated_at": "2025-12-29T03:28:54.357085"
+    },
+    {
+      "id": "knowledge_desk",
+      "name": "Knowledge Desk",
+      "slug": "knowledge-desk",
+      "description": "Ultimate knowledgebase and documentation template",
+      "category": "knowledgebase",
+      "tags": [
+        "knowledgebase",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/knowledge-desk",
+      "features": [
+        "Search Functionality",
+        "Category Navigation",
+        "FAQ Section",
+        "Documentation Layout"
+      ],
+      "pages": [
+        {
+          "name": "Faq",
+          "file": "faq.html",
+          "isIndex": false
+        },
+        {
+          "name": "Forum",
+          "file": "forum.html",
+          "isIndex": false
+        },
+        {
+          "name": "Element Counter",
+          "file": "element-counter.html",
+          "isIndex": false
+        },
+        {
+          "name": "Kb Single",
+          "file": "kb-single.html",
+          "isIndex": false
+        },
+        {
+          "name": "About Us",
+          "file": "about-us.html",
+          "isIndex": false
+        },
+        {
+          "name": "Element Info Box",
+          "file": "element-info-box.html",
+          "isIndex": false
+        },
+        {
+          "name": "Element Testimonial",
+          "file": "element-testimonial.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 3",
+          "file": "home-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 7",
+          "file": "home-7.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 2",
+          "file": "home-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Element Cta",
+          "file": "element-cta.html",
+          "isIndex": false
+        },
+        {
+          "name": "Single",
+          "file": "single.html",
+          "isIndex": false
+        },
+        {
+          "name": "404",
+          "file": "404.html",
+          "isIndex": false
+        },
+        {
+          "name": "Element About Us",
+          "file": "element-about-us.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 5",
+          "file": "home-5.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 8",
+          "file": "home-8.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ask Question",
+          "file": "ask-question.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Forum Single",
+          "file": "forum-single.html",
+          "isIndex": false
+        },
+        {
+          "name": "Element Team",
+          "file": "element-team.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 4",
+          "file": "home-4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 6",
+          "file": "home-6.html",
+          "isIndex": false
+        },
+        {
+          "name": "Kb Category",
+          "file": "kb-category.html",
+          "isIndex": false
+        },
+        {
+          "name": "Element Logo",
+          "file": "element-logo.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:55.024650",
+      "updated_at": "2025-12-29T03:28:55.024658"
+    },
+    {
+      "id": "mega_industry",
+      "name": "Mega Industry",
+      "slug": "mega-industry",
+      "description": "Industry and factory business template",
+      "category": "business",
+      "tags": [
+        "business",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/mega-industry",
+      "features": [
+        "Service Showcase",
+        "Project Portfolio",
+        "Team Section",
+        "Industrial Design"
+      ],
+      "pages": [
+        {
+          "name": "Faq",
+          "file": "faq.html",
+          "isIndex": false
+        },
+        {
+          "name": "Time Line",
+          "file": "time-line.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 3",
+          "file": "index-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Projects S1",
+          "file": "projects-s1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Right Sidebar",
+          "file": "blog-right-sidebar.html",
+          "isIndex": false
+        },
+        {
+          "name": "Clients",
+          "file": "clients.html",
+          "isIndex": false
+        },
+        {
+          "name": "Testimonials S1",
+          "file": "testimonials-s1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Testimonials S2",
+          "file": "testimonials-s2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Single",
+          "file": "blog-single.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Projects S2",
+          "file": "projects-s2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Team",
+          "file": "team.html",
+          "isIndex": false
+        },
+        {
+          "name": "Careers",
+          "file": "careers.html",
+          "isIndex": false
+        },
+        {
+          "name": "About",
+          "file": "about.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Left Sidebar",
+          "file": "blog-left-sidebar.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        },
+        {
+          "name": "Projects S3",
+          "file": "projects-s3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Service Single",
+          "file": "service-single.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 2",
+          "file": "index-2.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {
+        "full-width": "Mega Industry - Placeholder/Mega Industry - Placeholder/01_full-width/mega-industry",
+        "boxed": "Mega Industry - Placeholder/Mega Industry - Placeholder/02_boxlayout/mega-industry"
+      },
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:55.508030",
+      "updated_at": "2025-12-29T03:28:55.508039"
+    },
+    {
+      "id": "metier_resume",
+      "name": "Metier Portfolio Resume",
+      "slug": "metier-resume",
+      "description": "Portfolio and resume template with Bootstrap 5",
+      "category": "portfolio",
+      "tags": [
+        "portfolio",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/metier-resume",
+      "features": [
+        "Resume Layout",
+        "Skills Section",
+        "Experience Timeline",
+        "Contact Form"
+      ],
+      "pages": [
+        {
+          "name": "Services",
+          "file": "services.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Standard",
+          "file": "blog-standard.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 3",
+          "file": "index-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio 3",
+          "file": "portfolio-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Services Details",
+          "file": "services-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Details 2",
+          "file": "portfolio-details-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Portfolio 2",
+          "file": "portfolio-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Details",
+          "file": "portfolio-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "About",
+          "file": "about.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio 1",
+          "file": "portfolio-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Details",
+          "file": "blog-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        },
+        {
+          "name": "Error",
+          "file": "error.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 2",
+          "file": "index-2.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:55.809848",
+      "updated_at": "2025-12-29T03:28:55.809857"
+    },
+    {
+      "id": "mremot_salon",
+      "name": "Mremot Hair Salon",
+      "slug": "mremot-salon",
+      "description": "Hair salon and barber shop HTML template",
+      "category": "beauty",
+      "tags": [
+        "beauty",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/mremot-salon",
+      "features": [
+        "Service Menu",
+        "Booking System",
+        "Gallery",
+        "Team Profiles"
+      ],
+      "pages": [
+        {
+          "name": "Blog 2",
+          "file": "blog-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Feature Element 2",
+          "file": "feature-element-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Team Element 1",
+          "file": "team-element-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Service Details 6",
+          "file": "service-details-6.html",
+          "isIndex": false
+        },
+        {
+          "name": "Service",
+          "file": "service.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery",
+          "file": "gallery.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Shop Element 1",
+          "file": "shop-element-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Team Element 2",
+          "file": "team-element-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Shop Element 2",
+          "file": "shop-element-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Service Element 2",
+          "file": "service-element-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Funfact Element 1",
+          "file": "funfact-element-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index Onepage",
+          "file": "index-onepage.html",
+          "isIndex": false
+        },
+        {
+          "name": "Service Details 4",
+          "file": "service-details-4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Service Details",
+          "file": "service-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "About Element 2",
+          "file": "about-element-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Service Element 1",
+          "file": "service-element-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Testimonial Element",
+          "file": "testimonial-element.html",
+          "isIndex": false
+        },
+        {
+          "name": "Team",
+          "file": "team.html",
+          "isIndex": false
+        },
+        {
+          "name": "About",
+          "file": "about.html",
+          "isIndex": false
+        },
+        {
+          "name": "Service Details 3",
+          "file": "service-details-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Service Details 5",
+          "file": "service-details-5.html",
+          "isIndex": false
+        },
+        {
+          "name": "Service Details 2",
+          "file": "service-details-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Clients Element",
+          "file": "clients-element.html",
+          "isIndex": false
+        },
+        {
+          "name": "News Element 1",
+          "file": "news-element-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Funfact Element 2",
+          "file": "funfact-element-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Details",
+          "file": "blog-details.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index Rtl",
+          "file": "index-rtl.html",
+          "isIndex": false
+        },
+        {
+          "name": "About Element 1",
+          "file": "about-element-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Error",
+          "file": "error.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 2",
+          "file": "index-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "News Element 2",
+          "file": "news-element-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Feature Element 1",
+          "file": "feature-element-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Flaticon",
+          "file": "assets/fonts/flaticon.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:56.851606",
+      "updated_at": "2025-12-29T03:28:56.851616"
+    },
+    {
+      "id": "qash_crypto_dashboard",
+      "name": "Qash Crypto Dashboard",
+      "slug": "qash-crypto-dashboard",
+      "description": "Cryptocurrency exchange dashboard template",
+      "category": "dashboard",
+      "tags": [
+        "dashboard",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/qash-crypto-dashboard",
+      "features": [
+        "Trading Interface",
+        "Wallet Overview",
+        "Charts",
+        "Transaction History"
+      ],
+      "pages": [
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:56.854033",
+      "updated_at": "2025-12-29T03:28:56.854038"
+    },
+    {
+      "id": "delizus_restaurant",
+      "name": "Delizus Restaurant",
+      "slug": "delizus-restaurant",
+      "description": "Restaurant website template with dark and light themes",
+      "category": "restaurant",
+      "tags": [
+        "restaurant",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/delizus-restaurant",
+      "features": [
+        "Menu Display",
+        "Reservation",
+        "Gallery",
+        "Dark/Light Theme"
+      ],
+      "pages": [
+        {
+          "name": "Event",
+          "file": "event.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 3",
+          "file": "index-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Menu Thumbnails",
+          "file": "menu-thumbnails.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Menu",
+          "file": "menu.html",
+          "isIndex": false
+        },
+        {
+          "name": "Menu Single",
+          "file": "menu-single.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "About",
+          "file": "about.html",
+          "isIndex": false
+        },
+        {
+          "name": "Book",
+          "file": "book.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        },
+        {
+          "name": "Menu Tabs",
+          "file": "menu-tabs.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 2",
+          "file": "index-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "fonts/elegant_font/HTML_CSS/index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Index",
+          "file": "fonts/et-line-font/index.html",
+          "isIndex": true
+        }
+      ],
+      "variants": {
+        "dark": "Delizus/HTML-dark",
+        "light": "Delizus/HTML-light"
+      },
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:57.353247",
+      "updated_at": "2025-12-29T03:28:57.353254"
+    },
+    {
+      "id": "resteto_restaurant",
+      "name": "Resteto Restaurant",
+      "slug": "resteto-restaurant",
+      "description": "One-page restaurant premium template",
+      "category": "restaurant",
+      "tags": [
+        "restaurant",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/resteto-restaurant",
+      "features": [
+        "One Page Design",
+        "Parallax Effects",
+        "Video Background",
+        "Menu Section"
+      ],
+      "pages": [
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        }
+      ],
+      "variants": {
+        "default": "default",
+        "parallax": "parallax-page",
+        "video": "video-page"
+      },
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:57.394478",
+      "updated_at": "2025-12-29T03:28:57.394487"
+    },
+    {
+      "id": "restory_cafe",
+      "name": "Restory Restaurant Cafe",
+      "slug": "restory-cafe",
+      "description": "Restaurant and cafe HTML5 template",
+      "category": "restaurant",
+      "tags": [
+        "restaurant",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/restory-cafe",
+      "features": [
+        "Menu Display",
+        "About Section",
+        "Gallery",
+        "Contact Form"
+      ],
+      "pages": [
+        {
+          "name": "Reservation",
+          "file": "reservation.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Single Post",
+          "file": "single-post.html",
+          "isIndex": false
+        },
+        {
+          "name": "Menu",
+          "file": "menu.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "About",
+          "file": "about.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:57.532699",
+      "updated_at": "2025-12-29T03:28:57.532705"
+    },
+    {
+      "id": "rex_portfolio",
+      "name": "Rex Minimal Portfolio",
+      "slug": "rex-portfolio",
+      "description": "Clean and minimal portfolio HTML5 template",
+      "category": "portfolio",
+      "tags": [
+        "portfolio",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/rex-portfolio",
+      "features": [
+        "Minimal Design",
+        "Portfolio Grid",
+        "About Section",
+        "Contact Form"
+      ],
+      "pages": [
+        {
+          "name": "Blog Post Format",
+          "file": "blog-post-format.html",
+          "isIndex": false
+        },
+        {
+          "name": "Shop",
+          "file": "shop.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Classic",
+          "file": "blog-classic.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact 2",
+          "file": "contact-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 1",
+          "file": "index-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Creative",
+          "file": "portfolio-creative.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Creative",
+          "file": "blog-creative.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Full Width",
+          "file": "blog-full-width.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Single 5",
+          "file": "portfolio-single-5.html",
+          "isIndex": false
+        },
+        {
+          "name": "Single Post",
+          "file": "single-post.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Single 3",
+          "file": "portfolio-single-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Stretch",
+          "file": "portfolio-stretch.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Portfolio Single 1",
+          "file": "portfolio-single-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Minimal",
+          "file": "portfolio-minimal.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Single 4",
+          "file": "portfolio-single-4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Alternative",
+          "file": "portfolio-alternative.html",
+          "isIndex": false
+        },
+        {
+          "name": "About",
+          "file": "about.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Single 2",
+          "file": "portfolio-single-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Classic",
+          "file": "portfolio-classic.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Minimal",
+          "file": "blog-minimal.html",
+          "isIndex": false
+        },
+        {
+          "name": "Single Product",
+          "file": "single-product.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Grid",
+          "file": "blog-grid.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index 2",
+          "file": "index-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact 1",
+          "file": "contact-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Loadmore Portfolio Classic",
+          "file": "ajax-content/loadMore-Portfolio-Classic.html",
+          "isIndex": false
+        },
+        {
+          "name": "Loadmore Shop",
+          "file": "ajax-content/loadMore-Shop.html",
+          "isIndex": false
+        },
+        {
+          "name": "Loadmore Portfolio Minimal",
+          "file": "ajax-content/loadMore-Portfolio-Minimal.html",
+          "isIndex": false
+        },
+        {
+          "name": "Loadmore Portfolio Creative",
+          "file": "ajax-content/loadMore-Portfolio-Creative.html",
+          "isIndex": false
+        },
+        {
+          "name": "Loadmore Blog Creative",
+          "file": "ajax-content/loadMore-Blog-Creative.html",
+          "isIndex": false
+        },
+        {
+          "name": "Loadmore Blog Classic",
+          "file": "ajax-content/loadMore-Blog-Classic.html",
+          "isIndex": false
+        },
+        {
+          "name": "Loadmore Portfolio Alternative",
+          "file": "ajax-content/loadMore-Portfolio-Alternative.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:28:58.096602",
+      "updated_at": "2025-12-29T03:28:58.096610"
+    },
+    {
+      "id": "symox_admin",
+      "name": "Symox Admin Dashboard",
+      "slug": "symox-admin",
+      "description": "Admin dashboard template with multiple features",
+      "category": "dashboard",
+      "tags": [
+        "dashboard",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/symox-admin",
+      "features": [
+        "Multiple Layouts",
+        "Charts & Graphs",
+        "Tables",
+        "Forms"
+      ],
+      "pages": [
+        {
+          "name": "Email Inbox",
+          "file": "email-inbox.html",
+          "isIndex": false
+        },
+        {
+          "name": "Extended Rangeslider",
+          "file": "extended-rangeslider.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Cards",
+          "file": "ui-cards.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pages Pricing",
+          "file": "pages-pricing.html",
+          "isIndex": false
+        },
+        {
+          "name": "Charts Apex",
+          "file": "charts-apex.html",
+          "isIndex": false
+        },
+        {
+          "name": "Extended Rating",
+          "file": "extended-rating.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui General",
+          "file": "ui-general.html",
+          "isIndex": false
+        },
+        {
+          "name": "Maps Vector",
+          "file": "maps-vector.html",
+          "isIndex": false
+        },
+        {
+          "name": "Form Wizard",
+          "file": "form-wizard.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Carousel",
+          "file": "ui-carousel.html",
+          "isIndex": false
+        },
+        {
+          "name": "Form Elements",
+          "file": "form-elements.html",
+          "isIndex": false
+        },
+        {
+          "name": "Form Uploads",
+          "file": "form-uploads.html",
+          "isIndex": false
+        },
+        {
+          "name": "Extended Sweet Alert",
+          "file": "extended-sweet-alert.html",
+          "isIndex": false
+        },
+        {
+          "name": "Icons Boxicons",
+          "file": "icons-boxicons.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pages Comingsoon",
+          "file": "pages-comingsoon.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ecommerce Shops",
+          "file": "ecommerce-shops.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Progressbars",
+          "file": "ui-progressbars.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth Lock Screen",
+          "file": "auth-lock-screen.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Modals",
+          "file": "ui-modals.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth Logout",
+          "file": "auth-logout.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth Register",
+          "file": "auth-register.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Buttons",
+          "file": "ui-buttons.html",
+          "isIndex": false
+        },
+        {
+          "name": "Apps Chat",
+          "file": "apps-chat.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Offcanvas",
+          "file": "ui-offcanvas.html",
+          "isIndex": false
+        },
+        {
+          "name": "Tables Advanced",
+          "file": "tables-advanced.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ecommerce Add Product",
+          "file": "ecommerce-add-product.html",
+          "isIndex": false
+        },
+        {
+          "name": "Icons Materialdesign",
+          "file": "icons-materialdesign.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Placeholders",
+          "file": "ui-placeholders.html",
+          "isIndex": false
+        },
+        {
+          "name": "Tables Basic",
+          "file": "tables-basic.html",
+          "isIndex": false
+        },
+        {
+          "name": "Icons Fontawesome",
+          "file": "icons-fontawesome.html",
+          "isIndex": false
+        },
+        {
+          "name": "Invoices List",
+          "file": "invoices-list.html",
+          "isIndex": false
+        },
+        {
+          "name": "Extended Lightbox",
+          "file": "extended-lightbox.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Tabs Accordions",
+          "file": "ui-tabs-accordions.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contacts Grid",
+          "file": "contacts-grid.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ecommerce Customers",
+          "file": "ecommerce-customers.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ecommerce Product Detail",
+          "file": "ecommerce-product-detail.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth Recoverpw",
+          "file": "auth-recoverpw.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Dropdowns",
+          "file": "ui-dropdowns.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pages 500",
+          "file": "pages-500.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ecommerce Orders",
+          "file": "ecommerce-orders.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contacts List",
+          "file": "contacts-list.html",
+          "isIndex": false
+        },
+        {
+          "name": "Icons Feather",
+          "file": "icons-feather.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contacts Profile",
+          "file": "contacts-profile.html",
+          "isIndex": false
+        },
+        {
+          "name": "Invoices Detail",
+          "file": "invoices-detail.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Icons Dripicons",
+          "file": "icons-dripicons.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Images",
+          "file": "ui-images.html",
+          "isIndex": false
+        },
+        {
+          "name": "Maps Leaflet",
+          "file": "maps-leaflet.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pages Faqs",
+          "file": "pages-faqs.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pages Starter",
+          "file": "pages-starter.html",
+          "isIndex": false
+        },
+        {
+          "name": "Form Editors",
+          "file": "form-editors.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth Login",
+          "file": "auth-login.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Grid",
+          "file": "ui-grid.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth Confirm Mail",
+          "file": "auth-confirm-mail.html",
+          "isIndex": false
+        },
+        {
+          "name": "Form Advanced",
+          "file": "form-advanced.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Alerts",
+          "file": "ui-alerts.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ecommerce Products",
+          "file": "ecommerce-products.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth Two Step Verification",
+          "file": "auth-two-step-verification.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Colors",
+          "file": "ui-colors.html",
+          "isIndex": false
+        },
+        {
+          "name": "Layouts Vertical",
+          "file": "layouts-vertical.html",
+          "isIndex": false
+        },
+        {
+          "name": "Apps Calendar",
+          "file": "apps-calendar.html",
+          "isIndex": false
+        },
+        {
+          "name": "Charts Chartjs",
+          "file": "charts-chartjs.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Typography",
+          "file": "ui-typography.html",
+          "isIndex": false
+        },
+        {
+          "name": "Maps Google",
+          "file": "maps-google.html",
+          "isIndex": false
+        },
+        {
+          "name": "Form Mask",
+          "file": "form-mask.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ecommerce Checkout",
+          "file": "ecommerce-checkout.html",
+          "isIndex": false
+        },
+        {
+          "name": "Extended Notifications",
+          "file": "extended-notifications.html",
+          "isIndex": false
+        },
+        {
+          "name": "Email Read",
+          "file": "email-read.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pages Maintenance",
+          "file": "pages-maintenance.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ecommerce Cart",
+          "file": "ecommerce-cart.html",
+          "isIndex": false
+        },
+        {
+          "name": "Auth Email Verification",
+          "file": "auth-email-verification.html",
+          "isIndex": false
+        },
+        {
+          "name": "Ui Video",
+          "file": "ui-video.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pages Timeline",
+          "file": "pages-timeline.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pages 404",
+          "file": "pages-404.html",
+          "isIndex": false
+        },
+        {
+          "name": "Form Validation",
+          "file": "form-validation.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:29:02.806572",
+      "updated_at": "2025-12-29T03:29:02.806579"
+    },
+    {
+      "id": "the_mist_coming_soon",
+      "name": "The Mist Coming Soon",
+      "slug": "the-mist-coming-soon",
+      "description": "Responsive coming soon page template",
+      "category": "coming-soon",
+      "tags": [
+        "coming-soon",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/the-mist-coming-soon",
+      "features": [
+        "Countdown Timer",
+        "Email Subscription",
+        "Video Background",
+        "Image Background"
+      ],
+      "pages": [
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        }
+      ],
+      "variants": {
+        "image": "The-Mist-v1-4-Template/image-background",
+        "video": "The-Mist-v1-4-Template/video-background"
+      },
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:29:02.828735",
+      "updated_at": "2025-12-29T03:29:02.828740"
+    },
+    {
+      "id": "the_summit_coming_soon",
+      "name": "The Summit Coming Soon",
+      "slug": "the-summit-coming-soon",
+      "description": "Responsive coming soon page with mountain theme",
+      "category": "coming-soon",
+      "tags": [
+        "coming-soon",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/the-summit-coming-soon",
+      "features": [
+        "Countdown Timer",
+        "Email Subscription",
+        "Video Background",
+        "Image Background"
+      ],
+      "pages": [
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        }
+      ],
+      "variants": {
+        "image": "The-Summit-v1-0-Template/image-background",
+        "video": "The-Summit-v1-0-Template/video-background"
+      },
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:29:02.852875",
+      "updated_at": "2025-12-29T03:29:02.852880"
+    },
+    {
+      "id": "the_wall_portfolio",
+      "name": "The Wall Photography",
+      "slug": "the-wall-portfolio",
+      "description": "Photography portfolio template with wall gallery layout",
+      "category": "portfolio",
+      "tags": [
+        "portfolio",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/the-wall-portfolio",
+      "features": [
+        "Wall Gallery",
+        "Lightbox",
+        "Portfolio Grid",
+        "Responsive Design"
+      ],
+      "pages": [
+        {
+          "name": "Index Hero Slider Zoom",
+          "file": "index-HERO-SLIDER-ZOOM.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index Hero Slider Split",
+          "file": "index-HERO-SLIDER-SPLIT.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index Image Wall Static",
+          "file": "index-IMAGE-WALL-STATIC.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index Kenburns Slideshow",
+          "file": "index-KENBURNS-SLIDESHOW.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index Hero Slider",
+          "file": "index-HERO-SLIDER.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index Single Image",
+          "file": "index-SINGLE-IMAGE.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index Hero Slider Image Video Thumbnail Strip",
+          "file": "index-HERO-SLIDER-IMAGE-VIDEO-THUMBNAIL-STRIP.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index Image Wall Slider",
+          "file": "index-IMAGE-WALL-SLIDER.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index Youtube Video",
+          "file": "index-YOUTUBE-VIDEO.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:29:03.484139",
+      "updated_at": "2025-12-29T03:29:03.484149"
+    },
+    {
+      "id": "tilia_wedding",
+      "name": "Tilia Wedding Photography",
+      "slug": "tilia-wedding",
+      "description": "Wedding photography portfolio template",
+      "category": "wedding",
+      "tags": [
+        "wedding",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/tilia-wedding",
+      "features": [
+        "Gallery Layouts",
+        "Wedding Themes",
+        "Portfolio Showcase",
+        "Contact Form"
+      ],
+      "pages": [
+        {
+          "name": "Top Header 1",
+          "file": "top-header-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Grid V2 4 Cols",
+          "file": "portfolio-grid-v2-4-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery Fullscreen",
+          "file": "gallery-fullscreen.html",
+          "isIndex": false
+        },
+        {
+          "name": "Pricing Plans",
+          "file": "pricing-plans.html",
+          "isIndex": false
+        },
+        {
+          "name": "About Me",
+          "file": "about-me.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery Masonry 5 Cols",
+          "file": "gallery-masonry-5-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "About Us",
+          "file": "about-us.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery Grid 4 Cols",
+          "file": "gallery-grid-4-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Classic",
+          "file": "blog-classic.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 3",
+          "file": "home-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact 2",
+          "file": "contact-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Team 1",
+          "file": "team-1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 7",
+          "file": "home-7.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Masonry V1 5 Cols",
+          "file": "portfolio-masonry-v1-5-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact 3",
+          "file": "contact-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Grid V1 5 Cols",
+          "file": "portfolio-grid-v1-5-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery Masonry 2 Cols",
+          "file": "gallery-masonry-2-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Grid 3 Cols",
+          "file": "blog-grid-3-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog",
+          "file": "blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 2",
+          "file": "home-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery Grid 5 Cols",
+          "file": "gallery-grid-5-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Top Header 4",
+          "file": "top-header-4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery Masonry 3 Cols",
+          "file": "gallery-masonry-3-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Slider",
+          "file": "portfolio-slider.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Single Post",
+          "file": "blog-single-post.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Grid V2 2 Cols",
+          "file": "portfolio-grid-v2-2-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Team 2",
+          "file": "team-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 5",
+          "file": "home-5.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 8",
+          "file": "home-8.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Masonry V1 3 Cols",
+          "file": "portfolio-masonry-v1-3-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog List",
+          "file": "blog-list.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Portfolio Grid V1 2 Cols",
+          "file": "portfolio-grid-v1-2-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home Video",
+          "file": "home-video.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Grid V1 4 Cols",
+          "file": "portfolio-grid-v1-4-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery Grid 1 2 Cols",
+          "file": "gallery-grid-1-2-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Grid V2 3 Cols",
+          "file": "portfolio-grid-v2-3-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Grid V1 3 Cols",
+          "file": "portfolio-grid-v1-3-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Top Header 2",
+          "file": "top-header-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Top Header 3",
+          "file": "top-header-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 10",
+          "file": "home-10.html",
+          "isIndex": false
+        },
+        {
+          "name": "Testimonials",
+          "file": "testimonials.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery Grid 2 Cols",
+          "file": "gallery-grid-2-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 4",
+          "file": "home-4.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 6",
+          "file": "home-6.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Masonry V1 4 Cols",
+          "file": "portfolio-masonry-v1-4-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery Justify",
+          "file": "gallery-justify.html",
+          "isIndex": false
+        },
+        {
+          "name": "Team 3",
+          "file": "team-3.html",
+          "isIndex": false
+        },
+        {
+          "name": "Home 9",
+          "file": "home-9.html",
+          "isIndex": false
+        },
+        {
+          "name": "Faq Page",
+          "file": "faq-page.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery Masonry 4 Cols",
+          "file": "gallery-masonry-4-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Testimonials 2",
+          "file": "testimonials-2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Grid V2 5 Cols",
+          "file": "portfolio-grid-v2-5-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio List Zigzag",
+          "file": "portfolio-list-zigzag.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery Slider",
+          "file": "gallery-slider.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        },
+        {
+          "name": "Gallery Grid 3 Cols",
+          "file": "gallery-grid-3-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "Portfolio Masonry V1 2 Cols",
+          "file": "portfolio-masonry-v1-2-cols.html",
+          "isIndex": false
+        },
+        {
+          "name": "About Us 2",
+          "file": "about-us-2.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:29:05.731119",
+      "updated_at": "2025-12-29T03:29:05.731128"
+    },
+    {
+      "id": "veril_construction",
+      "name": "Veril Construction",
+      "slug": "veril-construction",
+      "description": "Construction and industrial HTML template",
+      "category": "business",
+      "tags": [
+        "business",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/veril-construction",
+      "features": [
+        "Project Showcase",
+        "Service Listings",
+        "Team Section",
+        "Contact Form"
+      ],
+      "pages": [
+        {
+          "name": "Index1",
+          "file": "index1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Commingsoon",
+          "file": "commingsoon.html",
+          "isIndex": false
+        },
+        {
+          "name": "Faq",
+          "file": "faq.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index2",
+          "file": "index2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Service2",
+          "file": "service2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index3",
+          "file": "index3.html",
+          "isIndex": false
+        },
+        {
+          "name": "About1",
+          "file": "about1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Right Sidebar",
+          "file": "blog-right-sidebar.html",
+          "isIndex": false
+        },
+        {
+          "name": "About2",
+          "file": "about2.html",
+          "isIndex": false
+        },
+        {
+          "name": "404",
+          "file": "404.html",
+          "isIndex": false
+        },
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        },
+        {
+          "name": "Blog Grid View",
+          "file": "blog-grid-view.html",
+          "isIndex": false
+        },
+        {
+          "name": "Service1",
+          "file": "service1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Team",
+          "file": "team.html",
+          "isIndex": false
+        },
+        {
+          "name": "Single Blog",
+          "file": "single-blog.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Massonry View",
+          "file": "blog-massonry-view.html",
+          "isIndex": false
+        },
+        {
+          "name": "Projects2",
+          "file": "projects2.html",
+          "isIndex": false
+        },
+        {
+          "name": "Blog Left Sidebar",
+          "file": "blog-left-sidebar.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact",
+          "file": "contact.html",
+          "isIndex": false
+        },
+        {
+          "name": "Contact1",
+          "file": "contact1.html",
+          "isIndex": false
+        },
+        {
+          "name": "Projects1",
+          "file": "projects1.html",
+          "isIndex": false
+        }
+      ],
+      "variants": {},
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:29:06.285046",
+      "updated_at": "2025-12-29T03:29:06.285053"
+    },
+    {
+      "id": "woody_coming_soon",
+      "name": "Woody Coming Soon",
+      "slug": "woody-coming-soon",
+      "description": "Creative coming soon template with multiple animations",
+      "category": "coming-soon",
+      "tags": [
+        "coming-soon",
+        "html",
+        "responsive",
+        "oxsasa"
+      ],
+      "version": "1.0.0",
+      "author": "oxsasa",
+      "license": "Commercial",
+      "thumbnail": "thumbnail.png",
+      "preview_url": "/preview/woody-coming-soon",
+      "features": [
+        "Multiple Animations",
+        "Countdown Timer",
+        "Email Subscription",
+        "Particle Effects"
+      ],
+      "pages": [
+        {
+          "name": "Index",
+          "file": "index.html",
+          "isIndex": true
+        }
+      ],
+      "variants": {
+        "particles": "Woody - Creative Coming Soon HTML5 Template/template/Woody - Template (Particles Animation)",
+        "rain": "Woody - Creative Coming Soon HTML5 Template/template/Woody - Template  (Rain Animation)",
+        "constellation": "Woody - Creative Coming Soon HTML5 Template/template/Woody - Template  (Constellation Animation)",
+        "shooting-stars": "Woody - Creative Coming Soon HTML5 Template/template/Woody - Template (Shooting Stars Animation)"
+      },
+      "requirements": {
+        "browser": [
+          "Chrome 80+",
+          "Firefox 75+",
+          "Safari 13+",
+          "Edge 80+"
+        ]
+      },
+      "created_at": "2025-12-29T03:29:06.328730",
+      "updated_at": "2025-12-29T03:29:06.328737"
+    }
+  ]
+}

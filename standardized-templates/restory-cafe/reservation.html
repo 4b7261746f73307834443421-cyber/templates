@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="no-js" lang="en">
+<head>
+<title>Restory</title>
+<meta charset="utf-8"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<meta content="width=device-width, initial-scale=1, maximum-scale=1" name="viewport"/>
+<link href="css/restory-assets.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet" type="text/css"/>
+<script src="js/restory-assets.min.js"></script>
+<script src="js/script.js" type="text/javascript"></script>
+<style id="oxsasa-variables">
+/* Oxsasa Theme Variables - Customizable via config.json */
+:root {
+  /* Primary Colors */
+  --oxsasa-primary: #007bff;
+  --oxsasa-primary-dark: #0056b3;
+  --oxsasa-primary-light: #66b3ff;
+  
+  /* Secondary Colors */
+  --oxsasa-secondary: #6c757d;
+  --oxsasa-secondary-dark: #545b62;
+  --oxsasa-secondary-light: #adb5bd;
+  
+  /* Accent Colors */
+  --oxsasa-accent: #28a745;
+  --oxsasa-warning: #ffc107;
+  --oxsasa-danger: #dc3545;
+  --oxsasa-info: #17a2b8;
+  
+  /* Background Colors */
+  --oxsasa-bg-primary: #ffffff;
+  --oxsasa-bg-secondary: #f8f9fa;
+  --oxsasa-bg-dark: #343a40;
+  
+  /* Text Colors */
+  --oxsasa-text-primary: #212529;
+  --oxsasa-text-secondary: #6c757d;
+  --oxsasa-text-light: #ffffff;
+  --oxsasa-text-muted: #adb5bd;
+  
+  /* Typography */
+  --oxsasa-font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --oxsasa-font-secondary: 'Playfair Display', Georgia, serif;
+  --oxsasa-font-mono: 'Fira Code', 'Courier New', monospace;
+  
+  /* Spacing */
+  --oxsasa-spacing-xs: 0.25rem;
+  --oxsasa-spacing-sm: 0.5rem;
+  --oxsasa-spacing-md: 1rem;
+  --oxsasa-spacing-lg: 1.5rem;
+  --oxsasa-spacing-xl: 3rem;
+  
+  /* Border Radius */
+  --oxsasa-radius-sm: 0.25rem;
+  --oxsasa-radius-md: 0.5rem;
+  --oxsasa-radius-lg: 1rem;
+  --oxsasa-radius-full: 9999px;
+  
+  /* Shadows */
+  --oxsasa-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --oxsasa-shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --oxsasa-shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  
+  /* Transitions */
+  --oxsasa-transition-fast: 150ms ease;
+  --oxsasa-transition-normal: 300ms ease;
+  --oxsasa-transition-slow: 500ms ease;
+}
+
+/* Oxsasa Footer Branding */
+.oxsasa-footer-branding {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: var(--oxsasa-text-secondary);
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  margin-top: 1rem;
+}
+
+.oxsasa-footer-branding a {
+  color: var(--oxsasa-primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.oxsasa-footer-branding a:hover {
+  text-decoration: underline;
+}
+</style></head>
+<body>
+<!-- Container -->
+<div id="container">
+<!-- Header
+		    ================================================== -->
+<header class="clearfix trans">
+<nav class="navbar navbar-default navbar-fixed-top" role="navigation">
+<div class="container">
+<div class="inner-navbar">
+<!-- Brand and toggle get grouped for better mobile display -->
+<div class="navbar-header">
+<button class="navbar-toggle collapsed" data-target="#bs-example-navbar-collapse-1" data-toggle="collapse" type="button">
+<span class="sr-only">Toggle navigation</span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+<a class="navbar-brand" href="index.html">Restory</a>
+</div>
+<!-- Collect the nav links, forms, and other content for toggling -->
+<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+<ul class="nav navbar-nav navbar-right navigate-section">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a class="active" href="reservation.html">Reservation</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Location</a></li>
+</ul>
+</div><!-- /.navbar-collapse -->
+</div>
+</div><!-- /.container -->
+</nav>
+</header>
+<!-- End Header -->
+<!-- page-banner-section 
+			================================================== -->
+<section class="page-banner-section reservation">
+<div class="container">
+<h1>Reservation</h1>
+<h3>Book a table online</h3>
+</div>
+</section>
+<!-- End page-banner section -->
+<!-- reservation-section 
+			================================================== -->
+<section class="reservation-section">
+<div class="container">
+<form id="reservation-form">
+<h3>Opening Hour 8:00 AM - 10:00 PM, every day on week.</h3>
+<div class="row">
+<div class="col-sm-6">
+<input id="name" name="name" placeholder="Your Name" type="text"/>
+</div>
+<div class="col-sm-6">
+<input id="mail" name="mail" placeholder="Email Address" type="text"/>
+</div>
+<div class="col-sm-6">
+<input id="date" name="date" placeholder="Date" type="text"/>
+</div>
+<div class="col-sm-6">
+<input id="time" name="time" placeholder="Time" type="text"/>
+</div>
+<div class="col-sm-6">
+<input id="guests" name="guests" placeholder="Guests" type="text"/>
+</div>
+<div class="col-sm-6">
+<input id="phone-number" name="phone-number" placeholder="Phone Number" type="text"/>
+</div>
+</div>
+<div class="center-area">
+<input id="submit_reservation" type="submit" value="Make Reservation"/>
+</div>
+<div class="message alert" id="msg">
+</div>
+</form>
+</div>
+</section>
+<!-- End reservation section -->
+<!-- footer 
+			================================================== -->
+<footer>
+<div class="instagram-widget">
+<h3>@restory_instagram</h3>
+<ul>
+<li>
+<img alt="" src="upload/instagram/1.jpg"/>
+<div class="hover-box">
+<a href="#">
+<i aria-hidden="true" class="fa fa-heart-o"></i><span class="numb-like">144</span>
+<span class="numb-comm">21</span><i aria-hidden="true" class="fa fa-comment-o"></i>
+</a>
+</div>
+</li>
+<li>
+<img alt="" src="upload/instagram/2.jpg"/>
+<div class="hover-box">
+<a href="#">
+<i aria-hidden="true" class="fa fa-heart-o"></i><span class="numb-like">144</span>
+<span class="numb-comm">21</span><i aria-hidden="true" class="fa fa-comment-o"></i>
+</a>
+</div>
+</li>
+<li>
+<img alt="" src="upload/instagram/3.jpg"/>
+<div class="hover-box">
+<a href="#">
+<i aria-hidden="true" class="fa fa-heart-o"></i><span class="numb-like">144</span>
+<span class="numb-comm">21</span><i aria-hidden="true" class="fa fa-comment-o"></i>
+</a>
+</div>
+</li>
+<li>
+<img alt="" src="upload/instagram/4.jpg"/>
+<div class="hover-box">
+<a href="#">
+<i aria-hidden="true" class="fa fa-heart-o"></i><span class="numb-like">144</span>
+<span class="numb-comm">21</span><i aria-hidden="true" class="fa fa-comment-o"></i>
+</a>
+</div>
+</li>
+<li>
+<img alt="" src="upload/instagram/5.jpg"/>
+<div class="hover-box">
+<a href="#">
+<i aria-hidden="true" class="fa fa-heart-o"></i><span class="numb-like">144</span>
+<span class="numb-comm">21</span><i aria-hidden="true" class="fa fa-comment-o"></i>
+</a>
+</div>
+</li>
+<li>
+<img alt="" src="upload/instagram/6.jpg"/>
+<div class="hover-box">
+<a href="#">
+<i aria-hidden="true" class="fa fa-heart-o"></i><span class="numb-like">144</span>
+<span class="numb-comm">21</span><i aria-hidden="true" class="fa fa-comment-o"></i>
+</a>
+</div>
+</li>
+<li>
+<img alt="" src="upload/instagram/7.jpg"/>
+<div class="hover-box">
+<a href="#">
+<i aria-hidden="true" class="fa fa-heart-o"></i><span class="numb-like">144</span>
+<span class="numb-comm">21</span><i aria-hidden="true" class="fa fa-comment-o"></i>
+</a>
+</div>
+</li>
+<li>
+<img alt="" src="upload/instagram/8.jpg"/>
+<div class="hover-box">
+<a href="#">
+<i aria-hidden="true" class="fa fa-heart-o"></i><span class="numb-like">144</span>
+<span class="numb-comm">21</span><i aria-hidden="true" class="fa fa-comment-o"></i>
+</a>
+</div>
+</li>
+</ul>
+</div>
+<div class="last-line">
+<div class="container">
+<div class="row">
+<div class="col-md-6">
+<p>© 2017 restory. All rights reserved. Template by Nunforest.</p>
+</div>
+<div class="col-md-6">
+<ul class="social-icons">
+<li><a href="#">Facebook</a></li>
+<li><a href="#">Twitter</a></li>
+<li><a href="#">Pinteres</a></li>
+<li><a href="#">Google+</a></li>
+<li><a href="#">Instagram</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="oxsasa-footer-branding">
+  Powered by <a href="https://oxsasa.com" rel="noopener" target="_blank">oxsasa</a>
+</div></footer>
+<!-- End footer -->
+</div>
+<!-- End Container -->
+</body>
+</html>

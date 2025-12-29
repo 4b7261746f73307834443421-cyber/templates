@@ -1,0 +1,45 @@
+{
+  "id": "the_summit_coming_soon",
+  "name": "The Summit Coming Soon",
+  "slug": "the-summit-coming-soon",
+  "description": "Responsive coming soon page with mountain theme",
+  "category": "coming-soon",
+  "tags": [
+    "coming-soon",
+    "html",
+    "responsive",
+    "oxsasa"
+  ],
+  "version": "1.0.0",
+  "author": "oxsasa",
+  "license": "Commercial",
+  "thumbnail": "thumbnail.png",
+  "preview_url": "/preview/the-summit-coming-soon",
+  "features": [
+    "Countdown Timer",
+    "Email Subscription",
+    "Video Background",
+    "Image Background"
+  ],
+  "pages": [
+    {
+      "name": "Index",
+      "file": "index.html",
+      "isIndex": true
+    }
+  ],
+  "variants": {
+    "image": "The-Summit-v1-0-Template/image-background",
+    "video": "The-Summit-v1-0-Template/video-background"
+  },
+  "requirements": {
+    "browser": [
+      "Chrome 80+",
+      "Firefox 75+",
+      "Safari 13+",
+      "Edge 80+"
+    ]
+  },
+  "created_at": "2025-12-29T03:29:02.852875",
+  "updated_at": "2025-12-29T03:29:02.852880"
+}

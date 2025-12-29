@@ -1,0 +1,412 @@
+{
+  "id": "symox_admin",
+  "name": "Symox Admin Dashboard",
+  "slug": "symox-admin",
+  "description": "Admin dashboard template with multiple features",
+  "category": "dashboard",
+  "tags": [
+    "dashboard",
+    "html",
+    "responsive",
+    "oxsasa"
+  ],
+  "version": "1.0.0",
+  "author": "oxsasa",
+  "license": "Commercial",
+  "thumbnail": "thumbnail.png",
+  "preview_url": "/preview/symox-admin",
+  "features": [
+    "Multiple Layouts",
+    "Charts & Graphs",
+    "Tables",
+    "Forms"
+  ],
+  "pages": [
+    {
+      "name": "Email Inbox",
+      "file": "email-inbox.html",
+      "isIndex": false
+    },
+    {
+      "name": "Extended Rangeslider",
+      "file": "extended-rangeslider.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Cards",
+      "file": "ui-cards.html",
+      "isIndex": false
+    },
+    {
+      "name": "Pages Pricing",
+      "file": "pages-pricing.html",
+      "isIndex": false
+    },
+    {
+      "name": "Charts Apex",
+      "file": "charts-apex.html",
+      "isIndex": false
+    },
+    {
+      "name": "Extended Rating",
+      "file": "extended-rating.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui General",
+      "file": "ui-general.html",
+      "isIndex": false
+    },
+    {
+      "name": "Maps Vector",
+      "file": "maps-vector.html",
+      "isIndex": false
+    },
+    {
+      "name": "Form Wizard",
+      "file": "form-wizard.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Carousel",
+      "file": "ui-carousel.html",
+      "isIndex": false
+    },
+    {
+      "name": "Form Elements",
+      "file": "form-elements.html",
+      "isIndex": false
+    },
+    {
+      "name": "Form Uploads",
+      "file": "form-uploads.html",
+      "isIndex": false
+    },
+    {
+      "name": "Extended Sweet Alert",
+      "file": "extended-sweet-alert.html",
+      "isIndex": false
+    },
+    {
+      "name": "Icons Boxicons",
+      "file": "icons-boxicons.html",
+      "isIndex": false
+    },
+    {
+      "name": "Pages Comingsoon",
+      "file": "pages-comingsoon.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ecommerce Shops",
+      "file": "ecommerce-shops.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Progressbars",
+      "file": "ui-progressbars.html",
+      "isIndex": false
+    },
+    {
+      "name": "Auth Lock Screen",
+      "file": "auth-lock-screen.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Modals",
+      "file": "ui-modals.html",
+      "isIndex": false
+    },
+    {
+      "name": "Auth Logout",
+      "file": "auth-logout.html",
+      "isIndex": false
+    },
+    {
+      "name": "Auth Register",
+      "file": "auth-register.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Buttons",
+      "file": "ui-buttons.html",
+      "isIndex": false
+    },
+    {
+      "name": "Apps Chat",
+      "file": "apps-chat.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Offcanvas",
+      "file": "ui-offcanvas.html",
+      "isIndex": false
+    },
+    {
+      "name": "Tables Advanced",
+      "file": "tables-advanced.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ecommerce Add Product",
+      "file": "ecommerce-add-product.html",
+      "isIndex": false
+    },
+    {
+      "name": "Icons Materialdesign",
+      "file": "icons-materialdesign.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Placeholders",
+      "file": "ui-placeholders.html",
+      "isIndex": false
+    },
+    {
+      "name": "Tables Basic",
+      "file": "tables-basic.html",
+      "isIndex": false
+    },
+    {
+      "name": "Icons Fontawesome",
+      "file": "icons-fontawesome.html",
+      "isIndex": false
+    },
+    {
+      "name": "Invoices List",
+      "file": "invoices-list.html",
+      "isIndex": false
+    },
+    {
+      "name": "Extended Lightbox",
+      "file": "extended-lightbox.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Tabs Accordions",
+      "file": "ui-tabs-accordions.html",
+      "isIndex": false
+    },
+    {
+      "name": "Contacts Grid",
+      "file": "contacts-grid.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ecommerce Customers",
+      "file": "ecommerce-customers.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ecommerce Product Detail",
+      "file": "ecommerce-product-detail.html",
+      "isIndex": false
+    },
+    {
+      "name": "Auth Recoverpw",
+      "file": "auth-recoverpw.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Dropdowns",
+      "file": "ui-dropdowns.html",
+      "isIndex": false
+    },
+    {
+      "name": "Pages 500",
+      "file": "pages-500.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ecommerce Orders",
+      "file": "ecommerce-orders.html",
+      "isIndex": false
+    },
+    {
+      "name": "Contacts List",
+      "file": "contacts-list.html",
+      "isIndex": false
+    },
+    {
+      "name": "Icons Feather",
+      "file": "icons-feather.html",
+      "isIndex": false
+    },
+    {
+      "name": "Contacts Profile",
+      "file": "contacts-profile.html",
+      "isIndex": false
+    },
+    {
+      "name": "Invoices Detail",
+      "file": "invoices-detail.html",
+      "isIndex": false
+    },
+    {
+      "name": "Index",
+      "file": "index.html",
+      "isIndex": true
+    },
+    {
+      "name": "Icons Dripicons",
+      "file": "icons-dripicons.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Images",
+      "file": "ui-images.html",
+      "isIndex": false
+    },
+    {
+      "name": "Maps Leaflet",
+      "file": "maps-leaflet.html",
+      "isIndex": false
+    },
+    {
+      "name": "Pages Faqs",
+      "file": "pages-faqs.html",
+      "isIndex": false
+    },
+    {
+      "name": "Pages Starter",
+      "file": "pages-starter.html",
+      "isIndex": false
+    },
+    {
+      "name": "Form Editors",
+      "file": "form-editors.html",
+      "isIndex": false
+    },
+    {
+      "name": "Auth Login",
+      "file": "auth-login.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Grid",
+      "file": "ui-grid.html",
+      "isIndex": false
+    },
+    {
+      "name": "Auth Confirm Mail",
+      "file": "auth-confirm-mail.html",
+      "isIndex": false
+    },
+    {
+      "name": "Form Advanced",
+      "file": "form-advanced.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Alerts",
+      "file": "ui-alerts.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ecommerce Products",
+      "file": "ecommerce-products.html",
+      "isIndex": false
+    },
+    {
+      "name": "Auth Two Step Verification",
+      "file": "auth-two-step-verification.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Colors",
+      "file": "ui-colors.html",
+      "isIndex": false
+    },
+    {
+      "name": "Layouts Vertical",
+      "file": "layouts-vertical.html",
+      "isIndex": false
+    },
+    {
+      "name": "Apps Calendar",
+      "file": "apps-calendar.html",
+      "isIndex": false
+    },
+    {
+      "name": "Charts Chartjs",
+      "file": "charts-chartjs.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Typography",
+      "file": "ui-typography.html",
+      "isIndex": false
+    },
+    {
+      "name": "Maps Google",
+      "file": "maps-google.html",
+      "isIndex": false
+    },
+    {
+      "name": "Form Mask",
+      "file": "form-mask.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ecommerce Checkout",
+      "file": "ecommerce-checkout.html",
+      "isIndex": false
+    },
+    {
+      "name": "Extended Notifications",
+      "file": "extended-notifications.html",
+      "isIndex": false
+    },
+    {
+      "name": "Email Read",
+      "file": "email-read.html",
+      "isIndex": false
+    },
+    {
+      "name": "Pages Maintenance",
+      "file": "pages-maintenance.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ecommerce Cart",
+      "file": "ecommerce-cart.html",
+      "isIndex": false
+    },
+    {
+      "name": "Auth Email Verification",
+      "file": "auth-email-verification.html",
+      "isIndex": false
+    },
+    {
+      "name": "Ui Video",
+      "file": "ui-video.html",
+      "isIndex": false
+    },
+    {
+      "name": "Pages Timeline",
+      "file": "pages-timeline.html",
+      "isIndex": false
+    },
+    {
+      "name": "Pages 404",
+      "file": "pages-404.html",
+      "isIndex": false
+    },
+    {
+      "name": "Form Validation",
+      "file": "form-validation.html",
+      "isIndex": false
+    }
+  ],
+  "variants": {},
+  "requirements": {
+    "browser": [
+      "Chrome 80+",
+      "Firefox 75+",
+      "Safari 13+",
+      "Edge 80+"
+    ]
+  },
+  "created_at": "2025-12-29T03:29:02.806572",
+  "updated_at": "2025-12-29T03:29:02.806579"
+}

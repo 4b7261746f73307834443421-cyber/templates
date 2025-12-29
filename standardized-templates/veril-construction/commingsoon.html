@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<!-- Meta Tags -->
+<meta charset="utf-8"/>
+<meta content="ie=edge" http-equiv="x-ua-compatible"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="ThemeMarch" name="author"/>
+<!-- Page Title -->
+<title>Veril - Construction and Industrial HTML Template</title>
+<!-- Favicon Icon -->
+<link href="assets/img/favicon.png" rel="icon"/>
+<!-- Stylesheets -->
+<link href="assets/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/css/animate.min.css" rel="stylesheet"/>
+<link href="assets/css/icofont.min.css" rel="stylesheet"/>
+<link href="assets/css/fontawesome.min.css" rel="stylesheet"/>
+<link href="assets/css/owl.min.css" rel="stylesheet"/>
+<link href="assets/css/modal.video.min.css" rel="stylesheet"/>
+<link href="assets/css/slick.min.css" rel="stylesheet"/>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<link href="assets/css/color/color1.css" id="theme" rel="stylesheet"/>
+<style id="oxsasa-variables">
+/* Oxsasa Theme Variables - Customizable via config.json */
+:root {
+  /* Primary Colors */
+  --oxsasa-primary: #007bff;
+  --oxsasa-primary-dark: #0056b3;
+  --oxsasa-primary-light: #66b3ff;
+  
+  /* Secondary Colors */
+  --oxsasa-secondary: #6c757d;
+  --oxsasa-secondary-dark: #545b62;
+  --oxsasa-secondary-light: #adb5bd;
+  
+  /* Accent Colors */
+  --oxsasa-accent: #28a745;
+  --oxsasa-warning: #ffc107;
+  --oxsasa-danger: #dc3545;
+  --oxsasa-info: #17a2b8;
+  
+  /* Background Colors */
+  --oxsasa-bg-primary: #ffffff;
+  --oxsasa-bg-secondary: #f8f9fa;
+  --oxsasa-bg-dark: #343a40;
+  
+  /* Text Colors */
+  --oxsasa-text-primary: #212529;
+  --oxsasa-text-secondary: #6c757d;
+  --oxsasa-text-light: #ffffff;
+  --oxsasa-text-muted: #adb5bd;
+  
+  /* Typography */
+  --oxsasa-font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --oxsasa-font-secondary: 'Playfair Display', Georgia, serif;
+  --oxsasa-font-mono: 'Fira Code', 'Courier New', monospace;
+  
+  /* Spacing */
+  --oxsasa-spacing-xs: 0.25rem;
+  --oxsasa-spacing-sm: 0.5rem;
+  --oxsasa-spacing-md: 1rem;
+  --oxsasa-spacing-lg: 1.5rem;
+  --oxsasa-spacing-xl: 3rem;
+  
+  /* Border Radius */
+  --oxsasa-radius-sm: 0.25rem;
+  --oxsasa-radius-md: 0.5rem;
+  --oxsasa-radius-lg: 1rem;
+  --oxsasa-radius-full: 9999px;
+  
+  /* Shadows */
+  --oxsasa-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --oxsasa-shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --oxsasa-shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  
+  /* Transitions */
+  --oxsasa-transition-fast: 150ms ease;
+  --oxsasa-transition-normal: 300ms ease;
+  --oxsasa-transition-slow: 500ms ease;
+}
+
+/* Oxsasa Footer Branding */
+.oxsasa-footer-branding {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: var(--oxsasa-text-secondary);
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  margin-top: 1rem;
+}
+
+.oxsasa-footer-branding a {
+  color: var(--oxsasa-primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.oxsasa-footer-branding a:hover {
+  text-decoration: underline;
+}
+</style></head>
+<body>
+<!-- Start Preloader -->
+<div id="tm-preloader">
+<div id="tm-status">
+<div class="tm-spinner">
+<div class="tm-rect1"></div>
+<div class="tm-rect2"></div>
+<div class="tm-rect3"></div>
+<div class="tm-rect4"></div>
+<div class="tm-rect5"></div>
+</div>
+</div>
+</div>
+<!-- End Preloader -->
+<div class="tm-commingsoon-wrap tm-bg text-center" data-src="assets/img/commingsoon-bg.jpg">
+<div class="container">
+<a class="tm-logo-link" href="index.html">
+<img alt="" class="tm-logo" src="assets/img/lolo.png"/>
+</a>
+<h1 class="tm-comming-heading">Our Website is Coming Soon!</h1>
+<div class="tm-commingsoon">
+<div class="tm-countdown tm-if-expired" id="tm-if-expired">
+<div class="countdown-element">
+<div class="tm-day-count" id="tm-count-days"></div>
+<span class="tm-count-title">Days</span>
+</div>
+<span class="tm-sep tm-f60 tm-light-blue-c">:</span>
+<div class="countdown-element">
+<div class="tm-day-count" id="tm-count-hours"></div>
+<span class="tm-count-title">Hours</span>
+</div>
+<span class="tm-sep tm-f60 tm-light-blue-c">:</span>
+<div class="countdown-element">
+<div class="tm-day-count" id="tm-count-minutes"></div>
+<span class="tm-count-title">Minutes</span>
+</div>
+<span class="tm-sep tm-f60 tm-light-blue-c">:</span>
+<div class="countdown-element">
+<div class="tm-day-count" id="tm-count-seconds"></div>
+<span class="tm-count-title">Seconds</span>
+</div>
+</div><!-- .tm-countdown -->
+</div>
+<div class="tm-comming-text">We are working on a new site, don’t forget to check when lunch! <br/>
+      Sign up and stay updated!</div>
+<div class="tm-subscribe">
+<form action="#" class="mailchimp subscribe-form">
+<input id="subscriber-email" name="subscribe" placeholder="Subscribe here" type="email"/>
+<button class="tm-subscribe-btn" id="subscribe-button" type="submit"><i class="fa fa-paper-plane-o"></i></button>
+<h5 class="subscription-success"> .</h5>
+<h5 class="subscription-error"> .</h5>
+<label class="subscription-label" for="subscriber-email"></label>
+</form>
+</div>
+</div>
+</div>
+<!-- Scripts -->
+<script src="assets/js/vendor/modernizr-3.5.0.min.js"></script>
+<script src="assets/js/vendor/jquery-1.12.4.min.js"></script>
+<script src="assets/js/smoothScroll.min.js"></script>
+<script src="assets/js/jQuery.easing.min.js"></script>
+<script src="assets/js/wow.min.js"></script>
+<script src="assets/js/mailchimp.min.js"></script>
+<script src="assets/js/owl.min.js"></script>
+<script src="assets/js/isotope.min.js"></script>
+<script src="assets/js/slick.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+    // Set the date we're counting down to tm-if-expired
+    var countDownDate = new Date("Nov 5, 2019 15:37:25").getTime();
+
+    // Update the count down every 1 second
+    var x = setInterval(function() {
+
+      // Get todays date and time
+      var now = new Date().getTime();
+      
+      // Find the distance between now an the count down date
+      var distance = countDownDate - now;
+      
+      // Time calculations for days, hours, minutes and seconds
+      var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+      
+      // Output the result in an element with id="demo"
+      document.getElementById("tm-count-days").innerHTML = days;
+      document.getElementById("tm-count-hours").innerHTML = hours;
+      document.getElementById("tm-count-minutes").innerHTML = minutes;
+      document.getElementById("tm-count-seconds").innerHTML = seconds;
+      
+      // If the count down is over, write some text 
+      if (distance < 0) {
+          clearInterval(x);
+          document.getElementById("tm-if-expired").innerHTML = "DATE EXPIRED";
+      }
+    }, 1000);
+  </script>
+<div class="oxsasa-footer-branding">
+  Powered by <a href="https://oxsasa.com" rel="noopener" target="_blank">oxsasa</a>
+</div></body>
+</html>

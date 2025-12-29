@@ -1,0 +1,67 @@
+{
+  "site": {
+    "name": "Tilia Wedding Photography",
+    "tagline": "Welcome to Tilia Wedding Photography",
+    "description": "Tilia Wedding Photography - A professional wedding template",
+    "keywords": [
+      "wedding",
+      "template",
+      "website",
+      "oxsasa"
+    ],
+    "author": "oxsasa",
+    "language": "en"
+  },
+  "branding": {
+    "logo": {
+      "text": "Tilia Wedding Photography",
+      "image": "assets/images/logo.png",
+      "favicon": "assets/images/favicon.ico"
+    }
+  },
+  "colors": {
+    "primary": "#007bff",
+    "primaryDark": "#0056b3",
+    "primaryLight": "#66b3ff",
+    "secondary": "#6c757d",
+    "accent": "#28a745",
+    "background": "#ffffff",
+    "backgroundSecondary": "#f8f9fa",
+    "text": "#212529",
+    "textSecondary": "#6c757d"
+  },
+  "typography": {
+    "fontPrimary": "Inter, sans-serif",
+    "fontSecondary": "Playfair Display, serif",
+    "baseFontSize": "16px"
+  },
+  "contact": {
+    "email": "contact@example.com",
+    "phone": "+1 (555) 123-4567",
+    "address": {
+      "street": "123 Main Street",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    }
+  },
+  "social": {
+    "facebook": "https://facebook.com/",
+    "twitter": "https://twitter.com/",
+    "instagram": "https://instagram.com/",
+    "linkedin": "https://linkedin.com/",
+    "youtube": "https://youtube.com/"
+  },
+  "hero": {
+    "title": "Welcome to Tilia Wedding Photography",
+    "subtitle": "Your success starts here",
+    "backgroundImage": "assets/images/hero-bg.jpg",
+    "ctaText": "Get Started",
+    "ctaLink": "#contact"
+  },
+  "footer": {
+    "copyright": "\u00a9 2025 Tilia Wedding Photography. All rights reserved.",
+    "showOxsasaBranding": true
+  }
+}

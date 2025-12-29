@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- x-icon -->
+<link href="assets/css/favicon.png" rel="shortcut icon" type="image/x-icon"/>
+<!-- Other css -->
+<link href="assets/css/animate.css" rel="stylesheet"/>
+<link href="assets/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="assets/css/all.min.css" rel="stylesheet"/>
+<link href="assets/css/swiper.min.css" rel="stylesheet"/>
+<link href="assets/css/odometer.css" rel="stylesheet"/>
+<link href="assets/css/lightcase.css" rel="stylesheet"/>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<title>Constol</title>
+<style id="oxsasa-variables">
+/* Oxsasa Theme Variables - Customizable via config.json */
+:root {
+  /* Primary Colors */
+  --oxsasa-primary: #007bff;
+  --oxsasa-primary-dark: #0056b3;
+  --oxsasa-primary-light: #66b3ff;
+  
+  /* Secondary Colors */
+  --oxsasa-secondary: #6c757d;
+  --oxsasa-secondary-dark: #545b62;
+  --oxsasa-secondary-light: #adb5bd;
+  
+  /* Accent Colors */
+  --oxsasa-accent: #28a745;
+  --oxsasa-warning: #ffc107;
+  --oxsasa-danger: #dc3545;
+  --oxsasa-info: #17a2b8;
+  
+  /* Background Colors */
+  --oxsasa-bg-primary: #ffffff;
+  --oxsasa-bg-secondary: #f8f9fa;
+  --oxsasa-bg-dark: #343a40;
+  
+  /* Text Colors */
+  --oxsasa-text-primary: #212529;
+  --oxsasa-text-secondary: #6c757d;
+  --oxsasa-text-light: #ffffff;
+  --oxsasa-text-muted: #adb5bd;
+  
+  /* Typography */
+  --oxsasa-font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --oxsasa-font-secondary: 'Playfair Display', Georgia, serif;
+  --oxsasa-font-mono: 'Fira Code', 'Courier New', monospace;
+  
+  /* Spacing */
+  --oxsasa-spacing-xs: 0.25rem;
+  --oxsasa-spacing-sm: 0.5rem;
+  --oxsasa-spacing-md: 1rem;
+  --oxsasa-spacing-lg: 1.5rem;
+  --oxsasa-spacing-xl: 3rem;
+  
+  /* Border Radius */
+  --oxsasa-radius-sm: 0.25rem;
+  --oxsasa-radius-md: 0.5rem;
+  --oxsasa-radius-lg: 1rem;
+  --oxsasa-radius-full: 9999px;
+  
+  /* Shadows */
+  --oxsasa-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --oxsasa-shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --oxsasa-shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  
+  /* Transitions */
+  --oxsasa-transition-fast: 150ms ease;
+  --oxsasa-transition-normal: 300ms ease;
+  --oxsasa-transition-slow: 500ms ease;
+}
+
+/* Oxsasa Footer Branding */
+.oxsasa-footer-branding {
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: var(--oxsasa-text-secondary);
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  margin-top: 1rem;
+}
+
+.oxsasa-footer-branding a {
+  color: var(--oxsasa-primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.oxsasa-footer-branding a:hover {
+  text-decoration: underline;
+}
+</style></head>
+<body>
+<!-- preloader start here -->
+<div class="preloader">
+<div class="preloader-inner">
+<div class="preloader-icon">
+<span></span>
+<span></span>
+</div>
+</div>
+</div>
+<!-- preloader ending here -->
+<!-- ==========Header Section Starts Here========== -->
+<header class="header header__one header__three">
+<div class="header__top">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-xl-6 col-12">
+<div class="info">
+<ul>
+<li>
+<img alt="icon" src="assets/images/header/icon/01.png"/>
+<span>240 Parkway United States</span>
+</li>
+<li>
+<img alt="icon" src="assets/images/header/icon/02.png"/>
+<span>Mon-Fri : 09:30 Am - 06:24 Pm</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="col-xl-6 col-12">
+<div class="social text-xl-end">
+<ul>
+<li><a href="#">facebook</a></li>
+<li><a href="#">linkdin</a></li>
+<li><a href="#">youtube</a></li>
+<li><a href="#">twitter</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="header__bottom">
+<div class="container">
+<div class="area">
+<div class="logo">
+<a href="index.html"><img alt="logo" src="assets/images/header/logo/logo2.png"/></a>
+</div>
+<div class="main-menu">
+<div class="menu">
+<ul>
+<li>
+<a href="#0">Home</a>
+<ul>
+<li><a href="index.html">Home One</a></li>
+<li><a href="index-2.html">Home Two</a></li>
+<li><a href="index-3.html">Home Three</a></li>
+<li><a href="index-4.html">Home Four</a></li>
+<li><a href="index-5.html">Home Five</a></li>
+</ul>
+</li>
+<li>
+<a class="active" href="#0">Pages</a>
+<ul>
+<li>
+<a href="#0">About</a>
+<ul>
+<li><a href="about.html">About One</a></li>
+<li><a href="about-2.html">About Two</a></li>
+</ul>
+</li>
+<li>
+<a href="#0">adviser</a>
+<ul>
+<li><a href="adviser.html">adviser</a></li>
+<li><a href="adviser-single.html">adviser single</a></li>
+</ul>
+</li>
+<li><a href="jobs.html">Job</a></li>
+<li><a href="faq.html">FAQ</a></li>
+<li><a class="active" href="history.html">History</a></li>
+<li><a href="404.html">404 Page</a></li>
+</ul>
+</li>
+<li>
+<a href="#0">Services</a>
+<ul>
+<li><a href="service.html">Service</a></li>
+<li><a href="service-single.html">Service Single</a></li>
+</ul>
+</li>
+<li>
+<a href="#0">Projects</a>
+<ul>
+<li><a href="project.html">Project</a></li>
+<li><a href="project-single.html">Service Single</a></li>
+</ul>
+</li>
+<li>
+<a href="#0">blog</a>
+<ul>
+<li><a href="blog.html">Blog Grid View</a></li>
+<li><a href="blog-2.html">Blog Grid View Two</a></li>
+<li><a href="blog-3.html">Blog Classic View</a></li>
+<li><a href="blog-single.html">Blog Single</a></li>
+</ul>
+</li>
+<li><a href="contact.html">contact</a></li>
+</ul>
+<a class="lab-btn" href="appointment.html">make appointment</a>
+</div>
+<div class="header__bararea">
+<div class="header__bar d-xl-none">
+<span></span>
+<span></span>
+<span></span>
+</div>
+<div class="header__ellepsis d-xl-none">
+<i class="fa-solid fa-circle-info"></i>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- ==========Header Section Ends Here========== -->
+<!-- ==========Page Header Section Starts Here========== -->
+<div class="pageheader">
+<div class="container">
+<div class="pageheader__content">
+<h2>Our Company History</h2>
+<nav aria-label="breadcrumb">
+<ol class="breadcrumb">
+<li class="breadcrumb-item"><a href="index.html">Home</a></li>
+<li aria-current="page" class="breadcrumb-item active">Our History</li>
+</ol>
+</nav>
+</div>
+</div>
+</div>
+<!-- ==========Page Header Section Ends Here========== -->
+<!-- ==========Misson Section Starts Here========== -->
+<div class="misson padding-tb">
+<div class="container">
+<div class="section__header text-center">
+<h6>Discover our company</h6>
+<h2>We’ve been thriving in 38 years</h2>
+</div>
+<div class="section__wrapper">
+<ul class="nav nav-tabs justify-content-center misson__tabul" id="myTab" role="tablist">
+<li class="nav-item" role="presentation">
+<button aria-controls="tabOne-pane" aria-selected="true" class="nav-link active lab-btn" data-bs-target="#tabOne-pane" data-bs-toggle="tab" id="tabOne" role="tab" type="button">our company mission</button>
+</li>
+<li class="nav-item" role="presentation">
+<button aria-controls="tabTwo-pane" aria-selected="false" class="nav-link lab-btn" data-bs-target="#tabTwo-pane" data-bs-toggle="tab" id="tabTwo" role="tab" type="button">our company vision</button>
+</li>
+<li class="nav-item" role="presentation">
+<button aria-controls="tabThree-pane" aria-selected="false" class="nav-link lab-btn" data-bs-target="#tabThree-pane" data-bs-toggle="tab" id="tabThree" role="tab" type="button">Our company partners</button>
+</li>
+<li class="nav-item" role="presentation">
+<button aria-controls="tabFour-pane" aria-selected="false" class="nav-link lab-btn" data-bs-target="#tabFour-pane" data-bs-toggle="tab" id="tabFour" role="tab" type="button">our company awards</button>
+</li>
+</ul>
+<div class="tab-content" id="myTabContent">
+<div aria-labelledby="tabOne" class="tab-pane fade show active" id="tabOne-pane" role="tabpanel" tabindex="0">
+<div class="misson__item">
+<div class="misson__inner">
+<div class="misson__thumb">
+<img alt="rajibraj" src="assets/images/misson/01.jpg"/>
+</div>
+<div class="misson__content">
+<h4>our company mission</h4>
+<p>Phosfluorescently engage worldwide methodologies with web-enabled technology interactively coordinate proactive e-commerce via process centric outside the box thinking.</p>
+<ul>
+<li><i class="fa-solid fa-circle-check"></i> Appropriately empower dynamic leadership.</li>
+<li><i class="fa-solid fa-circle-check"></i> Here’s what they have to say about us.</li>
+<li><i class="fa-solid fa-circle-check"></i> Quickly aggregate B2B users.</li>
+</ul>
+<a class="lab-btn" href="history.html">Read More</a>
+</div>
+</div>
+</div>
+</div>
+<div aria-labelledby="tabTwo" class="tab-pane fade" id="tabTwo-pane" role="tabpanel" tabindex="0">
+<div class="misson__item">
+<div class="misson__inner">
+<div class="misson__thumb">
+<img alt="rajibraj" src="assets/images/misson/02.jpg"/>
+</div>
+<div class="misson__content">
+<h4>our company vision</h4>
+<p>Phosfluorescently engage worldwide methodologies with web-enabled technology interactively coordinate proactive e-commerce via process centric outside the box thinking.</p>
+<ul>
+<li><i class="fa-solid fa-circle-check"></i> Appropriately empower dynamic leadership.</li>
+<li><i class="fa-solid fa-circle-check"></i> Here’s what they have to say about us.</li>
+<li><i class="fa-solid fa-circle-check"></i> Quickly aggregate B2B users.</li>
+</ul>
+<a class="lab-btn" href="history.html">Read More</a>
+</div>
+</div>
+</div>
+</div>
+<div aria-labelledby="tabThree" class="tab-pane fade" id="tabThree-pane" role="tabpanel" tabindex="0">
+<div class="misson__item">
+<div class="misson__inner">
+<div class="misson__thumb">
+<img alt="rajibraj" src="assets/images/misson/03.jpg"/>
+</div>
+<div class="misson__content">
+<h4>technological partners</h4>
+<p>Phosfluorescently engage worldwide methodologies with web-enabled technology interactively coordinate proactive e-commerce via process centric outside the box thinking.</p>
+<ul>
+<li><i class="fa-solid fa-circle-check"></i> Appropriately empower dynamic leadership.</li>
+<li><i class="fa-solid fa-circle-check"></i> Here’s what they have to say about us.</li>
+<li><i class="fa-solid fa-circle-check"></i> Quickly aggregate B2B users.</li>
+</ul>
+<a class="lab-btn" href="history.html">Read More</a>
+</div>
+</div>
+</div>
+</div>
+<div aria-labelledby="tabFour" class="tab-pane fade" id="tabFour-pane" role="tabpanel" tabindex="0">
+<div class="misson__item">
+<div class="misson__inner">
+<div class="misson__thumb">
+<img alt="rajibraj" src="assets/images/misson/04.jpg"/>
+</div>
+<div class="misson__content">
+<h4>our company awards</h4>
+<p>Phosfluorescently engage worldwide methodologies with web-enabled technology interactively coordinate proactive e-commerce via process centric outside the box thinking.</p>
+<ul>
+<li><i class="fa-solid fa-circle-check"></i> Appropriately empower dynamic leadership.</li>
+<li><i class="fa-solid fa-circle-check"></i> Here’s what they have to say about us.</li>
+<li><i class="fa-solid fa-circle-check"></i> Quickly aggregate B2B users.</li>
+</ul>
+<a class="lab-btn" href="history.html">Read More</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ==========Misson Section Ends Here========== -->
+<!-- ==========History Section Starts Here========== -->
+<div class="history padding-tb bg-color">
+<div class="container">
+<div class="section__header"></div>
+<div class="section__wrapper">
+<div class="history__item">
+<div class="history__inner">
+<div class="history__thumb">
+<img alt="rajibraj" src="assets/images/history/01.jpg"/>
+</div>
+<div class="history__year">
+<span><span>2013</span></span>
+</div>
+<div class="history__content">
+<h4>Company start up</h4>
+<p>Sedut perspiciatis unde omnis iste natus error voluptatem accusantium doloremque laudanum totam aperiam eaque psa quae abillos inventore veritatis et quasi architecto beatae vitae.</p>
+</div>
+</div>
+</div>
+<div class="history__item">
+<div class="history__inner">
+<div class="history__thumb">
+<img alt="rajibraj" src="assets/images/history/02.jpg"/>
+</div>
+<div class="history__year">
+<span><span>2017</span></span>
+</div>
+<div class="history__content">
+<h4>Company is growing</h4>
+<p>Sedut perspiciatis unde omnis iste natus error voluptatem accusantium doloremque laudanum totam aperiam eaque psa quae abillos inventore veritatis et quasi architecto beatae vitae.</p>
+</div>
+</div>
+</div>
+<div class="history__item">
+<div class="history__inner">
+<div class="history__thumb">
+<img alt="rajibraj" src="assets/images/history/03.jpg"/>
+</div>
+<div class="history__year">
+<span><span>2020</span></span>
+</div>
+<div class="history__content">
+<h4>We become the leading company</h4>
+<p>Sedut perspiciatis unde omnis iste natus error voluptatem accusantium doloremque laudanum totam aperiam eaque psa quae abillos inventore veritatis et quasi architecto beatae vitae.</p>
+</div>
+</div>
+</div>
+<div class="history__item">
+<div class="history__inner">
+<div class="history__thumb">
+<img alt="rajibraj" src="assets/images/history/04.jpg"/>
+</div>
+<div class="history__year">
+<span><span>2022</span></span>
+</div>
+<div class="history__content">
+<h4>Among top 100 in future 500</h4>
+<p>Sedut perspiciatis unde omnis iste natus error voluptatem accusantium doloremque laudanum totam aperiam eaque psa quae abillos inventore veritatis et quasi architecto beatae vitae.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ==========History Section Ends Here========== -->
+<!-- ==========Feature Section Starts Here========== -->
+<div class="feature feature__two padding-tb">
+<div class="container">
+<div class="section__header text-center">
+<h6>who we are</h6>
+<h2>The Consey help to Grow your Digital Marketing</h2>
+</div>
+<div class="section__wrapper">
+<div class="row g-4 justify-content-center">
+<div class="col-xl-3 col-lg-4 col-sm-6 col-12">
+<div class="feature__item">
+<div class="feature__inner">
+<div class="feature__thumb">
+<img alt="feature icon" src="assets/images/feature/icon/04.png"/>
+</div>
+<div class="feature__content">
+<h4>Communication</h4>
+<p>Any other hand we denoue with rghteou ndignaon and the dislike men</p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-xl-3 col-lg-4 col-sm-6 col-12">
+<div class="feature__item">
+<div class="feature__inner">
+<div class="feature__thumb">
+<img alt="feature icon" src="assets/images/feature/icon/05.png"/>
+</div>
+<div class="feature__content">
+<h4>People Cohesion</h4>
+<p>Any other hand we denoue with rghteou ndignaon and the dislike men</p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-xl-3 col-lg-4 col-sm-6 col-12">
+<div class="feature__item">
+<div class="feature__inner">
+<div class="feature__thumb">
+<img alt="feature icon" src="assets/images/feature/icon/06.png"/>
+</div>
+<div class="feature__content">
+<h4>Our Strategy</h4>
+<p>Any other hand we denoue with rghteou ndignaon and the dislike men</p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-xl-3 col-lg-4 col-sm-6 col-12">
+<div class="feature__item">
+<div class="feature__inner">
+<div class="feature__thumb">
+<img alt="feature icon" src="assets/images/feature/icon/07.png"/>
+</div>
+<div class="feature__content">
+<h4>Compensation</h4>
+<p>Any other hand we denoue with rghteou ndignaon and the dislike men</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="text-center mt-5 infotext">
+<p>Get interest about our  service function? <a href="#">Learn More</a></p>
+</div>
+</div>
+</div>
+</div>
+<!-- ==========Feature Section Ends Here========== -->
+<!-- ==========Footer Section Starts Here========== -->
+<footer class="footer">
+<div class="footer__top padding-tb bg-title overflow-hidden">
+<div class="container">
+<div class="row g-5 g-lg-4">
+<div class="col-lg-3 col-sm-6 col-12">
+<div class="footer__about">
+<div class="footer__title">
+<h5>about us</h5>
+</div>
+<p>Enthusia drive accuratie users vas tha effective interface nergsticaly purse adaptive cores create rough effectve create nterface.  </p>
+<ul>
+<li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+<li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+<li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+<li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+</ul>
+</div>
+</div>
+<div class="col-lg-3 col-sm-6 col-12">
+<div class="footer__page">
+<div class="footer__title">
+<h5>Pages Links</h5>
+</div>
+<div class="footer__wrapper">
+<ul>
+<li><a href="#">home</a></li>
+<li><a href="#">About us</a></li>
+<li><a href="#">services</a></li>
+<li><a href="#">portfolio</a></li>
+<li><a href="#">Tentimonial</a></li>
+<li><a href="#">Pages</a></li>
+<li><a href="#">FAQ</a></li>
+<li><a href="#">Contact</a></li>
+<li><a href="#">404</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-lg-3 col-sm-6 col-12">
+<div class="footer__post">
+<div class="footer__title">
+<h5>Recent Post</h5>
+</div>
+<div class="footer__wrapper">
+<ul>
+<li>
+<div class="thumb">
+<a href="blog-sing.html"><img alt="recentpost" src="assets/images/blog/recentpost/01.jpg"/></a>
+</div>
+<div class="content">
+<h6><a href="blog-single.html">Employe development is company’s</a></h6>
+<span class="date"><i class="fa-solid fa-calendar-days"></i> 21 april 2022</span>
+</div>
+</li>
+<li>
+<div class="thumb">
+<a href="blog-sing.html"><img alt="recentpost" src="assets/images/blog/recentpost/02.jpg"/></a>
+</div>
+<div class="content">
+<h6><a href="blog-single.html">Should fixing take 100  corporate steps.</a></h6>
+<span class="date"><i class="fa-solid fa-calendar-days"></i> 23 april 2022</span>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="col-lg-3 col-sm-6 col-12">
+<div class="footer__gallery">
+<div class="footer__title">
+<h5>Recent Photos</h5>
+</div>
+<div class="footer__wrapper">
+<ul>
+<li><a data-rel="lightcase" href="assets/images/footer/gallery/01.jpg"><img alt="gallery thumb" src="assets/images/footer/gallery/01.jpg"/></a></li>
+<li><a data-rel="lightcase" href="assets/images/footer/gallery/02.jpg"><img alt="gallery thumb" src="assets/images/footer/gallery/02.jpg"/></a></li>
+<li><a data-rel="lightcase" href="assets/images/footer/gallery/03.jpg"><img alt="gallery thumb" src="assets/images/footer/gallery/03.jpg"/></a></li>
+<li><a data-rel="lightcase" href="assets/images/footer/gallery/04.jpg"><img alt="gallery thumb" src="assets/images/footer/gallery/04.jpg"/></a></li>
+<li><a data-rel="lightcase" href="assets/images/footer/gallery/05.jpg"><img alt="gallery thumb" src="assets/images/footer/gallery/05.jpg"/></a></li>
+<li><a data-rel="lightcase" href="assets/images/footer/gallery/06.jpg"><img alt="gallery thumb" src="assets/images/footer/gallery/06.jpg"/></a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer__bottom">
+<div class="container">
+<div class="footer__copytext text-center">
+<p>© 2022 <a href="index.html">Constol</a>. All rights reserved.</p>
+</div>
+</div>
+</div>
+<div class="oxsasa-footer-branding">
+  Powered by <a href="https://oxsasa.com" rel="noopener" target="_blank">oxsasa</a>
+</div></footer>
+<!-- ==========Footer Section Ends Here========== -->
+<!-- scrollToTop start here -->
+<a class="scrollToTop" href="#"><i class="fa-solid fa-arrow-turn-up"></i></a>
+<!-- scrollToTop ending here -->
+<!-- All Scripts -->
+<script src="assets/js/jquery.js"></script>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/waypoints.min.js"></script>
+<script src="assets/js/swiper.min.js"></script>
+<script src="assets/js/jquery.counterup.min.js"></script>
+<script src="assets/js/circularProgressBar.min.js"></script>
+<script src="assets/js/wow.min.js"></script>
+<script src="assets/js/isotope.pkgd.min.js"></script>
+<script src="assets/js/viewport.jquery.js"></script>
+<script src="assets/js/odometer.min.js"></script>
+<script src="assets/js/lightcase.js"></script>
+<script src="assets/js/functions.js"></script>
+</body>
+</html>

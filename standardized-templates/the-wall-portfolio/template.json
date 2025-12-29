@@ -1,0 +1,82 @@
+{
+  "id": "the_wall_portfolio",
+  "name": "The Wall Photography",
+  "slug": "the-wall-portfolio",
+  "description": "Photography portfolio template with wall gallery layout",
+  "category": "portfolio",
+  "tags": [
+    "portfolio",
+    "html",
+    "responsive",
+    "oxsasa"
+  ],
+  "version": "1.0.0",
+  "author": "oxsasa",
+  "license": "Commercial",
+  "thumbnail": "thumbnail.png",
+  "preview_url": "/preview/the-wall-portfolio",
+  "features": [
+    "Wall Gallery",
+    "Lightbox",
+    "Portfolio Grid",
+    "Responsive Design"
+  ],
+  "pages": [
+    {
+      "name": "Index Hero Slider Zoom",
+      "file": "index-HERO-SLIDER-ZOOM.html",
+      "isIndex": false
+    },
+    {
+      "name": "Index Hero Slider Split",
+      "file": "index-HERO-SLIDER-SPLIT.html",
+      "isIndex": false
+    },
+    {
+      "name": "Index Image Wall Static",
+      "file": "index-IMAGE-WALL-STATIC.html",
+      "isIndex": false
+    },
+    {
+      "name": "Index Kenburns Slideshow",
+      "file": "index-KENBURNS-SLIDESHOW.html",
+      "isIndex": false
+    },
+    {
+      "name": "Index Hero Slider",
+      "file": "index-HERO-SLIDER.html",
+      "isIndex": false
+    },
+    {
+      "name": "Index Single Image",
+      "file": "index-SINGLE-IMAGE.html",
+      "isIndex": false
+    },
+    {
+      "name": "Index Hero Slider Image Video Thumbnail Strip",
+      "file": "index-HERO-SLIDER-IMAGE-VIDEO-THUMBNAIL-STRIP.html",
+      "isIndex": false
+    },
+    {
+      "name": "Index Image Wall Slider",
+      "file": "index-IMAGE-WALL-SLIDER.html",
+      "isIndex": false
+    },
+    {
+      "name": "Index Youtube Video",
+      "file": "index-YOUTUBE-VIDEO.html",
+      "isIndex": false
+    }
+  ],
+  "variants": {},
+  "requirements": {
+    "browser": [
+      "Chrome 80+",
+      "Firefox 75+",
+      "Safari 13+",
+      "Edge 80+"
+    ]
+  },
+  "created_at": "2025-12-29T03:29:03.484139",
+  "updated_at": "2025-12-29T03:29:03.484149"
+}

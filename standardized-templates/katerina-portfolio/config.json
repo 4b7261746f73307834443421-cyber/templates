@@ -1,0 +1,67 @@
+{
+  "site": {
+    "name": "Katerina Photography Portfolio",
+    "tagline": "Welcome to Katerina Photography Portfolio",
+    "description": "Katerina Photography Portfolio - A professional portfolio template",
+    "keywords": [
+      "portfolio",
+      "template",
+      "website",
+      "oxsasa"
+    ],
+    "author": "oxsasa",
+    "language": "en"
+  },
+  "branding": {
+    "logo": {
+      "text": "Katerina Photography Portfolio",
+      "image": "assets/images/logo.png",
+      "favicon": "assets/images/favicon.ico"
+    }
+  },
+  "colors": {
+    "primary": "#007bff",
+    "primaryDark": "#0056b3",
+    "primaryLight": "#66b3ff",
+    "secondary": "#6c757d",
+    "accent": "#28a745",
+    "background": "#ffffff",
+    "backgroundSecondary": "#f8f9fa",
+    "text": "#212529",
+    "textSecondary": "#6c757d"
+  },
+  "typography": {
+    "fontPrimary": "Inter, sans-serif",
+    "fontSecondary": "Playfair Display, serif",
+    "baseFontSize": "16px"
+  },
+  "contact": {
+    "email": "contact@example.com",
+    "phone": "+1 (555) 123-4567",
+    "address": {
+      "street": "123 Main Street",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10001",
+      "country": "USA"
+    }
+  },
+  "social": {
+    "facebook": "https://facebook.com/",
+    "twitter": "https://twitter.com/",
+    "instagram": "https://instagram.com/",
+    "linkedin": "https://linkedin.com/",
+    "youtube": "https://youtube.com/"
+  },
+  "hero": {
+    "title": "Welcome to Katerina Photography Portfolio",
+    "subtitle": "Your success starts here",
+    "backgroundImage": "assets/images/hero-bg.jpg",
+    "ctaText": "Get Started",
+    "ctaLink": "#contact"
+  },
+  "footer": {
+    "copyright": "\u00a9 2025 Katerina Photography Portfolio. All rights reserved.",
+    "showOxsasaBranding": true
+  }
+}
