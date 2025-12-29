@@ -1,0 +1,15 @@
+<div class="navigation">
+{{ "<!-- Navigation list -->" | safeHTML }}
+    <ol class="slider-navigation">
+    {{ $currentPage := . }}
+    {{ range .Site.Menus.main }}
+    {{ $menuURL := .URL | absLangURL }}
+    {{ $identifier := .Identifier }}
+    {{ $pageURL:= $currentPage.Permalink | absLangURL }}
+    {{ $active := eq $menuURL $pageURL }}
+    <li id="{{ $identifier }}" class="menu-item">
+        <a href="{{ $.Site.BaseURL }}{{ .URL }}">{{ .Pre }}<em>{{ .Name }}</em></a>
+    </li>
+    {{ end }}
+    </ol>
+</div>

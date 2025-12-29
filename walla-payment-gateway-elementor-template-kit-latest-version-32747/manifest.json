@@ -1,0 +1,869 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Walla",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/kitpro.site",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/kitpro.site\/walla\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/kitpro.site\/walla\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Service",
+            "screenshot": "screenshots\/service.jpg",
+            "source": "templates\/service.json",
+            "preview_url": "https:\/\/kitpro.site\/walla\/template-kit\/service\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single-Service",
+            "screenshot": "screenshots\/single-service.jpg",
+            "source": "templates\/single-service.json",
+            "preview_url": "https:\/\/kitpro.site\/walla\/template-kit\/single-service\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Us",
+            "screenshot": "screenshots\/contact-us.jpg",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/kitpro.site\/walla\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Support",
+            "screenshot": "screenshots\/support.jpg",
+            "source": "templates\/support.json",
+            "preview_url": "https:\/\/kitpro.site\/walla\/template-kit\/support\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Team",
+            "screenshot": "screenshots\/team.jpg",
+            "source": "templates\/team.json",
+            "preview_url": "https:\/\/kitpro.site\/walla\/template-kit\/team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/kitpro.site\/walla\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/kitpro.site\/walla\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404",
+            "screenshot": "screenshots\/404.jpg",
+            "source": "templates\/404.json",
+            "preview_url": "https:\/\/kitpro.site\/walla\/template-kit\/404\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact-Metfrom",
+            "screenshot": "screenshots\/contact-metfrom.jpg",
+            "source": "templates\/contact-metfrom.json",
+            "preview_url": "https:\/\/kitpro.site\/walla\/template-kit\/contact-metfrom\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/kitpro.site\/walla\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/kitpro.site\/walla\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.6.2",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Happy Elementor Addons",
+            "version": "3.6.2",
+            "file": "happy-elementor-addons\/plugin.php",
+            "author": "weDevs"
+        },
+        {
+            "name": "Jeg Elementor Kit",
+            "version": "2.4.4",
+            "file": "jeg-elementor-kit\/jeg-elementor-kit.php",
+            "author": "Jegstudio"
+        },
+        {
+            "name": "Elementor Header & Footer Builder",
+            "version": "1.6.9",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force, Nikhil Chavan"
+        },
+        {
+            "name": "MetForm",
+            "version": "2.1.2",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.5.5",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "circle.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/circle-800x800.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single-Service"
+                },
+                {
+                    "source": "templates\/support.json",
+                    "name": "Support"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 25551,
+            "dimensions": [
+                829,
+                829
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo6-copy.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/logo6-copy.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 3425,
+            "dimensions": [
+                396,
+                83
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "logo5-copy.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/logo5-copy.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 3590,
+            "dimensions": [
+                416,
+                94
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "logo2-copy.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/logo2-copy-800x318.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 9993,
+            "dimensions": [
+                830,
+                330
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "logo3-copy.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/logo3-copy-800x214.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 9684,
+            "dimensions": [
+                803,
+                215
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "logo1copy.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/logo1copy-800x163.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 6123,
+            "dimensions": [
+                829,
+                169
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "payment-with-smartphone-2021-08-26-15-34-41-utc2-1.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/payment-with-smartphone-2021-08-26-15-34-41-utc2-1-800x330.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 200584,
+            "dimensions": [
+                2500,
+                1030
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "young-man-with-disability-in-college-2022-06-29-19-24-21-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/young-man-with-disability-in-college-2022-06-29-19-24-21-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single-Service"
+                }
+            ],
+            "filesize": 115865,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "handsome-young-man-with-photo-camera-in-casual-clo-2022-02-02-22-14-02-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/handsome-young-man-with-photo-camera-in-casual-clo-2022-02-02-22-14-02-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single-Service"
+                }
+            ],
+            "filesize": 133450,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "handsome-young-man-in-casual-jeans-shirt-speaking-2022-04-04-21-22-58-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/handsome-young-man-in-casual-jeans-shirt-speaking-2022-04-04-21-22-58-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single-Service"
+                }
+            ],
+            "filesize": 108724,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "Dark-Smartphone-Mockup3.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/Dark-Smartphone-Mockup3-800x592.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 88425,
+            "dimensions": [
+                1000,
+                740
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "fVisa.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/fVisa.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single-Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 2322,
+            "dimensions": [
+                168,
+                103
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "fmastercard.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/fmastercard.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single-Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 3090,
+            "dimensions": [
+                168,
+                103
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "fpaypal.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/fpaypal.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single-Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 2818,
+            "dimensions": [
+                168,
+                103
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "fgpay.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/fgpay.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single-Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 3991,
+            "dimensions": [
+                168,
+                103
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "famazon1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/famazon1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single-Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 3284,
+            "dimensions": [
+                168,
+                103
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "2.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/2.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single-Service"
+                },
+                {
+                    "source": "templates\/support.json",
+                    "name": "Support"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 106625,
+            "dimensions": [
+                724,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "gp.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/gp-800x243.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single-Service"
+                },
+                {
+                    "source": "templates\/support.json",
+                    "name": "Support"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 53179,
+            "dimensions": [
+                1084,
+                329
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.pngegg.com\/en\/png-iczcn"
+        },
+        {
+            "filename": "as.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/as-800x241.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single-Service"
+                },
+                {
+                    "source": "templates\/support.json",
+                    "name": "Support"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 45476,
+            "dimensions": [
+                1084,
+                327
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.pngegg.com\/en\/png-iczcn"
+        },
+        {
+            "filename": "portrait-of-positive-businessman-in-office-2021-08-26-19-58-26-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/portrait-of-positive-businessman-in-office-2021-08-26-19-58-26-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 136355,
+            "dimensions": [
+                600,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "cheerful-mature-businessman-portrait-2022-01-30-06-59-43-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/cheerful-mature-businessman-portrait-2022-01-30-06-59-43-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 193655,
+            "dimensions": [
+                600,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "businessman-refueling-car-at-the-station-2022-01-19-00-03-19-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/businessman-refueling-car-at-the-station-2022-01-19-00-03-19-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 111786,
+            "dimensions": [
+                600,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "portrait-of-businessman-in-the-office-close-up-2022-01-27-16-33-02-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/portrait-of-businessman-in-the-office-close-up-2022-01-27-16-33-02-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 104902,
+            "dimensions": [
+                600,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "portrait-of-confident-mature-businessman-in-office-2022-03-08-01-25-47-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/portrait-of-confident-mature-businessman-in-office-2022-03-08-01-25-47-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 113687,
+            "dimensions": [
+                600,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "portrait-of-a-business-man-2022-03-07-23-51-28-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/portrait-of-a-business-man-2022-03-07-23-51-28-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 122804,
+            "dimensions": [
+                600,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "logo.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/logo.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 21100,
+            "dimensions": [
+                534,
+                209
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        },
+        {
+            "filename": "logo-2.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/walla\/wp-content\/uploads\/sites\/106\/2022\/08\/logo-2.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 19239,
+            "dimensions": [
+                534,
+                209
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/X5JRCUB6GY"
+        }
+    ]
+}

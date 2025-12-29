@@ -1,0 +1,52 @@
+{{ with .Site.Data.vcard.portfolio }}
+{{ if .enable }}
+
+{{ "<!-- Section Portfolio -->" | safeHTML }}
+<li>
+  <div class="content">
+
+        <section class="section-portfolio">
+
+            <div class="col-md-10">
+
+               <h2><i class="{{ .icon }}"></i>{{ .title }} <span>{{ .suffixTitle }}</span></h2>
+
+                <!-- filter -->
+                <div class="portfolioFilter text-center">
+                    <div data-filter="*" class="cbp-filter-item-active cbp-filter-item"><i class="{{ .filterButtonIcon }}"></i>{{ .filterButtonText }}</div>
+                    {{ range .filter }}
+                      <div data-filter="{{ .link }}" class="cbp-filter-item">{{ .title }}</div>
+                    {{ end }}
+                </div>
+                <!-- /filter -->
+
+
+                <div id="grid-portfolio" class="cbp">
+               
+                  {{ range .portfolio }}
+                    <div class="cbp-item {{ .filter }}">
+                      <a title="{{ .title }}" href="{{ .media }}" data-fancybox="gallery" data-caption="{{ .title }}">
+                      <figure>
+                      <img src="{{ .image }}" alt="{{ .title }}">
+                      <figcaption>
+                      <div class="caption-content">
+                          <p>{{ .title }}</p>
+                      </div>
+                      </figcaption>
+                      </figure>
+                      </a>
+                    </div>
+                  {{ end }}
+                
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </div>
+</li>
+
+{{ end }}
+{{ end }}

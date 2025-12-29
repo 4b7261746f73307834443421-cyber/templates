@@ -1,0 +1,925 @@
+{
+    "manifest_version": "1.0.17",
+    "title": "Restoline | Responsive Restaurant Website Template",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "http:\/\/elementor.doodlias.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "http:\/\/elementor.doodlias.com\/restoline\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "http:\/\/elementor.doodlias.com\/restoline\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Testimonial",
+            "screenshot": "screenshots\/testimonial.jpg",
+            "source": "templates\/testimonial.json",
+            "preview_url": "http:\/\/elementor.doodlias.com\/restoline\/template-kit\/testimonial\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Us",
+            "screenshot": "screenshots\/contact-us.jpg",
+            "source": "templates\/contact-us.json",
+            "preview_url": "http:\/\/elementor.doodlias.com\/restoline\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "http:\/\/elementor.doodlias.com\/restoline\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQ",
+            "screenshot": "screenshots\/faq.jpg",
+            "source": "templates\/faq.json",
+            "preview_url": "http:\/\/elementor.doodlias.com\/restoline\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Team",
+            "screenshot": "screenshots\/our-team.jpg",
+            "source": "templates\/our-team.json",
+            "preview_url": "http:\/\/elementor.doodlias.com\/restoline\/template-kit\/our-team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Gallery",
+            "screenshot": "screenshots\/gallery.jpg",
+            "source": "templates\/gallery.json",
+            "preview_url": "http:\/\/elementor.doodlias.com\/restoline\/template-kit\/gallery\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Services",
+            "screenshot": "screenshots\/single-services.jpg",
+            "source": "templates\/single-services.json",
+            "preview_url": "http:\/\/elementor.doodlias.com\/restoline\/template-kit\/single-services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "http:\/\/elementor.doodlias.com\/restoline\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "http:\/\/elementor.doodlias.com\/restoline\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "http:\/\/elementor.doodlias.com\/restoline\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "PowerPack Lite for Elementor",
+            "version": "2.2.2",
+            "file": "powerpack-lite-for-elementor\/powerpack-lite-elementor.php",
+            "author": "IdeaBox Creations"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.0.15",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor - Header, Footer & Blocks",
+            "version": "1.5.4",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force, Nikhil Chavan"
+        },
+        {
+            "name": "Contact Form 7",
+            "version": "5.3.2",
+            "file": "contact-form-7\/wp-contact-form-7.php",
+            "author": "Takayuki Miyoshi"
+        }
+    ],
+    "images": [
+        {
+            "filename": "logofoot.png",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/logofoot.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 2643,
+            "dimensions": [
+                175,
+                28
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "logohead.png",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/logohead.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 2711,
+            "dimensions": [
+                175,
+                28
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "hero3rev.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/hero3rev-600x252.jpg",
+            "templates": [
+                {
+                    "source": "templates\/testimonial.json",
+                    "name": "Testimonial"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/single-services.json",
+                    "name": "Single Services"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 323362,
+            "dimensions": [
+                1600,
+                673
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/baked-salmon-food-photography-recipe-idea-P6UK3ZX"
+        },
+        {
+            "filename": "hero8.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/12\/hero8-600x252.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 431636,
+            "dimensions": [
+                1600,
+                673
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/oktoberfest-food-sausage-beer-and-bretzel-TY2VSNX"
+        },
+        {
+            "filename": "hero7.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/12\/hero7-600x252.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 360136,
+            "dimensions": [
+                1600,
+                673
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/traditional-romanian-food-on-plate-RKXPDG8"
+        },
+        {
+            "filename": "pricing1.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/pricing1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 47724,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/homemade-pizza-food-photography-recipe-idea-PJBLQXU"
+        },
+        {
+            "filename": "pricing2.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/pricing2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 43480,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/salmon-fish-steak-grilled-and-fresh-vegetable-sala-BYKGMTQ"
+        },
+        {
+            "filename": "pricing3.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/pricing3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 26101,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/sausages-on-a-plate-food-photography-idea-ATJCW89"
+        },
+        {
+            "filename": "pricing4.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/pricing4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 33192,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/lamb-food-photography-recipe-idea-JF48WZ6"
+        },
+        {
+            "filename": "pricing5.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/pricing5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 34918,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/baked-salmon-food-photography-recipe-idea-P6UK3ZX"
+        },
+        {
+            "filename": "pricing6.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/pricing6.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 45882,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/salad-with-fish-fresh-vegetable-salad-with-salmon-PVXUYST"
+        },
+        {
+            "filename": "pricing7.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/pricing7.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 48180,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/salad-with-fish-fresh-vegetable-salad-with-salmon-PVXUYST"
+        },
+        {
+            "filename": "pricing8.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/pricing8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 43620,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/salmon-fish-steak-grilled-and-fresh-vegetable-sala-BYKGMTQ"
+        },
+        {
+            "filename": "pricing9.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/pricing9.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 35911,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/homemade-pizza-food-photography-recipe-idea-PMKDHNF"
+        },
+        {
+            "filename": "hero6.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/12\/hero6-600x252.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 357740,
+            "dimensions": [
+                1600,
+                673
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/sandwiches-on-the-plate-PVNHX79"
+        },
+        {
+            "filename": "hero.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/hero-600x252.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 423035,
+            "dimensions": [
+                1600,
+                673
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/serving-pizza-food-photography-recipe-idea-NWUV3AL"
+        },
+        {
+            "filename": "team1.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/team1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 15447,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/pretty-professional-chef-cooking-MV869ZS"
+        },
+        {
+            "filename": "team2.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/team2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 17984,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/he-is-a-master-chef-2A3M5XR"
+        },
+        {
+            "filename": "team3.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/team3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 21554,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/chef-at-work-6VREZUQ"
+        },
+        {
+            "filename": "team4.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/team4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 22330,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/female-chef-holding-beef-steak-plate-PCDUQPK"
+        },
+        {
+            "filename": "team5.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/team5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 26231,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/happy-young-friends-loving-couple-chefs-on-the-kit-MGTE9XA"
+        },
+        {
+            "filename": "team6.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/team6.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 16742,
+            "dimensions": [
+                361,
+                259
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/chef-cook-holds-a-knife-over-dark-grey-background-XKHGZ5E"
+        },
+        {
+            "filename": "bg.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/bg-600x253.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 243788,
+            "dimensions": [
+                1600,
+                674
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/baked-salmon-food-photography-recipe-idea-AFHZYSQ"
+        },
+        {
+            "filename": "g1.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/g1-600x401.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 386319,
+            "dimensions": [
+                1197,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/salad-with-fish-fresh-vegetable-salad-with-salmon-PVXUYST"
+        },
+        {
+            "filename": "g2.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/g2-600x401.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 284192,
+            "dimensions": [
+                1197,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/salmon-fish-steak-grilled-and-fresh-vegetable-sala-BYKGMTQ"
+        },
+        {
+            "filename": "g3.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/g3-600x401.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 381482,
+            "dimensions": [
+                1197,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/homemade-pizza-food-photography-recipe-idea-PJBLQXU"
+        },
+        {
+            "filename": "g4.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/g4-600x401.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 272987,
+            "dimensions": [
+                1197,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/baked-salmon-food-photography-recipe-idea-P6UK3ZX"
+        },
+        {
+            "filename": "hero4.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/12\/hero4-600x252.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-services.json",
+                    "name": "Single Services"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 355234,
+            "dimensions": [
+                1600,
+                673
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": " https:\/\/elements.envato.com\/paella-traditional-spanish-food-served-on-tapa-pla-M3DHKGD"
+        },
+        {
+            "filename": "servsing.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/servsing-600x353.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-services.json",
+                    "name": "Single Services"
+                }
+            ],
+            "filesize": 151861,
+            "dimensions": [
+                744,
+                438
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/serving-pizza-food-photography-recipe-idea-NWUV3AL"
+        },
+        {
+            "filename": "hero5.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/12\/hero5-600x252.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 261200,
+            "dimensions": [
+                1600,
+                673
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/plate-with-unhealthy-food-is-on-the-table-C97PW4Y"
+        },
+        {
+            "filename": "about1.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/about1-600x352.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 277639,
+            "dimensions": [
+                1136,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/elegant-restaurant-table-setting-service-for-recep-PJVA5AM"
+        },
+        {
+            "filename": "bg2.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/bg2-600x255.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 406963,
+            "dimensions": [
+                1600,
+                679
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/elegant-restaurant-table-setting-service-for-recep-PJVA5AM"
+        },
+        {
+            "filename": "gal2.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/gal2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 55202,
+            "dimensions": [
+                400,
+                413
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/baked-salmon-food-photography-recipe-idea-P6UK3ZX"
+        },
+        {
+            "filename": "gal3.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/gal3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 72396,
+            "dimensions": [
+                400,
+                413
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/salad-with-fish-fresh-vegetable-salad-with-salmon-PVXUYST"
+        },
+        {
+            "filename": "gal1.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/gal1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 53694,
+            "dimensions": [
+                400,
+                413
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/lamb-food-photography-recipe-idea-JF48WZ6"
+        },
+        {
+            "filename": "n4.jpg",
+            "thumbnail_url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/n4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 49991,
+            "dimensions": [
+                400,
+                413
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/homemade-pizza-food-photography-recipe-idea-PMKDHNF"
+        }
+    ]
+}

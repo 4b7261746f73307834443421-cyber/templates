@@ -1,0 +1,1395 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Rona - Digital Printing Service Template Kits",
+    "page_builder": "elementor",
+    "kit_version": "3.12.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/rona.antstheme.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Us",
+            "screenshot": "screenshots\/contact-us.jpg",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FaQ",
+            "screenshot": "screenshots\/faq.jpg",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Gallery",
+            "screenshot": "screenshots\/gallery.jpg",
+            "source": "templates\/gallery.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/gallery\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Service Detail",
+            "screenshot": "screenshots\/service-detail.jpg",
+            "source": "templates\/service-detail.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/service-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Team",
+            "screenshot": "screenshots\/team.jpg",
+            "source": "templates\/team.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog Detail",
+            "screenshot": "screenshots\/blog-detail.jpg",
+            "source": "templates\/blog-detail.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/blog-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Form",
+            "screenshot": "screenshots\/contact-form.jpg",
+            "source": "templates\/contact-form.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/contact-form\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Request Order Form",
+            "screenshot": "screenshots\/request-order-form.jpg",
+            "source": "templates\/request-order-form.json",
+            "preview_url": "https:\/\/rona.antstheme.com\/template-kit\/request-order-form\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.12.1",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.8.7",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor Header & Footer Builder",
+            "version": "1.6.13",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force, Nikhil Chavan"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.3.0",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        }
+    ],
+    "images": [
+        {
+            "filename": "Hero.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/Hero.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FaQ"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/blog-detail.json",
+                    "name": "Blog Detail"
+                }
+            ],
+            "filesize": 12326,
+            "dimensions": [
+                1920,
+                750
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/abstract-linear-geometric-backgrounds-G8VKQM"
+        },
+        {
+            "filename": "component-background.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/component-background.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 13168,
+            "dimensions": [
+                1719,
+                649
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/abstract-linear-geometric-backgrounds-G8VKQM"
+        },
+        {
+            "filename": "female-hand-holding-color-palettes-on-yellow-backg-2022-09-26-22-50-41-utc.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/female-hand-holding-color-palettes-on-yellow-backg-2022-09-26-22-50-41-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 198470,
+            "dimensions": [
+                2000,
+                2000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/female-hand-holding-color-palettes-on-yellow-backg-4C2VQD6"
+        },
+        {
+            "filename": "digital-marketing_premium-content.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/digital-marketing_premium-content.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 5336,
+            "dimensions": [
+                150,
+                150
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/30-digital-marketing-icons-line-8EH2Q9U"
+        },
+        {
+            "filename": "digital-marketing_copywriting.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/digital-marketing_copywriting.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 3283,
+            "dimensions": [
+                150,
+                150
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/30-digital-marketing-icons-line-8EH2Q9U"
+        },
+        {
+            "filename": "digital-marketing_target-audience.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/digital-marketing_target-audience.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 7867,
+            "dimensions": [
+                150,
+                150
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/30-digital-marketing-icons-line-8EH2Q9U"
+        },
+        {
+            "filename": "Group-5.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/Group-5.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FaQ"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 12942,
+            "dimensions": [
+                1900,
+                631
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/abstract-linear-geometric-backgrounds-G8VKQM"
+        },
+        {
+            "filename": "portrait-of-angry-young-man-looking-at-camera-and-2022-12-16-13-41-18-utc.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/portrait-of-angry-young-man-looking-at-camera-and-2022-12-16-13-41-18-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 245061,
+            "dimensions": [
+                1200,
+                1600
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-angry-young-man-looking-at-camera-and--EW8RH73"
+        },
+        {
+            "filename": "logoipsum-237-1.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/logoipsum-237-1.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 4752,
+            "dimensions": [
+                300,
+                67
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "logoipsum-265-1.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/logoipsum-265-1.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 5129,
+            "dimensions": [
+                300,
+                74
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "logoipsum-218-1.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/logoipsum-218-1.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 4320,
+            "dimensions": [
+                300,
+                65
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "logoipsum-253-1.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/logoipsum-253-1.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 4197,
+            "dimensions": [
+                300,
+                57
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "team1.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/team1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 241760,
+            "dimensions": [
+                800,
+                1067
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/headshot-of-angry-ginger-woman-looks-displeased-at-PCAVF23"
+        },
+        {
+            "filename": "team4.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/team4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 231974,
+            "dimensions": [
+                900,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/stressed-emotional-angry-woman-on-yellow-studio-ba-W97QHLG"
+        },
+        {
+            "filename": "team2.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/team2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 209427,
+            "dimensions": [
+                750,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-annoyed-young-woman-with-long-dark-hai-9PTYC46"
+        },
+        {
+            "filename": "team3.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/team3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 271969,
+            "dimensions": [
+                1050,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-furious-african-american-guy-shouting--GR66MQF"
+        },
+        {
+            "filename": "beauty-blogger-with-follow-sign-2021-09-24-04-05-39-utc-Copy.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/beauty-blogger-with-follow-sign-2021-09-24-04-05-39-utc-Copy.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 228738,
+            "dimensions": [
+                1500,
+                1714
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/beauty-blogger-with-follow-sign-DZMDL6T"
+        },
+        {
+            "filename": "caucasian-woman-in-a-conference-room-on-her-digita-2021-08-28-16-45-48-utc-Copy.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/caucasian-woman-in-a-conference-room-on-her-digita-2021-08-28-16-45-48-utc-Copy.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 248878,
+            "dimensions": [
+                1500,
+                1714
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/caucasian-woman-in-a-conference-room-on-her-digita-WV2HEZ7"
+        },
+        {
+            "filename": "image-42-Copy.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-42-Copy.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 209734,
+            "dimensions": [
+                1500,
+                2000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/vintage-outfit-hat-gloves-sunglasses-autumn-lady-r-PL6WYB4"
+        },
+        {
+            "filename": "puzzle-concept-2022-06-27-22-34-42-utc.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/puzzle-concept-2022-06-27-22-34-42-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FaQ"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 231370,
+            "dimensions": [
+                1500,
+                890
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/puzzle-concept-C8TKCVR"
+        },
+        {
+            "filename": "2.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/2.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FaQ"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 2248,
+            "dimensions": [
+                220,
+                135
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "portrait-of-joyful-adult-pointing-index-fingers-up-2022-02-04-18-04-50-utc.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/portrait-of-joyful-adult-pointing-index-fingers-up-2022-02-04-18-04-50-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FaQ"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 279014,
+            "dimensions": [
+                1500,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-joyful-adult-pointing-index-fingers-up-9YVZVFH"
+        },
+        {
+            "filename": "Group-8.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/Group-8.png",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 3652,
+            "dimensions": [
+                515,
+                212
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/abstract-linear-geometric-backgrounds-G8VKQM"
+        },
+        {
+            "filename": "image-16.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-16.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 211903,
+            "dimensions": [
+                2000,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/decor-exotic-flowers-in-vase-9LFR7S4"
+        },
+        {
+            "filename": "image-19.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-19.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 200454,
+            "dimensions": [
+                1600,
+                1600
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/minimal-aesthetic-still-life-monochrome-design-pur-ZJ475XH"
+        },
+        {
+            "filename": "image-15.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-15.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 233415,
+            "dimensions": [
+                1700,
+                1700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/purple-violet-podiums-minimal-product-display-set--ZWYBLJ2"
+        },
+        {
+            "filename": "image-6.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-6.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 296373,
+            "dimensions": [
+                1200,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/woman-in-leopard-print-shirt-leaning-on-graffiti-w-RQNMZCS"
+        },
+        {
+            "filename": "image-18.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-18.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 290492,
+            "dimensions": [
+                1500,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/fall-winter-background-autumn-leaf-and-yellow-text-7MKHN3M"
+        },
+        {
+            "filename": "image-178.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-178.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 307014,
+            "dimensions": [
+                1400,
+                1050
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/creative-stylish-wallpaper-purple-paint-and-yellow-C2L5VCL"
+        },
+        {
+            "filename": "printer-copier-scanner-office-table-2022-07-22-22-13-33-utc.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/printer-copier-scanner-office-table-2022-07-22-22-13-33-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 158159,
+            "dimensions": [
+                2000,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/printer-copier-scanner-office-table-8QUNBS4"
+        },
+        {
+            "filename": "vr-headset-on-color-table-background-2021-10-11-22-25-27-utc.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/vr-headset-on-color-table-background-2021-10-11-22-25-27-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 128788,
+            "dimensions": [
+                1500,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/vr-headset-on-color-table-background-RL7TBV6"
+        },
+        {
+            "filename": "printer-copier-scanner-office-table-2022-07-22-21-41-16-utc.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/printer-copier-scanner-office-table-2022-07-22-21-41-16-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 171561,
+            "dimensions": [
+                1500,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/printer-copier-scanner-office-table-QJR29TB"
+        },
+        {
+            "filename": "background-headersection.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/background-headersection.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 7391,
+            "dimensions": [
+                998,
+                685
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/abstract-linear-geometric-backgrounds-G8VKQM"
+        },
+        {
+            "filename": "Apparel-Hoodie-Mockup-On-Hanger-1-1.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/Apparel-Hoodie-Mockup-On-Hanger-1-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 282092,
+            "dimensions": [
+                430,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/apparel-hoodie-mockup-on-hanger-U9WPZQC"
+        },
+        {
+            "filename": "image-10.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-10.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 282686,
+            "dimensions": [
+                1500,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/movie-clapperboard-and-cinema-tickets-home-movie-n-XYTZCYL"
+        },
+        {
+            "filename": "image-9-2.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-9-2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 154442,
+            "dimensions": [
+                1500,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/close-up-view-of-arranged-video-cassettes-and-digi-QJD7Z7F"
+        },
+        {
+            "filename": "image-31.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-31.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 261957,
+            "dimensions": [
+                1200,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/blank-t-shirts-and-sneakers-on-yellow-background-75VU936"
+        },
+        {
+            "filename": "image-8.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 174052,
+            "dimensions": [
+                1500,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/disposable-cup-of-coffee-and-laptop-with-blank-scr-94M4GTV"
+        },
+        {
+            "filename": "image-11.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-11.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 222650,
+            "dimensions": [
+                800,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/stressed-emotional-angry-woman-on-yellow-studio-ba-W97QHLG"
+        },
+        {
+            "filename": "image-13.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-13.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 276809,
+            "dimensions": [
+                800,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/headshot-of-angry-ginger-woman-looks-displeased-at-PCAVF23"
+        },
+        {
+            "filename": "graphic-design_-layers.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/graphic-design_-layers.png",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 2049,
+            "dimensions": [
+                151,
+                150
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/30-graphic-design-icons-line-C5NDHXP"
+        },
+        {
+            "filename": "graphic-design_text-tool.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/graphic-design_text-tool.png",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 2358,
+            "dimensions": [
+                151,
+                150
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/30-graphic-design-icons-line-C5NDHXP"
+        },
+        {
+            "filename": "graphic-design_branding.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/graphic-design_branding.png",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 3929,
+            "dimensions": [
+                151,
+                150
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/30-graphic-design-icons-line-C5NDHXP"
+        },
+        {
+            "filename": "graphic-design_print.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/graphic-design_print.png",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 3396,
+            "dimensions": [
+                151,
+                150
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/30-graphic-design-icons-line-C5NDHXP"
+        },
+        {
+            "filename": "Group-3.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/Group-3.png",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 24769,
+            "dimensions": [
+                1707,
+                2117
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/abstract-linear-geometric-backgrounds-G8VKQM"
+        },
+        {
+            "filename": "image-47.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/image-47.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 308665,
+            "dimensions": [
+                1584,
+                2112
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/horizontal-shot-of-happy-lucky-man-makes-fist-bump-QNH9VFD"
+        },
+        {
+            "filename": "news1.jpg",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/04\/news1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog-detail.json",
+                    "name": "Blog Detail"
+                }
+            ],
+            "filesize": 138446,
+            "dimensions": [
+                1250,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/minimalistic-image-of-a-streaming-microphone-over--22RTPLH"
+        },
+        {
+            "filename": "icon-rona.png",
+            "thumbnail_url": "https:\/\/rona.antstheme.com\/wp-content\/uploads\/2023\/03\/icon-rona.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                },
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 4634,
+            "dimensions": [
+                128,
+                51
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/abstract-letter-r-gradient-colorful-logo-Y6SJDFV"
+        }
+    ]
+}

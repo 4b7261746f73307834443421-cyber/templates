@@ -1,0 +1,214 @@
+{
+    "version": "0.4",
+    "title": "Global Kit Styles",
+    "type": "section",
+    "metadata": {
+        "template_type": "global-styles",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "additional_template_information": [
+            "These are the global theme styles configured through the Elementor Theme Styles area."
+        ],
+        "wp_page_template": "default"
+    },
+    "content": [],
+    "page_settings": {
+        "system_colors": [
+            {
+                "_id": "primary",
+                "title": "Primary",
+                "color": "#C69C6D"
+            },
+            {
+                "_id": "secondary",
+                "title": "Secondary",
+                "color": "#000000"
+            },
+            {
+                "_id": "text",
+                "title": "Text",
+                "color": "#7A7A7A"
+            },
+            {
+                "_id": "accent",
+                "title": "Accent",
+                "color": "#C69C6D"
+            }
+        ],
+        "custom_colors": [],
+        "system_typography": [
+            {
+                "_id": "primary",
+                "title": "Primary",
+                "typography_typography": "custom",
+                "typography_font_family": "Libre Baskerville",
+                "typography_font_weight": "600"
+            },
+            {
+                "_id": "secondary",
+                "title": "Secondary",
+                "typography_typography": "custom",
+                "typography_font_family": "Libre Baskerville",
+                "typography_font_weight": "400"
+            },
+            {
+                "_id": "text",
+                "title": "Text",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_weight": "400"
+            },
+            {
+                "_id": "accent",
+                "title": "Accent",
+                "typography_typography": "custom",
+                "typography_font_family": "Open Sans",
+                "typography_font_weight": "600",
+                "typography_text_transform": "uppercase"
+            }
+        ],
+        "custom_typography": [],
+        "default_generic_fonts": "Sans-serif",
+        "body_typography_typography": "custom",
+        "body_typography_font_weight": "400",
+        "h1_typography_typography": "custom",
+        "h1_typography_font_size": {
+            "unit": "px",
+            "size": 89.7600000000000051159076974727213382720947265625,
+            "sizes": []
+        },
+        "h2_typography_typography": "custom",
+        "h2_typography_font_size": {
+            "unit": "px",
+            "size": 50.52000000000000312638803734444081783294677734375,
+            "sizes": []
+        },
+        "h3_typography_typography": "custom",
+        "h3_typography_font_size": {
+            "unit": "px",
+            "size": 22.780000000000001136868377216160297393798828125,
+            "sizes": []
+        },
+        "h4_typography_typography": "custom",
+        "h4_typography_font_size": {
+            "unit": "px",
+            "size": 21.3299999999999982946974341757595539093017578125,
+            "sizes": []
+        },
+        "h5_typography_typography": "custom",
+        "h5_typography_font_size": {
+            "unit": "px",
+            "size": 20.25,
+            "sizes": []
+        },
+        "h6_typography_typography": "custom",
+        "h6_typography_font_size": {
+            "unit": "px",
+            "size": 18,
+            "sizes": []
+        },
+        "button_typography_typography": "custom",
+        "button_typography_font_family": "Open Sans",
+        "button_typography_font_weight": "600",
+        "button_typography_text_transform": "uppercase",
+        "button_background_color": "#02010100",
+        "button_border_border": "solid",
+        "button_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+        },
+        "button_border_radius": {
+            "unit": "px",
+            "top": "50",
+            "right": "50",
+            "bottom": "50",
+            "left": "50",
+            "isLinked": true
+        },
+        "button_hover_text_color": "#FFFFFF",
+        "button_padding": {
+            "unit": "px",
+            "top": "18",
+            "right": "32",
+            "bottom": "18",
+            "left": "32",
+            "isLinked": false
+        },
+        "site_name": "Restoline",
+        "site_description": "Just another Template Kit site",
+        "page_title_selector": "h1.entry-title",
+        "activeItemIndex": 1,
+        "__globals__": {
+            "body_typography_typography": "",
+            "button_typography_typography": "",
+            "button_text_color": "globals\/colors?id=accent",
+            "button_border_color": "globals\/colors?id=accent",
+            "button_hover_background_color": "globals\/colors?id=accent",
+            "body_color": "globals\/colors?id=text",
+            "link_normal_color": "globals\/colors?id=accent",
+            "h1_color": "globals\/colors?id=secondary",
+            "h2_color": "globals\/colors?id=secondary",
+            "h3_color": "globals\/colors?id=secondary",
+            "h4_color": "globals\/colors?id=secondary",
+            "h5_color": "globals\/colors?id=secondary",
+            "h6_color": "globals\/colors?id=secondary",
+            "form_label_typography_typography": "globals\/typography?id=text",
+            "form_label_color": "",
+            "form_field_typography_typography": "globals\/typography?id=text",
+            "form_field_text_color": "globals\/colors?id=text",
+            "form_field_focus_text_color": "globals\/colors?id=text",
+            "form_field_focus_border_color": "globals\/colors?id=primary"
+        },
+        "body_color": "#7A7A7A",
+        "link_normal_color": "#C69C6D",
+        "h1_color": "#000000",
+        "h2_color": "#000000",
+        "h3_color": "#000000",
+        "h4_color": "#000000",
+        "h5_color": "#000000",
+        "h6_color": "#000000",
+        "button_text_color": "#C69C6D",
+        "button_border_color": "#C69C6D",
+        "button_hover_background_color": "#C69C6D",
+        "form_label_color": "#C0C0C0",
+        "form_label_typography_typography": "custom",
+        "form_label_typography_font_family": "Open Sans",
+        "form_label_typography_font_weight": "400",
+        "form_field_typography_typography": "custom",
+        "form_field_typography_font_family": "Open Sans",
+        "form_field_typography_font_weight": "400",
+        "form_field_background_color": "#EBEBEB",
+        "form_field_border_border": "solid",
+        "form_field_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+        },
+        "form_field_border_color": "#EBEBEB",
+        "form_field_focus_background_color": "#E0D4C6",
+        "form_field_focus_border_border": "solid",
+        "form_field_focus_border_width": {
+            "unit": "px",
+            "top": "1",
+            "right": "1",
+            "bottom": "1",
+            "left": "1",
+            "isLinked": true
+        },
+        "link_normal_typography_font_size": {
+            "unit": "px",
+            "size": 16,
+            "sizes": []
+        },
+        "form_field_text_color": "#7A7A7A",
+        "form_field_focus_text_color": "#7A7A7A",
+        "form_field_focus_border_color": "#C69C6D"
+    }
+}

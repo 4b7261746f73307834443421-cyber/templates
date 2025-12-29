@@ -1,0 +1,65 @@
+/*
+*	Henderson - vCard & Personal Portfolio Hugo Theme
+*	Version: 1.0.1
+*	Author: Mountain-Themes
+*	Author URL: https://themeforest.net/user/mountain-themes
+*	Henderson © 2022. Design & Coded by Mountain-Themes.
+*/
+
+/* SETTINGS VARIABLES
+	- Pageloader
+	- Colors
+	- Menu
+	- Fonts & Fonts Size 
+	- Section Contact 
+	- Footer
+*/
+
+/* Pageloader */
+$background_pageloader: #3d4a6e;
+$border_icon_pageloader: 3px solid rgba(19, 19, 19, 0.1);
+$border_active_icon_color_pageloader: #fff;
+$background_icon_color_pageloader: #3d4a6e;
+
+/* Colors */
+$default_color: #3d4a6e;
+$border_color_vcard: #3d4a6e;
+$slider_title_bg_color: #2E3D65;
+$icon_shadow_services_color: rgb(55, 67, 99) 1px 1px, rgb(55, 67, 99) 2px 2px, rgb(55, 67, 99) 3px 3px, rgb(55, 67, 99) 4px 4px, rgb(55, 67, 99) 5px 5px, rgb(55, 67, 99) 6px 6px, rgb(55, 67, 99) 7px 7px, rgb(55, 67, 99) 8px 8px, rgb(55, 67, 99) 9px 9px, rgb(56, 68, 100) 10px 10px, rgb(56, 68, 101) 11px 11px, rgb(57, 69, 102) 12px 12px, rgb(57, 69, 103) 13px 13px, rgb(58, 70, 104) 14px 14px, rgb(58, 71, 105) 15px 15px, rgb(59, 71, 106) 16px 16px, rgb(59, 72, 107) 17px 17px, rgb(60, 72, 108) 18px 18px, rgb(60, 73, 109) 19px 19px, rgb(61, 74, 110) 20px 20px;
+
+/* Menu */
+$border_menu_color: rgb(53, 67, 112);
+
+/* Fonts & Fonts Size */
+$default_font: "Open Sans", sans-serif;
+$heading_font: "Montserrat", sans-serif;
+$slider_font: "Open Sans", sans-serif;
+
+$default_size: 12px;
+
+/* Section Contact */
+$input_border_contact: 1px solid #EDEDED;
+$input_color_contact: #3d4a6e;
+$input_text_color_error_icon_contact: #3d4a6e;
+
+$button_bg_contact: #3d4a6e00;
+$button_border_contact: 2px solid #3d4a6e;
+$button_color_contact: #3d4a6e;
+$button_font_size_contact: 12px;
+$button_font_weight_contact: 600;
+
+$button_bg_hover_contact: #3d4a6e;
+$button_color_hover_contact: #ffffff;
+$button_border_hover_contact: 2px solid #3d4a6e;
+
+$zoom_icon_bg_map: #3d4a6ecc;
+$zoom_hover_icon_bg_map: #3d4a6e;
+
+/* Footer */
+$border_color_footer: rgb(52, 65, 107);
+
+$twitter_color_footer: #46C0fb;
+$facebook_color_footer: #4863ae; 
+$dribbble_color_footer: #dd4b39;
+$youtube_color_footer: #cc181e;
+$instagram_color_footer: #E1306C;

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language }}">
+{{ partial "head.html" . }}
+
+<body class="page{{ if .IsPage }}{{ if or ( eq .Type "blog" ) }} single-post{{ end }}{{ end }}">
+
+    {{ "<!-- Preloader -->" | safeHTML }}
+    {{ partial "preloader.html" . }}
+
+    {{ "<!-- Slider Profile -->" | safeHTML }}
+    {{ partial "sliderProfile.html" . }}
+
+    {{ "<!-- Slider Wrapper -->" | safeHTML }}
+		<div class="slider-wrapper{{ with .Site.Data.slider.slider }}{{ if not .enable }} full-slider{{ end }}{{ end }}">
+      <ul class="slider">
+        {{ block "main" . }}{{ end }}
+      </ul>
+      <a class="icon-mobile-trigger" href="#">
+        <span class="burger part-1"></span>
+        <span class="burger part-2"></span>
+        <span class="burger part-3"></span>
+      </a>
+      {{ "<!-- Navigation -->" | safeHTML }}
+      {{ if .IsHome }}
+      {{ partial "sliderNavigation.html" . }}
+      {{ end }}
+      {{ if not .IsHome}}
+      {{ "<!-- Return Navigation -->" | safeHTML }}
+      {{ partial "sliderReturnNavigation.html" . }}
+      {{ end }}
+      {{ "<!-- Footer -->" | safeHTML }}
+      {{ partial "footer.html" . }}
+      {{ "<!-- SVG Animation -->" | safeHTML }}
+      {{ partial "svgAnimation.html" . }}
+    </div>
+  
+    {{ "<!-- Scripts -->" | safeHTML }}
+    {{ partial "scripts.html" . }}
+
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+<script src="{{ "plugins/svg/snap.svg-min.js" | absURL }}"></script>
+<script src="{{ "plugins/slider/content-slider.min.js" | absURL }}"></script>
+<script src="{{ "plugins/validate/jquery.validate.min.js" | absURL }}"></script>
+<script src="{{ "plugins/swiper/swiper.min.js" | absURL }}"></script>
+<script src="{{ "plugins/fancybox/fancybox.min.js" | absURL }}"></script>
+<script src="{{ "plugins/cubeportfolio/cubeportfolio.min.js" | absURL }}"></script>
+<script src="{{ "plugins/appear/jquery.appear.min.js" | absURL }}"></script>
+<script src="{{ "plugins/imagesloaded/imagesloaded.min.js" | absURL }}"></script>
+<script src="{{ "plugins/isotope/isotope.min.js" | absURL }}"></script>
+<script src="{{ "plugins/countTo/jquery.countTo.min.js" | absURL }}"></script>
+<script src="{{ "plugins/skillbar/skillbar.min.js" | absURL }}"></script>
+<script src="{{ "plugins/sharer/sharer.min.js" | absURL }}"></script>
+
+{{ with .Site.Data.vcard.contact }}
+{{ if .enable }}
+<script src="https://maps.googleapis.com/maps/api/js?key={{.googleMapsApiKey}}"></script>
+{{ end }}
+{{ end }}
+
+{{ $script := resources.Get "js/app.js" | minify }}
+<script src="{{ $script.Permalink }}"></script>

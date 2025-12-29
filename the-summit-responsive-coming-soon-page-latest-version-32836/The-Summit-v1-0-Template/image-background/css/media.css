@@ -1,0 +1,326 @@
+/*
+* Skeleton V1.2
+* Copyright 2011, Dave Gamache
+* www.getskeleton.com
+* Free to use under the MIT license.
+* http://www.opensource.org/licenses/mit-license.php
+* 6/20/2012
+*/
+
+
+/* Media Queries */
+
+
+/* Smaller than standard 960 (devices and browsers) */
+   @media only screen and (max-width: 959px) {
+   }
+
+
+/* Tablet Portrait size to standard 960 (devices and browsers) */
+   @media only screen and (min-width: 768px) and (max-width: 959px) {
+   }
+
+
+/* All Mobile Sizes (devices and browser) */
+   @media only screen and (max-width: 767px) {
+   }
+
+
+/* Mobile Landscape Size to Tablet Portrait (devices and browsers) */
+   @media only screen and (min-width: 480px) and (max-width: 767px) {
+
+/* general */
+.intro {
+margin: 100px auto;
+padding: 0;
+}
+
+.author {
+font-size: 20px;
+}
+
+.author-one {
+font-size: 25px;
+}
+
+.feature-first {
+font-size: 50px;
+}
+
+.feature-line {
+display: none;
+visibility: hidden;
+}
+
+.about-line, .contact-line {
+font-size: 30px;
+}
+
+.about-first, .contact-first {
+font-size: 90px;
+}
+
+h1 {
+font-size: 90px;
+}
+
+h2 {
+font-size: 90px;
+}
+
+/* cloud stains */
+.scene {
+display: none;
+visibility: hidden;
+}
+
+/* shadows */
+#l-top {
+display: none;
+visibility: hidden;
+}
+
+#l-bottom {
+display: none;
+visibility: hidden;
+}
+
+#r-top {
+display: none;
+visibility: hidden;
+}
+
+#r-bottom {
+display: none;
+visibility: hidden;
+}
+
+/* countdown */
+#countdown-wrapper {
+left: 14px;
+}
+
+ul#countdown li {
+width: 50px;
+}
+
+ul#countdown li span {
+font-size: 35px;
+}
+
+ul#countdown li p.timeRefDays,
+ul#countdown li p.timeRefHours,
+ul#countdown li p.timeRefMinutes,
+ul#countdown li p.timeRefSeconds {
+font-size: 18px;
+}
+
+/* quotes */
+.quotes {
+padding: 0 20px 0 20px;
+}
+
+.cbp-qtrotator blockquote p {
+font-size: 25px;
+}
+
+.cbp-qtrotator blockquote footer {
+font-size: 12px;
+}
+
+/* contact form */
+#form-wrapper {
+width: 340px;
+}
+
+#form {
+width: 340px;
+}
+
+#form div {
+width: 340px;
+}
+
+#form div label {
+width: 325px;
+}
+
+#form input {
+width: 325px;
+}
+
+#form .subject {
+width: 335px;
+}
+
+#form textarea {
+width: 325px;
+}
+
+#form .submit {
+margin-right: 3px;
+}
+
+#form .success {
+width: 340px;
+}
+
+#form .error {
+right: 5px;
+}
+	
+   }
+
+
+/* Mobile Portrait Size to Mobile Landscape Size (devices and browsers) */
+   @media only screen and (max-width: 479px) {
+
+/* general */
+.intro {
+margin: 100px auto;
+padding: 0;
+}
+
+.author {
+font-size: 20px;
+}
+
+.author-one {
+font-size: 25px;
+}
+
+.feature-first {
+font-size: 50px;
+}
+
+.feature-line {
+display: none;
+visibility: hidden;
+}
+
+.about-line, .contact-line {
+display: none;
+visibility: hidden;
+}
+
+.about-first, .contact-first {
+font-size: 70px;
+}
+
+h1 {
+font-size: 90px;
+}
+
+h2 {
+font-size: 70px;
+}
+
+/* cloud stains */
+.scene {
+display: none;
+visibility: hidden;
+}
+
+/* shadows */
+#l-top {
+display: none;
+visibility: hidden;
+}
+
+#l-bottom {
+display: none;
+visibility: hidden;
+}
+
+#r-top {
+display: none;
+visibility: hidden;
+}
+
+#r-bottom {
+display: none;
+visibility: hidden;
+}
+
+/* countdown */
+#countdown-wrapper {
+left: 14px;
+}
+
+ul#countdown li {
+width: 50px;
+}
+
+ul#countdown li span {
+font-size: 35px;
+}
+
+ul#countdown li p.timeRefDays,
+ul#countdown li p.timeRefHours,
+ul#countdown li p.timeRefMinutes,
+ul#countdown li p.timeRefSeconds {
+font-size: 18px;
+}
+
+/* social icons */
+.social-icons-wrapper {
+width: 68px;
+right: 9px;
+bottom: 14px;
+}
+
+/* quotes */
+.quotes {
+padding: 0 20px 0 20px;
+}
+
+.cbp-qtrotator blockquote p {
+font-size: 25px;
+}
+
+.cbp-qtrotator blockquote footer {
+font-size: 12px;
+}
+
+/* contact form */
+#form-wrapper {
+width: 240px;
+}
+
+#form {
+width: 240px;
+}
+
+#form div {
+width: 240px;
+}
+
+#form div label {
+width: 225px;
+}
+
+#form input {
+width: 225px;
+}
+
+#form .subject {
+width: 235px;
+}
+
+#form textarea {
+width: 225px;
+}
+
+#form .submit {
+margin-right: 3px;
+}
+
+#form .success {
+width: 240px;
+}
+
+#form .error {
+right: 5px;
+}
+
+   }
