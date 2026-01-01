@@ -1,0 +1,60 @@
+{{ with .Site.Data.vcard.resume }}
+{{ if .enable }}
+
+{{ "<!-- Section Resume -->" | safeHTML }}
+<li>
+  <div class="content">
+
+    <section class="section-resume">
+
+        <div class="col-md-10">
+
+            <h2><i class="{{ .icon }}"></i>{{ .title }} <span>{{ .suffixTitle }}</span></h2>
+            
+            <h3 class="title-section">{{ .subTitle1 }} <span>{{ .suffixSubTitle1 }}</span></h3>
+            {{ .experienceText | safeHTML }}
+            <ul class="tmtimeline">
+                <li>
+                    <div class="tmicon"><i class="{{ .timelineIcon1 }}"></i></div>
+                    <div class="tmlabel"></div>
+                </li>
+                    {{ range .timeline1 }}
+                        <li>
+                        <div class="tmtime"><span>{{ .time }}</span></div>
+                        <div class="tmicon"></div>
+                        <div class="tmlabel">
+                            <h4>{{ .title }} <span>{{ .work }}</span></h4>
+                            {{ .text | safeHTML }}
+                        </div>
+                        </li>
+                    {{ end }}
+            </ul>
+
+        <h3 class="title-section">{{ .subTitle2 }} <span>{{ .suffixSubTitle2 }}</span></h3>
+        {{ .educationText | safeHTML }}
+            <ul class="tmtimeline">
+                <li>
+                    <div class="tmicon"><i class="{{ .timelineIcon2 }}"></i></div>
+                    <div class="tmlabel"></div>
+                </li>
+                {{ range .timeline2 }}
+                    <li>
+                    <div class="tmtime"><span>{{ .time }}</span></div>
+                    <div class="tmicon"></div>
+                    <div class="tmlabel">
+                        <h4>{{ .title }} <span>{{ .education }}</span></h4>
+                        {{ .text | safeHTML }}
+                    </div>
+                    </li>
+                {{ end }}
+            </ul>
+        
+        </div>
+
+    </section>
+
+</div>
+</li>
+
+{{ end }}
+{{ end }}

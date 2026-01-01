@@ -1,0 +1,323 @@
+### Sections content configuration file
+### Here you can find all content in all pre-build sections
+
+### Welcome [ welcomeSection ]
+welcome:
+  enable: true
+  hello: "Hello, i'am"
+  name: "Joseph Henderson"
+  signature: "Web-Designer and Front-end Developer"
+  text: "<p>A professional web designer and web developer from Melbourne, Australia. I create creative designs</p>
+  <p>and creative solutions.</p>"
+  items:
+    - title: "+6192113747"
+      icon: "fas fa-phone"
+
+    - title: "josephhenderson@henderson.com"
+      icon: "fas fa-paper-plane"
+      
+ 
+### About [ aboutSection ]
+about:
+  enable: true
+  icon: "fas fa-user"
+  title: "About"
+  suffixTitle: "Me"
+
+  subTitle1: "Hello, I am web"
+  suffixSubTitle1: "designer"
+  aboutItems: 
+    - title: "Name"
+      icon: "fas fa-user"
+      text: "Joseph Henderson"
+
+    - title: "Date of birth"
+      icon: "fa-solid fa-calendar-days"
+      text: "March 10th 1994"
+
+    - title: "Phone"
+      icon: "fas fa-phone"
+      text: "+6192113747"
+
+    - title: "Email"
+      icon: "fas fa-paper-plane"
+      text: "josephhenderson@henderson.com"
+
+    - title: "Web"
+      icon: "fas fa-globe"
+      text: "henderson.com"
+
+    - title: "Address"
+      icon: "fa-solid fa-location-dot"
+      text: "Melbourne Victoria 3000 Australia"
+  aboutText: "<p>A divide rule that second said Two deep. Darkness made great over moving together is us that unto heaven seed under set stars lesser had to Fruit so open, of there isn't, whose saw. </p>"
+  
+  subTitle2: "My"
+  suffixSubTitle2: "Skills"
+  skills: 
+    - title: "HTML5/CSS3"
+      percent: "95%"
+
+    - title: "jQuery"
+      percent: "80%"
+
+    - title: "PHP"
+      percent: "65%"
+
+    - title: "MySQL"
+      percent: "55%"
+
+    - title: "Jamstack"
+      percent: "75%"
+
+    - title: "Photoshop"
+      percent: "35%"
+
+    - title: "Web Design"
+      percent: "90%"
+  buttonTitle: "Download CV"
+  buttonIcon: "fas fa-download"
+  buttonUrl: "#0"
+
+  subTitle3: "My"
+  suffixSubTitle3: "Experience"
+  experienceText: "<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed dusmod tempor incididunt ut labore et dolore magna aliqua. Darkness made great over moving together is us that unto heaven seed under set stars.</p>"
+  experience: 
+    - title: "Projects"
+      icon: "fas fa-briefcase"
+      number: "58"
+
+    - title: "Coffees"
+      icon: "fas fa-coffee"
+      number: "310"
+
+    - title: "Clients"
+      icon: "fa-regular fa-face-smile"
+      number: "420"
+
+    - title: "Contests won"
+      icon: "fas fa-trophy"
+      number: "32"
+
+  subTitle4: "My Hobbies &"
+  suffixSubTitle4: "Interest"
+  hobbiesText: "<p>Together moved fruitful seasons cattle morning seasons fourth above replenish dry doesn't gathered midst given have green him was. God midst deep open she'd moving their, green grass to years life cattle heaven moveth.</p>"
+  hobbies: 
+    - title: "Space"
+      icon: "fas fa-rocket"
+
+    - title: "Music"
+      icon: "fas fa-music"
+
+    - title: "Travelling"
+      icon: "fas fa-plane"
+
+    - title: "Video games"
+      icon: "fas fa-gamepad"
+    
+    - title: "Movies"
+      icon: "fas fa fa-film"
+
+    - title: "Forest"
+      icon: "fas fa-tree"
+
+    - title: "Books"
+      icon: "fas fa-book"
+
+    - title: "Photos"
+      icon: "fa-solid fa-camera"
+
+  subTitle5: "My"
+  suffixSubTitle5: "Services"
+  servicesText: "<p>Herb have fish darkness life give above and unto multiply whales, give every is so. God. Isn't called after moveth. God, us midst also winged.</p>"
+  services:
+    - title: "Inovative Ideas"
+      icon: "fa-solid fa-lightbulb"
+      text: "<p>We don't want to conquer the cosmos, we simply want to extend the boundaries of Earth to the frontiers of the cosmos.</p>"
+
+    - title: "Clean code"
+      icon: "fa-solid fa-code"
+      text: "<p>We don't want to conquer the cosmos, we simply want to extend the boundaries of Earth to the frontiers of the cosmos.</p>"
+
+    - title: "HTML5"
+      icon: "fa-brands fa-html5"
+      text: "<p>We don't want to conquer the cosmos, we simply want to extend the boundaries of Earth to the frontiers of the cosmos.</p>"
+
+    - title: "Jamstack"
+      icon: "fa-solid fa-jug"
+      text: "<p>We don't want to conquer the cosmos, we simply want to extend the boundaries of Earth to the frontiers of the cosmos.</p>"
+
+
+### Resume [ resumeSection ]
+resume:
+  enable: true
+  icon: "fas fa-file-text"
+  title: "My"
+  suffixTitle: "Resume"
+
+  subTitle1: "Work"
+  suffixSubTitle1: "Experience"
+  experienceText: "<p>Be. Under male subdue man air midst moved dominion also morning, green rule saw saying don't Abundantly creeping herb great there spirit brought appear heaven, sea that.</p>"
+  timelineIcon1: "fas fa-suitcase"
+  timeline1:
+    - title: "Software engineer /"
+      work: "Apple"
+      time: "2015-2016"
+      text: "<p>A divide rule that second said Two deep. Darkness made great over moving together is us that unto heaven seed under set stars lesser had to Fruit so open, of there isn't, whose saw.</p>"
+
+    - title: "Creative Direction /"
+      work: "Twitter"
+      time: "2014-2015"
+      text: "<p>A divide rule that second said Two deep. Darkness made great over moving together is us that unto heaven seed under set stars lesser had to Fruit so open, of there isn't, whose saw.</p>"
+
+    - title: "UI/UX Designer /"
+      work: "Envato"
+      time: "2013-2014"
+      text: "<p>A divide rule that second said Two deep. Darkness made great over moving together is us that unto heaven seed under set stars lesser had to Fruit so open, of there isn't, whose saw.</p>"
+
+    - title: "Web-Designer /"
+      work: "Valve"
+      time: "2012-2013"
+      text: "<p>A divide rule that second said Two deep. Darkness made great over moving together is us that unto heaven seed under set stars lesser had to Fruit so open, of there isn't, whose saw.</p>"
+
+  subTitle2: "My"
+  suffixSubTitle2: "Education"
+  educationText: "<p>Behold she'd you're deep sea made dry abundantly Meat sixth every he face gathered multiply. Form under living signs a his was. Won't fourth don't living it fill grass.</p>"
+  timelineIcon2: "fas fa-graduation-cap"
+  timeline2:
+    - title: "Art Direction /"
+      education: "Sussex University"
+      time: "2015-Present"
+      text: "<p>A divide rule that second said Two deep. Darkness made great over moving together is us that unto heaven seed under set stars lesser had to Fruit so open, of there isn't, whose saw.</p>"
+
+    - title: "Graduation /"
+      education: "Oxford University"
+      time: "2014-2015"
+      text: "<p>A divide rule that second said Two deep. Darkness made great over moving together is us that unto heaven seed under set stars lesser had to Fruit so open, of there isn't, whose saw.</p>"
+
+    - title: "High School /"
+      education: "IT Academy"
+      time: "2013-2014"
+      text: "<p>A divide rule that second said Two deep. Darkness made great over moving together is us that unto heaven seed under set stars lesser had to Fruit so open, of there isn't, whose saw.</p>"
+
+    - title: "Computer Graphics School /"
+      education: "EDX Academy"
+      time: "2012-2013"
+      text: "<p>A divide rule that second said Two deep. Darkness made great over moving together is us that unto heaven seed under set stars lesser had to Fruit so open, of there isn't, whose saw.</p>"
+
+
+### Portfolio [ portfolioSection ]
+portfolio:
+  enable: true
+  icon: "fas fa-briefcase"
+  title: "My"
+  suffixTitle: "Portfolio"
+  filterButtonText: "All"
+  filterButtonIcon: "fas fa-th"
+  filter: 
+    - title: "Web-Design"
+      link: ".web"
+
+    - title: "Photoghraphy"
+      link: ".photoghraphy"
+
+    - title: "Illustration"
+      link: ".illustration"
+
+    - title: "Minimalism"
+      link: ".minimalism"
+
+  portfolio: 
+    - title: "White Sweater"
+      media: "/images/portfolio/1.jpg" ## Support YouTube or Vimeo link
+      image: "/images/portfolio/1.jpg"
+      filter: "illustration web"
+
+    - title: "The Future"
+      media: "/images/portfolio/2.jpg" 
+      image: "/images/portfolio/2.jpg"
+      filter: "illustration"
+
+    - title: "Digital"
+      media: "https://vimeo.com/50522981" 
+      image: "/images/portfolio/3.jpg"
+      filter: "photoghraphy"
+    
+    - title: "Green"
+      media: "https://www.youtube.com/watch?v=57DGZ9V-7no" 
+      image: "/images/portfolio/4.jpg"
+      filter: "photoghraphy"
+
+    - title: "Journals"
+      media: "/images/portfolio/5.jpg" 
+      image: "/images/portfolio/5.jpg"
+      filter: "minimalism"
+
+    - title: "Jrink"
+      media: "/images/portfolio/6.jpg" 
+      image: "/images/portfolio/6.jpg"
+      filter: "minimalism"
+
+    - title: "Jacket"
+      media: "/images/portfolio/7.jpg" 
+      image: "/images/portfolio/7.jpg"
+      filter: "minimalism"
+
+    - title: "Black bottle"
+      media: "/images/portfolio/8.jpg" 
+      image: "/images/portfolio/8.jpg"
+      filter: "illustration"
+
+    - title: "Vertical"
+      media: "/images/portfolio/9.jpg" 
+      image: "/images/portfolio/9.jpg"
+      filter: "minimalism"
+
+    - title: "Lamp"
+      media: "/images/portfolio/10.jpg" 
+      image: "/images/portfolio/10.jpg"
+      filter: "web illustration"
+
+    - title: "Typography"
+      media: "/images/portfolio/11.jpg" 
+      image: "/images/portfolio/11.jpg"
+      filter: "illustration"
+
+    - title: "Shampoo"
+      media: "/images/portfolio/12.jpg" 
+      image: "/images/portfolio/12.jpg"
+      filter: "web minimalism"
+
+
+### Blog [ blogSection ]
+blog:
+  enable: true
+  icon: "fa-solid fa-newspaper"
+  title: "My"
+  suffixTitle: "Blog"
+
+### Contact [ contactSection ]
+contact:
+  enable: true
+  formspreeURL: "https://formspree.io/f/mdojprlw"
+  # Google Maps widget: If "googleMapsApiKey" is not set, no key will be passed to Google (which likely results in a broken map widget).
+  googleMapsApiKey: "AIzaSyAV1KS10sb3O462XosfZTKohHJwi6C0joo"
+  latitude: "-37.8602828"
+  longitude: "145.079616"
+  iconLocation: "/images/icon-location.png"
+  titleIconLocation: "Melbourne, Australia"
+  colorMap: "#2d313f"
+  mapZoom: 9
+  contactTitleInfo: "CONTACT INFORMATION."
+  contactInfo:
+      - title: "Melbourne, Australia"
+        icon: "fa-solid fa-location-dot"
+
+      - title: "765-302-2878"
+        icon: "fas fa-phone"
+
+      - title: "name@domain.com"
+        icon: "fas fa-paper-plane"
+
+      - title: "mycompanyname.com"
+        icon: "fas fa-globe"

@@ -1,0 +1,96 @@
+# General Settings
+title = "Henderson - vCard & Personal Portfolio Hugo Theme"
+baseURL = "https://henderson-hugo.netlify.app/" #YOUR SITE URL
+languageCode = "en-us"
+theme = "henderson"
+resourceDir = "resources"
+paginate = 3
+summaryLength = 50
+DefaultContentLanguage = "en" # Site language. Available translations in the theme's `/i18n` directory.
+
+
+# Menu Settings
+[menu]
+[[menu.main]]
+  identifier = "home"
+  name = "Home"
+  pre = "<i class='fa-solid fa-house'></i>"
+  url = "#0"
+  weight = 1
+[[menu.main]]
+  identifier = "about"
+  name = "About Me"
+  pre = "<i class='fa-solid fa-user'></i>"
+  url = "#0"
+  weight = 2
+[[menu.main]]
+  identifier = "resume"
+  name = "Resume"
+  pre = "<i class='fa-solid fa-file-lines'></i>"
+  url = "#0"
+  weight = 3
+[[menu.main]]
+  identifier = "portfolio"
+  name = "Portfolio"
+  pre = "<i class='fa-solid fa-briefcase'></i>"
+  url = "#0"
+  weight = 4
+[[menu.main]]
+  identifier = "blog"
+  name = "Blog"
+  pre = "<i class='fa-solid fa-newspaper'></i>"
+  url = "#0"
+  weight = 5
+[[menu.main]]
+  identifier = "contact"
+  name = "Contact"
+  pre = "<i class='fa-solid fa-location-dot'></i>"
+  url = "#0"
+  weight = 6
+
+# Return Navigation
+[params.return]
+title = "Back to Home"
+icon = "fa-solid fa-house-person-return"
+
+# Main Settings
+[params]
+defaultKeywords = ["clean", "minimal", "blog", "responsive", "google analytics", "bootstrap", "vcard", "resume", "modern", "portfolio", "hugo theme", "creative"]
+defaultDescription = "Henderson - vCard & Personal Portfolio Hugo Theme"
+dateFormat = "January 2, 2006"
+authorName = "Mountain-Themes"
+disqusComments = "henderson-hugo" #YOUR DISQUS COMMENTS SHORTNAME
+googleAnalytics = "" #YOUR GOOGLE ANALYTICS CODE
+
+# Footer Settings
+[params.footer]
+copyright = "Henderson © 2022. Design & Coded by <a href='http://themeforest.net/user/Mountain-Themes' target='_blank'> Mountain-Themes.</a>"
+
+# Social Settings
+[[params.social]]
+title = "twitter"
+icon = "fa-brands fa-twitter"
+url = "https://www.twitter.com/"
+[[params.social]]
+title = "facebook"
+icon = "fa-brands fa-facebook"
+url = "https://facebook.com/"
+[[params.social]]
+title = "dribbble"
+icon = "fa-brands fa-dribbble"
+url = "https://www.dribbble.com/"
+[[params.social]]
+title = "youtube"
+icon = "fa-brands fa-youtube"
+url = "https://www.youtube.com/"
+[[params.social]]
+title = "instagram"
+icon = "fa-brands fa-instagram"
+url = "https://www.instagram.com/"
+
+
+# Sitemap Settings
+[sitemap]
+changefreq = "monthly"
+priority = 0.5
+filename = "sitemap.xml"

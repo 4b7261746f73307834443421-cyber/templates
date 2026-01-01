@@ -1,0 +1,1167 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Sailey",
+    "page_builder": "elementor",
+    "kit_version": "1.0.1",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/kitpro.site",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Team",
+            "screenshot": "screenshots\/team.jpg",
+            "source": "templates\/team.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQs",
+            "screenshot": "screenshots\/faqs.jpg",
+            "source": "templates\/faqs.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/faqs\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Blog",
+            "screenshot": "screenshots\/single-blog.jpg",
+            "source": "templates\/single-blog.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/single-blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404",
+            "screenshot": "screenshots\/404.jpg",
+            "source": "templates\/404.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/404\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Us",
+            "screenshot": "screenshots\/contact-us.jpg",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Booking Form",
+            "screenshot": "screenshots\/booking-form.jpg",
+            "source": "templates\/booking-form.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/booking-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Booking Form White",
+            "screenshot": "screenshots\/booking-form-white.jpg",
+            "source": "templates\/booking-form-white.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/booking-form-white\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Form",
+            "screenshot": "screenshots\/contact-form.jpg",
+            "source": "templates\/contact-form.json",
+            "preview_url": "https:\/\/kitpro.site\/sailey\/template-kit\/contact-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.6.2",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Jeg Elementor Kit",
+            "version": "2.5.10",
+            "file": "jeg-elementor-kit\/jeg-elementor-kit.php",
+            "author": "Jegtheme"
+        },
+        {
+            "name": "Elementor Header & Footer Builder",
+            "version": "1.6.9",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force, Nikhil Chavan"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.2.1",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.11.2",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "aerial-view-of-luxury-yachts-in-transparent-blue-s-2021-08-26-17-01-00-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/aerial-view-of-luxury-yachts-in-transparent-blue-s-2021-08-26-17-01-00-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 256212,
+            "dimensions": [
+                1320,
+                880
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "Rev-Torn-Paper-Flyer.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/Rev-Torn-Paper-Flyer-800x96.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                },
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 6093,
+            "dimensions": [
+                1500,
+                180
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "image-4.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/image-4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 193436,
+            "dimensions": [
+                740,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "image-3.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/image-3-800x324.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 131753,
+            "dimensions": [
+                988,
+                400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "boats-and-luxury-yachts-in-transparent-sea-at-suns-2021-08-26-17-01-00-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/boats-and-luxury-yachts-in-transparent-sea-at-suns-2021-08-26-17-01-00-utc-800x530.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                }
+            ],
+            "filesize": 241504,
+            "dimensions": [
+                1420,
+                941
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "icon-1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/icon-1-800x800.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 20064,
+            "dimensions": [
+                1024,
+                1024
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "icon-2.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/icon-2.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 19418,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "icon-3.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/icon-3.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 11548,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "icon-4.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/icon-4.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 23942,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "logo-1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/logo-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 121159,
+            "dimensions": [
+                700,
+                532
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "logo-2.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/logo-2.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 221729,
+            "dimensions": [
+                700,
+                532
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "logo-4.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/logo-4.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 195586,
+            "dimensions": [
+                700,
+                532
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "family-on-yacht-2022-03-07-23-53-05-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/family-on-yacht-2022-03-07-23-53-05-utc-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 211182,
+            "dimensions": [
+                1013,
+                1520
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "yacht-on-the-move-2022-11-02-16-33-38-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/yacht-on-the-move-2022-11-02-16-33-38-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 218562,
+            "dimensions": [
+                1520,
+                1013
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "two-yachts-in-harbour-2021-08-28-18-47-48-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/two-yachts-in-harbour-2021-08-28-18-47-48-utc-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 161529,
+            "dimensions": [
+                1013,
+                1520
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "4154-Ship-II.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/4154-Ship-II.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 15260,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "motor-yacht-at-sea-yachting-luxury-sea-vacation-2022-08-15-16-26-28-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/motor-yacht-at-sea-yachting-luxury-sea-vacation-2022-08-15-16-26-28-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 212404,
+            "dimensions": [
+                1520,
+                1013
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "low-angle-view-of-shirtless-muscular-man-in-swim-t-2022-12-16-17-01-33-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/low-angle-view-of-shirtless-muscular-man-in-swim-t-2022-12-16-17-01-33-utc-800x1199.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 193026,
+            "dimensions": [
+                1014,
+                1520
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "4134-Boat.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/4134-Boat.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 15129,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "Rev-Torn-Paper-Flyer-02.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/Rev-Torn-Paper-Flyer-02-800x96.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 6037,
+            "dimensions": [
+                1500,
+                180
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "yachts-on-the-dock-2022-12-17-04-08-44-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/yachts-on-the-dock-2022-12-17-04-08-44-utc-800x535.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 228121,
+            "dimensions": [
+                1020,
+                682
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "aerial-view-of-boats-and-yachts-at-sunset-2021-08-26-17-00-55-2-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/aerial-view-of-boats-and-yachts-at-sunset-2021-08-26-17-00-55-2-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                }
+            ],
+            "filesize": 249053,
+            "dimensions": [
+                1020,
+                679
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "yachts-at-the-sea-in-bali-indonesia-aerial-view-2021-09-03-22-52-57-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/yachts-at-the-sea-in-bali-indonesia-aerial-view-2021-09-03-22-52-57-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 182173,
+            "dimensions": [
+                1520,
+                1013
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "luxury-motor-yacht-on-the-ocean-2022-12-16-11-10-15-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/luxury-motor-yacht-on-the-ocean-2022-12-16-11-10-15-utc-800x418.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 100585,
+            "dimensions": [
+                1520,
+                794
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "aerial-view-of-beautiful-yachts-boats-on-the-sea-2021-09-03-04-19-51-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/aerial-view-of-beautiful-yachts-boats-on-the-sea-2021-09-03-04-19-51-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/single-blog.json",
+                    "name": "Single Blog"
+                },
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 199714,
+            "dimensions": [
+                1020,
+                679
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "image-8.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/image-8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 125849,
+            "dimensions": [
+                563,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "4142-1-Yacht.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/4142-1-Yacht.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 18655,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "image-10.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/image-10-800x324.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 60243,
+            "dimensions": [
+                988,
+                400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "a-man-in-a-captain-s-cap-sits-at-the-helm-on-a-yac-2023-02-16-00-56-38-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/a-man-in-a-captain-s-cap-sits-at-the-helm-on-a-yac-2023-02-16-00-56-38-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 219805,
+            "dimensions": [
+                1520,
+                1013
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "Team-2.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/Team-2-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 219460,
+            "dimensions": [
+                1520,
+                1013
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "Team-3.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/Team-3-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 196407,
+            "dimensions": [
+                1520,
+                1013
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "team-4.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/team-4-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 201535,
+            "dimensions": [
+                1520,
+                1013
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "Team-7.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/Team-7-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 168416,
+            "dimensions": [
+                1520,
+                1013
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "Team-6.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/Team-6-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 204535,
+            "dimensions": [
+                1520,
+                1013
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "aerial-view-of-boats-and-luxury-yachts-in-the-sea-2021-08-26-17-00-56-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/aerial-view-of-boats-and-luxury-yachts-in-the-sea-2021-08-26-17-00-56-utc-800x547.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 235451,
+            "dimensions": [
+                1520,
+                1040
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "404.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/404-800x408.png",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 60073,
+            "dimensions": [
+                1242,
+                634
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/XB49T7DH5Q"
+        },
+        {
+            "filename": "Logo-Sailey-light.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/sailey\/wp-content\/uploads\/sites\/153\/2023\/03\/Logo-Sailey-light-800x283.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 124730,
+            "dimensions": [
+                2955,
+                1046
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.freepik.com\/free-vector\/pack-round-nautical-badges-flat-design_986764.htm#query=logo%20Yacht%20Club%20amp%20Boat%20Rental&position=8&from_view=search&track=ais"
+        }
+    ]
+}

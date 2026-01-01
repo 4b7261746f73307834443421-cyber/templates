@@ -1,0 +1,2673 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Playgame - Esport Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.1",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header - Home",
+            "screenshot": "screenshots\/header-home.jpg",
+            "source": "templates\/header-home.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/header-home\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Metform Contact Form",
+            "screenshot": "screenshots\/metform-contact-form.jpg",
+            "source": "templates\/metform-contact-form.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/metform-contact-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Before Footer",
+            "screenshot": "screenshots\/before-footer.jpg",
+            "source": "templates\/before-footer.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/before-footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/home\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Detail Player",
+            "screenshot": "screenshots\/detail-player.jpg",
+            "source": "templates\/detail-player.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/detail-player\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Team",
+            "screenshot": "screenshots\/our-team.jpg",
+            "source": "templates\/our-team.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/our-team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Tournament",
+            "screenshot": "screenshots\/tournament.jpg",
+            "source": "templates\/tournament.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/tournament\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Sponsor",
+            "screenshot": "screenshots\/sponsor.jpg",
+            "source": "templates\/sponsor.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/sponsor\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Us",
+            "screenshot": "screenshots\/contact-us.jpg",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQ",
+            "screenshot": "screenshots\/faq.jpg",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.jpg",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/elementorkits.nathatype.com\/playgame\/template-kit\/single-post\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Gum Elementor Addon",
+            "version": "1.2.13",
+            "file": "gum-elementor-addon\/gum-elementor-addon.php",
+            "author": "TemeGUM"
+        },
+        {
+            "name": "Elementor Header & Footer Builder",
+            "version": "1.6.13",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force, Nikhil Chavan"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.7.0",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "MetForm",
+            "version": "2.2.1",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.7.2",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "playgame_logo_white.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/playgame_logo_white.png",
+            "templates": [
+                {
+                    "source": "templates\/header-home.json",
+                    "name": "Header - Home"
+                },
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 3271,
+            "dimensions": [
+                204,
+                48
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "young-beautiful-man-portrait-2022-02-24-03-30-59-utc-e1660186986332.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/young-beautiful-man-portrait-2022-02-24-03-30-59-utc-e1660186986332-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/before-footer.json",
+                    "name": "Before Footer"
+                }
+            ],
+            "filesize": 105846,
+            "dimensions": [
+                1200,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/young-beautiful-man-portrait-W5V6GD4"
+        },
+        {
+            "filename": "surprised-ginger-young-male-with-shocked-expressio-2022-02-05-10-57-12-utc-e1660187150498.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/surprised-ginger-young-male-with-shocked-expressio-2022-02-05-10-57-12-utc-e1660187150498-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/before-footer.json",
+                    "name": "Before Footer"
+                }
+            ],
+            "filesize": 109666,
+            "dimensions": [
+                1281,
+                1281
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/surprised-ginger-young-male-with-shocked-expressio-4DEYDRV"
+        },
+        {
+            "filename": "smiling-attractive-handsome-guy-with-beard-in-tren-2022-02-08-03-48-21-utc-e1660187241502.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/smiling-attractive-handsome-guy-with-beard-in-tren-2022-02-08-03-48-21-utc-e1660187241502-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/before-footer.json",
+                    "name": "Before Footer"
+                }
+            ],
+            "filesize": 140499,
+            "dimensions": [
+                1003,
+                1003
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/smiling-attractive-handsome-guy-with-beard-in-tren-SRMNG7J"
+        },
+        {
+            "filename": "portrait-of-a-man-at-the-coast-2022-03-04-01-41-24-utc-e1660187309823.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/portrait-of-a-man-at-the-coast-2022-03-04-01-41-24-utc-e1660187309823-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/before-footer.json",
+                    "name": "Before Footer"
+                }
+            ],
+            "filesize": 93928,
+            "dimensions": [
+                1003,
+                1003
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-a-man-at-the-coast-FBH6QA7"
+        },
+        {
+            "filename": "cruwel_arrow.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/cruwel_arrow.png",
+            "templates": [
+                {
+                    "source": "templates\/before-footer.json",
+                    "name": "Before Footer"
+                }
+            ],
+            "filesize": 1341,
+            "dimensions": [
+                86,
+                53
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "two-gamers-having-fun-in-gaming-club-2021-09-03-06-00-21-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/two-gamers-having-fun-in-gaming-club-2021-09-03-06-00-21-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 169672,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/two-gamers-having-fun-in-gaming-club-AF7T2Z5"
+        },
+        {
+            "filename": "young-man-gamer-playing-video-games-on-smartphone-2021-12-09-07-39-42-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/young-man-gamer-playing-video-games-on-smartphone-2021-12-09-07-39-42-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 193910,
+            "dimensions": [
+                1920,
+                1281
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/young-man-gamer-playing-video-games-on-smartphone-T77VCKA"
+        },
+        {
+            "filename": "two-gamers-talking-at-the-monitor-in-gaming-club-2021-09-03-06-00-21-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/two-gamers-talking-at-the-monitor-in-gaming-club-2021-09-03-06-00-21-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 176287,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/two-gamers-talking-at-the-monitor-in-gaming-club-47LDJGQ"
+        },
+        {
+            "filename": "portrait-of-young-bearded-pro-gamer-playing-in-onl-2021-08-30-08-05-29-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/portrait-of-young-bearded-pro-gamer-playing-in-onl-2021-08-30-08-05-29-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                },
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                }
+            ],
+            "filesize": 181945,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-young-bearded-pro-gamer-playing-in-onl-YTUFADQ"
+        },
+        {
+            "filename": "two-young-gamers-talking-in-game-club-2021-09-03-06-00-22-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/two-young-gamers-talking-in-game-club-2021-09-03-06-00-22-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 229889,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/two-young-gamers-talking-in-game-club-X2WLKUU"
+        },
+        {
+            "filename": "emotional-gamer-playing-video-game-online-and-shou-2021-08-30-02-27-22-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/emotional-gamer-playing-video-game-online-and-shou-2021-08-30-02-27-22-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 488421,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/emotional-gamer-playing-video-game-online-and-shou-KNNTKJG"
+        },
+        {
+            "filename": "playgame_logo_white_half.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/playgame_logo_white_half.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 1584,
+            "dimensions": [
+                102,
+                24
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "home_background.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/home_background-800x285.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 200003,
+            "dimensions": [
+                1920,
+                683
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/computer-gamer-playing-in-game-5P7V8PP"
+        },
+        {
+            "filename": "gamers-playing-computer-game-2021-08-29-09-42-59-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/gamers-playing-computer-game-2021-08-29-09-42-59-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                }
+            ],
+            "filesize": 156929,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/gamers-playing-computer-game-854UYMN"
+        },
+        {
+            "filename": "professional-boy-gamer-plays-in-video-game-on-a-es-2021-08-26-15-52-51-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/professional-boy-gamer-plays-in-video-game-on-a-es-2021-08-26-15-52-51-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 155741,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/professional-boy-gamer-plays-in-video-game-on-a-es-Q5GN2K6"
+        },
+        {
+            "filename": "gamer-winning-the-game-2021-08-29-09-42-56-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/gamer-winning-the-game-2021-08-29-09-42-56-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 196444,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/gamer-winning-the-game-77VKQ4B"
+        },
+        {
+            "filename": "young-gamer-in-headphones-play-in-game-club-2021-09-03-06-00-30-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/young-gamer-in-headphones-play-in-game-club-2021-09-03-06-00-30-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 167971,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/young-gamer-in-headphones-play-in-game-club-U7K72GB"
+        },
+        {
+            "filename": "logo_1_epox.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/logo_1_epox.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                }
+            ],
+            "filesize": 87196,
+            "dimensions": [
+                700,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/epoch-esport-logo-T4J9QW9"
+        },
+        {
+            "filename": "logo_2_squirel.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/logo_2_squirel.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 54565,
+            "dimensions": [
+                567,
+                602
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/squirrel-esports-mascot-esport-logo-NDFNNNB"
+        },
+        {
+            "filename": "logo_3_maum.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/logo_3_maum.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                }
+            ],
+            "filesize": 54510,
+            "dimensions": [
+                700,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/esports-logo-kit-7JLKT4"
+        },
+        {
+            "filename": "logo_4_unicor.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/logo_4_unicor.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                }
+            ],
+            "filesize": 60065,
+            "dimensions": [
+                688,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/unicorn-esports-mascot-esport-logo-U6C98TN"
+        },
+        {
+            "filename": "logo_5_nindark.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/logo_5_nindark-800x654.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                }
+            ],
+            "filesize": 33092,
+            "dimensions": [
+                956,
+                782
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/esports-logo-kit-7JLKT4"
+        },
+        {
+            "filename": "logo_6_wolf.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/logo_6_wolf-800x605.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                }
+            ],
+            "filesize": 25197,
+            "dimensions": [
+                803,
+                607
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/esports-logo-kit-7JLKT4"
+        },
+        {
+            "filename": "logo_7_archenemy.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/logo_7_archenemy.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                }
+            ],
+            "filesize": 88281,
+            "dimensions": [
+                700,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/arch-enemy-esports-logo-5N8NMBC"
+        },
+        {
+            "filename": "logo_8_oragon.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/logo_8_oragon.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                }
+            ],
+            "filesize": 59798,
+            "dimensions": [
+                700,
+                700
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/dragon-esport-logo-YEZPEYF"
+        },
+        {
+            "filename": "logo_9_flamer.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/logo_9_flamer-800x813.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                }
+            ],
+            "filesize": 49996,
+            "dimensions": [
+                891,
+                905
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/esports-logo-kit-7JLKT4"
+        },
+        {
+            "filename": "logo_10_hornet.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/logo_10_hornet.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                }
+            ],
+            "filesize": 35185,
+            "dimensions": [
+                757,
+                775
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/esports-logo-kit-7JLKT4"
+        },
+        {
+            "filename": "logo_11_dragon.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/logo_11_dragon-800x572.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                }
+            ],
+            "filesize": 43008,
+            "dimensions": [
+                976,
+                698
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/esports-logo-kit-7JLKT4"
+        },
+        {
+            "filename": "logo_12_grizzly.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/logo_12_grizzly.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                }
+            ],
+            "filesize": 27028,
+            "dimensions": [
+                753,
+                707
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/esports-logo-kit-7JLKT4"
+        },
+        {
+            "filename": "sound-engineer-in-headphones-listens-composition-2021-08-26-16-26-33-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/sound-engineer-in-headphones-listens-composition-2021-08-26-16-26-33-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                },
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                }
+            ],
+            "filesize": 165283,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/sound-engineer-in-headphones-listens-composition-4TZSB2F"
+        },
+        {
+            "filename": "transparent.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/transparent.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                }
+            ],
+            "filesize": 1157,
+            "dimensions": [
+                400,
+                400
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "gamer-with-joystick-playing-videogame-on-console-2021-08-26-16-25-32-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/gamer-with-joystick-playing-videogame-on-console-2021-08-26-16-25-32-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                },
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                }
+            ],
+            "filesize": 167181,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/gamer-with-joystick-playing-videogame-on-console-2QEC69R"
+        },
+        {
+            "filename": "think-solve-problem-negative-human-emotions-str-2021-10-11-16-41-52-utc_isolated-e1660273518880.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/think-solve-problem-negative-human-emotions-str-2021-10-11-16-41-52-utc_isolated-e1660273518880.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 279257,
+            "dimensions": [
+                419,
+                639
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/think-solve-problem-negative-human-emotions-stress-LY74B2Y"
+        },
+        {
+            "filename": "mobile_legend.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/mobile_legend.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 25085,
+            "dimensions": [
+                458,
+                144
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "full-body-smiling-barefoot-man-leaning-against-wal-2021-08-29-08-18-43-utc_isolated-e1660273771954.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/full-body-smiling-barefoot-man-leaning-against-wal-2021-08-29-08-18-43-utc_isolated-e1660273771954.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 195615,
+            "dimensions": [
+                420,
+                640
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/full-body-smiling-barefoot-man-leaning-against-wal-VWB69LU"
+        },
+        {
+            "filename": "portrait-of-young-man-HSFCNKL_isolated-e1660274260980.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/portrait-of-young-man-HSFCNKL_isolated-e1660274260980.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 284524,
+            "dimensions": [
+                420,
+                638
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-young-man-HSFCNKL"
+        },
+        {
+            "filename": "full-body-happy-african-american-man-holding-mobil-2021-08-31-23-26-04-utc_isolated-e1660274093734.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/full-body-happy-african-american-man-holding-mobil-2021-08-31-23-26-04-utc_isolated-e1660274093734.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 286850,
+            "dimensions": [
+                420,
+                639
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/full-body-happy-african-american-man-holding-mobil-75VRPQT"
+        },
+        {
+            "filename": "hipster-urban-man-portrait-standing-on-city-wall-k-2021-08-30-23-18-21-utc_isolated-e1660274366222.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/hipster-urban-man-portrait-standing-on-city-wall-k-2021-08-30-23-18-21-utc_isolated-e1660274366222.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 278273,
+            "dimensions": [
+                420,
+                640
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/hipster-urban-man-portrait-standing-on-city-wall-k-842ZK24"
+        },
+        {
+            "filename": "flag_17.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_17.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 304,
+            "dimensions": [
+                108,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_1.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 1565,
+            "dimensions": [
+                108,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_2.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_2.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 383,
+            "dimensions": [
+                108,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_3.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_3.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 2573,
+            "dimensions": [
+                107,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_4.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_4.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 341,
+            "dimensions": [
+                107,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_5.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_5.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 568,
+            "dimensions": [
+                107,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_6.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_6.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 390,
+            "dimensions": [
+                107,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_7.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_7.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 420,
+            "dimensions": [
+                108,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_8.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_8.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 367,
+            "dimensions": [
+                108,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_9.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_9.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 4694,
+            "dimensions": [
+                108,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_10.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_10.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 1159,
+            "dimensions": [
+                108,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_11.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_11.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 407,
+            "dimensions": [
+                54,
+                30
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_12.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_12.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 966,
+            "dimensions": [
+                107,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_13.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_13.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 522,
+            "dimensions": [
+                107,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_14.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_14.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 2638,
+            "dimensions": [
+                107,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_15.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_15.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 2327,
+            "dimensions": [
+                108,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_16.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_16.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 417,
+            "dimensions": [
+                108,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "flag_18.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/flag_18.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 521,
+            "dimensions": [
+                107,
+                60
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/www.figma.com\/"
+        },
+        {
+            "filename": "squirrel-esports-mascot-esport-logo-NDFNNNB-e1660107525486.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/squirrel-esports-mascot-esport-logo-NDFNNNB-e1660107525486.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                },
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 121536,
+            "dimensions": [
+                567,
+                292
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/squirrel-esports-mascot-esport-logo-NDFNNNB"
+        },
+        {
+            "filename": "Vector.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/08\/Vector.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                },
+                {
+                    "source": "templates\/tournament.json",
+                    "name": "Tournament"
+                },
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 436,
+            "dimensions": [
+                15,
+                16
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "playing-online-game-in-computer-club-2021-09-24-03-53-28-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/playing-online-game-in-computer-club-2021-09-24-03-53-28-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 150255,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/playing-online-game-in-computer-club-SQE7MWC"
+        },
+        {
+            "filename": "team-of-happy-professional-cybersport-gamers-looki-2021-09-07-21-06-06-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/team-of-happy-professional-cybersport-gamers-looki-2021-09-07-21-06-06-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 151597,
+            "dimensions": [
+                1920,
+                1281
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/team-of-happy-professional-cybersport-gamers-looki-RLS98MP"
+        },
+        {
+            "filename": "cybersport-gamers-having-live-stream-2021-09-24-03-53-34-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/cybersport-gamers-having-live-stream-2021-09-24-03-53-34-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 146756,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/cybersport-gamers-having-live-stream-G9QK6C7"
+        },
+        {
+            "filename": "direct-right.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/direct-right.png",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 360,
+            "dimensions": [
+                18,
+                18
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "blurred-background-of-esports-event-at-big-arena-w-2021-08-30-16-40-18-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/blurred-background-of-esports-event-at-big-arena-w-2021-08-30-16-40-18-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 138482,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/blurred-background-of-esports-event-at-big-arena-w-F7VYSVZ"
+        },
+        {
+            "filename": "gamer-using-virtual-reality-simulator-2021-09-24-03-53-33-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/gamer-using-virtual-reality-simulator-2021-09-24-03-53-33-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 155206,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/gamer-using-virtual-reality-simulator-8HNV3TY"
+        },
+        {
+            "filename": "single_player_photo-e1660618653268.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/single_player_photo-e1660618653268.png",
+            "templates": [
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                }
+            ],
+            "filesize": 881257,
+            "dimensions": [
+                639,
+                1211
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-young-man-HSFCNKL"
+        },
+        {
+            "filename": "clash_of_clan.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/clash_of_clan.png",
+            "templates": [
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 4778,
+            "dimensions": [
+                112,
+                72
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "fortnite.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/fortnite.png",
+            "templates": [
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                }
+            ],
+            "filesize": 5249,
+            "dimensions": [
+                112,
+                72
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "mobile_legend-1.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/mobile_legend-1.png",
+            "templates": [
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                }
+            ],
+            "filesize": 4596,
+            "dimensions": [
+                112,
+                72
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "team-of-focused-professional-cybersport-gamers-wea-2021-10-29-23-04-11-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/team-of-focused-professional-cybersport-gamers-wea-2021-10-29-23-04-11-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 209247,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/team-of-focused-professional-cybersport-gamers-wea-PXV9NBQ"
+        },
+        {
+            "filename": "focused-gamers-playing-video-game-2021-09-24-03-58-07-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/focused-gamers-playing-video-game-2021-09-24-03-58-07-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 172772,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/focused-gamers-playing-video-game-K43DB6N"
+        },
+        {
+            "filename": "gamer-with-joystick-playing-videogame-on-console-2021-08-26-16-25-33-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/gamer-with-joystick-playing-videogame-on-console-2021-08-26-16-25-33-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 160176,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/gamer-with-joystick-playing-videogame-on-console-HEUPKNM"
+        },
+        {
+            "filename": "winner-gamer-playing-shooter-videogames-2021-08-31-14-50-41-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/winner-gamer-playing-shooter-videogames-2021-08-31-14-50-41-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 191702,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/winner-gamer-playing-shooter-videogames-XU9YY5D"
+        },
+        {
+            "filename": "side-view-of-a-cheerful-african-guy-professional-2021-09-28-00-05-26-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/side-view-of-a-cheerful-african-guy-professional-2021-09-28-00-05-26-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 204583,
+            "dimensions": [
+                1920,
+                1281
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/side-view-of-a-cheerful-african-guy-professional-c-F8TMW6F"
+        },
+        {
+            "filename": "participating-in-esports-tournament-2021-09-24-03-53-08-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/participating-in-esports-tournament-2021-09-24-03-53-08-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/detail-player.json",
+                    "name": "Detail Player"
+                },
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 101933,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/participating-in-esports-tournament-4KV8P26"
+        },
+        {
+            "filename": "happy-african-american-young-man-with-backpack-2021-08-26-18-20-07-utc_isolated-e1660281296527.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/happy-african-american-young-man-with-backpack-2021-08-26-18-20-07-utc_isolated-e1660281296527.png",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 187899,
+            "dimensions": [
+                299,
+                455
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/happy-african-american-young-man-with-backpack-PFH9PSJ"
+        },
+        {
+            "filename": "happy-man-with-beard-2021-08-26-23-05-10-utc_isolated-e1660277532375.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/happy-man-with-beard-2021-08-26-23-05-10-utc_isolated-e1660277532375.png",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 351215,
+            "dimensions": [
+                419,
+                641
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/happy-man-with-beard-P8YH7FT"
+        },
+        {
+            "filename": "lifestyle-sport-and-people-concept-handsome-happ-2021-08-28-17-06-06-utc_isolated-e1660277616813.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/lifestyle-sport-and-people-concept-handsome-happ-2021-08-28-17-06-06-utc_isolated-e1660277616813.png",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 310898,
+            "dimensions": [
+                420,
+                640
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/lifestyle-sport-and-people-concept-handsome-happy--QPNPF3U"
+        },
+        {
+            "filename": "man-happy-for-his-success-on-yellow-background-2021-09-02-02-40-03-utc_isolated-e1660281506900.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/man-happy-for-his-success-on-yellow-background-2021-09-02-02-40-03-utc_isolated-e1660281506900.png",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 251942,
+            "dimensions": [
+                421,
+                640
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/man-happy-for-his-success-on-yellow-background-BRNMTP5"
+        },
+        {
+            "filename": "handsome-black-millennial-man-crossing-hands-posin-2021-09-07-17-37-49-utc_isolated-e1660277688826.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/handsome-black-millennial-man-crossing-hands-posin-2021-09-07-17-37-49-utc_isolated-e1660277688826.png",
+            "templates": [
+                {
+                    "source": "templates\/our-team.json",
+                    "name": "Our Team"
+                }
+            ],
+            "filesize": 300096,
+            "dimensions": [
+                420,
+                639
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/handsome-black-millennial-man-crossing-hands-posin-CMD74H4"
+        },
+        {
+            "filename": "portrait-of-an-handsome-confident-business-man-2021-08-28-10-40-28-utc-1.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/portrait-of-an-handsome-confident-business-man-2021-08-28-10-40-28-utc-1-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                }
+            ],
+            "filesize": 250355,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/portrait-of-an-handsome-confident-business-man-JCDQA6K"
+        },
+        {
+            "filename": "your_logo_8.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/your_logo_8.png",
+            "templates": [
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                }
+            ],
+            "filesize": 6208,
+            "dimensions": [
+                360,
+                160
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "young-gamer-won-the-tournament-gaming-club-2021-09-03-06-00-20-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2017\/06\/young-gamer-won-the-tournament-gaming-club-2021-09-03-06-00-20-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 164500,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/young-gamer-won-the-tournament-gaming-club-G7WSFY3"
+        },
+        {
+            "filename": "young-gamer-resting-in-gaming-armchair-game-club-2021-09-03-03-08-41-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2017\/06\/young-gamer-resting-in-gaming-armchair-game-club-2021-09-03-03-08-41-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 167812,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/young-gamer-resting-in-gaming-armchair-game-club-KBPCRY6"
+        },
+        {
+            "filename": "business-man-portrait-indoors-2021-10-13-20-55-49-utc-1.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/08\/business-man-portrait-indoors-2021-10-13-20-55-49-utc-1-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                }
+            ],
+            "filesize": 212044,
+            "dimensions": [
+                1920,
+                1281
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/business-man-portrait-indoors-PM5T2GY"
+        },
+        {
+            "filename": "your_logo_7.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/your_logo_7.png",
+            "templates": [
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                }
+            ],
+            "filesize": 7109,
+            "dimensions": [
+                360,
+                160
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "two-young-gamers-play-in-game-club-2021-09-03-06-00-21-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2017\/06\/two-young-gamers-play-in-game-club-2021-09-03-06-00-21-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 163309,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/two-young-gamers-play-in-game-club-Y2ECRDM"
+        },
+        {
+            "filename": "business-man-working-at-office-2021-08-29-01-49-41-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/business-man-working-at-office-2021-08-29-01-49-41-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                }
+            ],
+            "filesize": 141590,
+            "dimensions": [
+                1920,
+                1281
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/business-man-working-at-office-M3LN4LM"
+        },
+        {
+            "filename": "your_logo_6.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/your_logo_6.png",
+            "templates": [
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                }
+            ],
+            "filesize": 5619,
+            "dimensions": [
+                360,
+                160
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "young-business-man-working-in-office-2021-08-29-18-17-25-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/young-business-man-working-in-office-2021-08-29-18-17-25-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                }
+            ],
+            "filesize": 151874,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/young-business-man-working-in-office-4CXQPS4"
+        },
+        {
+            "filename": "your_logo_4.png",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/your_logo_4.png",
+            "templates": [
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                }
+            ],
+            "filesize": 4548,
+            "dimensions": [
+                360,
+                160
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "professional-cybersport-gamer-wearing-headphones-t-2021-12-09-04-18-11-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2017\/06\/professional-cybersport-gamer-wearing-headphones-t-2021-12-09-04-18-11-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/sponsor.json",
+                    "name": "Sponsor"
+                }
+            ],
+            "filesize": 177491,
+            "dimensions": [
+                1920,
+                1281
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/professional-cybersport-gamer-wearing-headphones-t-CNMBS7H"
+        },
+        {
+            "filename": "office-2021-08-29-13-28-23-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/office-2021-08-29-13-28-23-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 393389,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/office-EXAUHDE"
+        },
+        {
+            "filename": "team-of-happy-professional-cybersport-gamers-looki-2021-09-07-21-06-06-utc-1.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/team-of-happy-professional-cybersport-gamers-looki-2021-09-07-21-06-06-utc-1-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 151597,
+            "dimensions": [
+                1920,
+                1281
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/team-of-happy-professional-cybersport-gamers-looki-RLS98MP"
+        },
+        {
+            "filename": "optimistic-young-man-play-games-by-mobile-phone-2021-08-27-23-32-45-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/optimistic-young-man-play-games-by-mobile-phone-2021-08-27-23-32-45-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 150546,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/optimistic-young-man-play-games-by-mobile-phone-38XKFWH"
+        },
+        {
+            "filename": "image-closeup-of-focused-man-playing-video-game-on-2021-08-29-01-20-17-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/image-closeup-of-focused-man-playing-video-game-on-2021-08-29-01-20-17-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 148795,
+            "dimensions": [
+                1920,
+                1281
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/image-closeup-of-focused-man-playing-video-game-on-7Z63W2D"
+        },
+        {
+            "filename": "closeup-of-teenager-playing-videogames-on-mobile-p-2021-08-29-13-38-18-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/closeup-of-teenager-playing-videogames-on-mobile-p-2021-08-29-13-38-18-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 101692,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/closeup-of-teenager-playing-videogames-on-mobile-p-VES3FPB"
+        },
+        {
+            "filename": "group-of-diverse-friends-playing-game-on-mobile-ph-2021-08-27-00-02-19-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2022\/06\/group-of-diverse-friends-playing-game-on-mobile-ph-2021-08-27-00-02-19-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                }
+            ],
+            "filesize": 197973,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/group-of-diverse-friends-playing-game-on-mobile-ph-PAV3QXK"
+        },
+        {
+            "filename": "hand-playing-video-game-using-a-game-console-enter-2021-08-30-17-14-58-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2017\/06\/hand-playing-video-game-using-a-game-console-enter-2021-08-30-17-14-58-utc-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 150571,
+            "dimensions": [
+                1920,
+                1282
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/hand-playing-video-game-using-a-game-console-enter-73QLLHR"
+        },
+        {
+            "filename": "two-young-gamers-play-in-game-club-2022-02-01-22-36-17-utc.jpg",
+            "thumbnail_url": "https:\/\/elementorkits.nathatype.com\/playgame\/wp-content\/uploads\/sites\/28\/2017\/06\/two-young-gamers-play-in-game-club-2022-02-01-22-36-17-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 177427,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/two-young-gamers-play-in-game-club-47HRHT5"
+        }
+    ]
+}

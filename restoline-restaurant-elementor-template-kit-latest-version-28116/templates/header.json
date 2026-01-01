@@ -1,0 +1,193 @@
+{
+    "version": "0.4",
+    "title": "Header",
+    "type": "section",
+    "metadata": {
+        "template_type": "section-header",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_canvas"
+    },
+    "content": [
+        {
+            "id": "20e1454d",
+            "settings": {
+                "structure": "33",
+                "padding": {
+                    "unit": "em",
+                    "top": "1",
+                    "right": "1",
+                    "bottom": "1",
+                    "left": "1",
+                    "isLinked": true
+                },
+                "z_index": 99
+            },
+            "elements": [
+                {
+                    "id": "20191246",
+                    "settings": {
+                        "_column_size": 25,
+                        "_inline_size": 18.30499999999999971578290569595992565155029296875,
+                        "content_position": "center",
+                        "_inline_size_tablet": 90,
+                        "padding": {
+                            "unit": "em",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        },
+                        "_inline_size_mobile": 90
+                    },
+                    "elements": [
+                        {
+                            "id": "17424c07",
+                            "settings": {
+                                "site_logo_fallback": "yes",
+                                "site_logo_size_size": "full",
+                                "align": "left",
+                                "custom_image": {
+                                    "url": "http:\/\/elementor.doodlias.com\/restoline\/wp-content\/uploads\/sites\/15\/2020\/11\/logohead.png",
+                                    "id": 93
+                                },
+                                "align_mobile": "left"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "site-logo",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "378a4f8e",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": 55.46300000000000096633812063373625278472900390625,
+                        "content_position": "center",
+                        "_inline_size_tablet": 10,
+                        "_inline_size_mobile": 10,
+                        "padding": {
+                            "unit": "em",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        },
+                        "padding_mobile": {
+                            "unit": "em",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "6f900a00",
+                            "settings": {
+                                "menu": "menu-1",
+                                "navmenu_align": "center",
+                                "submenu_icon": "plus",
+                                "submenu_animation": "slide_up",
+                                "color_dropdown_item": "#FFFFFF",
+                                "__globals__": {
+                                    "menu_typography_typography": "globals\/typography?id=accent",
+                                    "color_menu_item": "globals\/colors?id=secondary",
+                                    "color_menu_item_hover": "globals\/colors?id=accent",
+                                    "color_menu_item_active": "globals\/colors?id=accent",
+                                    "background_color_dropdown_item": "globals\/colors?id=accent",
+                                    "background_color_dropdown_item_hover": "globals\/colors?id=secondary",
+                                    "color_dropdown_item_active": "globals\/colors?id=accent",
+                                    "background_color_dropdown_item_active": "globals\/colors?id=secondary",
+                                    "toggle_hover_color": "globals\/colors?id=accent",
+                                    "color_dropdown_item_hover": "globals\/colors?id=accent",
+                                    "divider_border_color": ""
+                                },
+                                "resp_align": "right",
+                                "padding_horizontal_menu_item_tablet": {
+                                    "unit": "px",
+                                    "size": 27,
+                                    "sizes": []
+                                },
+                                "menu_typography_typography": "custom",
+                                "menu_typography_font_family": "Open Sans",
+                                "menu_typography_font_weight": "600",
+                                "menu_typography_text_transform": "uppercase",
+                                "color_menu_item": "#54595F",
+                                "color_menu_item_hover": "#C69C6D",
+                                "color_menu_item_active": "#C69C6D",
+                                "background_color_dropdown_item": "#C69C6D",
+                                "color_dropdown_item_hover": "#C69C6D",
+                                "background_color_dropdown_item_hover": "#54595F",
+                                "color_dropdown_item_active": "#C69C6D",
+                                "background_color_dropdown_item_active": "#54595F",
+                                "distance_from_menu_tablet": {
+                                    "unit": "px",
+                                    "size": 24,
+                                    "sizes": []
+                                },
+                                "divider_border_color": "#FFFFFF38",
+                                "toggle_hover_color": "#C69C6D"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "navigation-menu",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "33f648e",
+                    "settings": {
+                        "_column_size": 25,
+                        "_inline_size": 26.231999999999999317878973670303821563720703125,
+                        "content_position": "center",
+                        "_inline_size_tablet": 100,
+                        "_inline_size_mobile": 100,
+                        "padding": {
+                            "unit": "em",
+                            "top": "1",
+                            "right": "1",
+                            "bottom": "1",
+                            "left": "1",
+                            "isLinked": true
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "155b2527",
+                            "settings": {
+                                "text": "Book Now +402-341-6052",
+                                "align": "right",
+                                "align_tablet": "justify",
+                                "align_mobile": "justify"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "button",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes",
+        "eael_ext_toc_title": "Table of Contents",
+        "template": "elementor_canvas"
+    }
+}

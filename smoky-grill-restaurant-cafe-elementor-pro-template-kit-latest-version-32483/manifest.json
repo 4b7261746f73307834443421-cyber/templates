@@ -1,0 +1,1764 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Smoky Grill - Restaurant & Cafe Elementor Pro Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Smokygrill Chefs",
+            "screenshot": "screenshots\/smokygrill-chefs.jpg",
+            "source": "templates\/smokygrill-chefs.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/template-kit\/smokygrill-chefs\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Smokygrill Reviews",
+            "screenshot": "screenshots\/smokygrill-reviews.jpg",
+            "source": "templates\/smokygrill-reviews.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/template-kit\/smokygrill-reviews\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Smokygrill Footer",
+            "screenshot": "screenshots\/smokygrill-footer.jpg",
+            "source": "templates\/smokygrill-footer.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/?elementor_library=smokygrill-footer",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Smokygrill Off Canvas Menu",
+            "screenshot": "screenshots\/smokygrill-off-canvas-menu.jpg",
+            "source": "templates\/smokygrill-off-canvas-menu.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/?elementor_library=smokygrill-off-canvas-menu",
+            "type": "popup",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-popup",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "popup",
+                "additional_template_information": [
+                    "This is a \"Popup\" template for Elementor Pro."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Smokygrill 404 Page",
+            "screenshot": "screenshots\/smokygrill-404-page.jpg",
+            "source": "templates\/smokygrill-404-page.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/?elementor_library=smokygrill-404-page",
+            "type": "error-404",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "error-404",
+                "elementor_pro_conditions": [
+                    "include\/singular\/not_found404"
+                ],
+                "additional_template_information": [
+                    "This is a \"Error 404\" template for Elementor Pro.",
+                    "This template will display on: 404 Page."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Smokygrill Header",
+            "screenshot": "screenshots\/smokygrill-header.jpg",
+            "source": "templates\/smokygrill-header.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/?elementor_library=smokygrill-header",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/general",
+                    "exclude\/singular\/page\/40"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Smokygrill Header 2",
+            "screenshot": "screenshots\/smokygrill-header-2.jpg",
+            "source": "templates\/smokygrill-header-2.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/?elementor_library=smokygrill-header-2",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/singular\/page\/853"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Page #853."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Smokygrill Our Story",
+            "screenshot": "screenshots\/smokygrill-our-story.jpg",
+            "source": "templates\/smokygrill-our-story.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/template-kit\/smokygrill-our-story\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Smokygrill Coming Soon",
+            "screenshot": "screenshots\/smokygrill-coming-soon.jpg",
+            "source": "templates\/smokygrill-coming-soon.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/template-kit\/smokygrill-coming-soon\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Smokygrill Menu 2",
+            "screenshot": "screenshots\/smokygrill-menu-2.jpg",
+            "source": "templates\/smokygrill-menu-2.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/template-kit\/smokygrill-menu-2\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Smokygrill Menu",
+            "screenshot": "screenshots\/smokygrill-menu.jpg",
+            "source": "templates\/smokygrill-menu.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/template-kit\/smokygrill-menu\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Smokygrill Make a reservation",
+            "screenshot": "screenshots\/smokygrill-make-a-reservation.jpg",
+            "source": "templates\/smokygrill-make-a-reservation.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/template-kit\/smokygrill-make-a-reservation\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Smokygrill Home 2",
+            "screenshot": "screenshots\/smokygrill-home-2.jpg",
+            "source": "templates\/smokygrill-home-2.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/template-kit\/smokygrill-home-2\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Smokygrill Home",
+            "screenshot": "screenshots\/smokygrill-home.jpg",
+            "source": "templates\/smokygrill-home.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/template-kit\/smokygrill-home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Smokygrill Gallery",
+            "screenshot": "screenshots\/smokygrill-gallery.jpg",
+            "source": "templates\/smokygrill-gallery.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/template-kit\/smokygrill-gallery\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Smokygrill Contact Us",
+            "screenshot": "screenshots\/smokygrill-contact-us.jpg",
+            "source": "templates\/smokygrill-contact-us.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/template-kit\/smokygrill-contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Smokygrill Home Header",
+            "screenshot": "screenshots\/smokygrill-home-header.jpg",
+            "source": "templates\/smokygrill-home-header.json",
+            "preview_url": "https:\/\/templatekits.wpmarvels.com\/smokygrill\/?elementor_library=smokygrill-home-header",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/singular\/page\/40"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Page #40."
+                ]
+            },
+            "elementor_pro_required": true
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.12.1",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor Pro",
+            "version": "3.12.1",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "Smoky-chef1.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-chef1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-chefs.json",
+                    "name": "Smokygrill Chefs"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 38337,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/chef-serving-34W5HFA"
+        },
+        {
+            "filename": "Smoky-chef2.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-chef2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-chefs.json",
+                    "name": "Smokygrill Chefs"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 39918,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/apprentice-chef-3NYK4RZ"
+        },
+        {
+            "filename": "Smoky-chefs7.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-chefs7.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-chefs.json",
+                    "name": "Smokygrill Chefs"
+                },
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 33769,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/asian-mature-chef-in-the-kitchen-PXSH4U5"
+        },
+        {
+            "filename": "Smoky-chefs6.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-chefs6.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-chefs.json",
+                    "name": "Smokygrill Chefs"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 40749,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/chef-writing-on-a-clipboard-UV4E9TM"
+        },
+        {
+            "filename": "Smoky-chefs5.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-chefs5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-chefs.json",
+                    "name": "Smokygrill Chefs"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 20527,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/young-chef-preparing-dough-for-pizza-PWH98P3"
+        },
+        {
+            "filename": "Smoky-chefs4.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-chefs4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-chefs.json",
+                    "name": "Smokygrill Chefs"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 31829,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/chef-QCXACRU"
+        },
+        {
+            "filename": "Smoky-chefs3.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-chefs3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-chefs.json",
+                    "name": "Smokygrill Chefs"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 44494,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/chef-or-baker-YM22JMH"
+        },
+        {
+            "filename": "Smoky-logo.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-logo.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-footer.json",
+                    "name": "Smokygrill Footer"
+                }
+            ],
+            "filesize": 6910,
+            "dimensions": [
+                244,
+                120
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/logo-800x373.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-off-canvas-menu.json",
+                    "name": "Smokygrill Off Canvas Menu"
+                }
+            ],
+            "filesize": 36407,
+            "dimensions": [
+                1258,
+                586
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Smoky-menu.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-menu.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-off-canvas-menu.json",
+                    "name": "Smokygrill Off Canvas Menu"
+                },
+                {
+                    "source": "templates\/smokygrill-header.json",
+                    "name": "Smokygrill Header"
+                },
+                {
+                    "source": "templates\/smokygrill-header-2.json",
+                    "name": "Smokygrill Header 2"
+                },
+                {
+                    "source": "templates\/smokygrill-home-header.json",
+                    "name": "Smokygrill Home Header"
+                }
+            ],
+            "filesize": 487,
+            "dimensions": [
+                80,
+                80
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "404-icon.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/404-icon-800x601.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-404-page.json",
+                    "name": "Smokygrill 404 Page"
+                }
+            ],
+            "filesize": 18110,
+            "dimensions": [
+                1136,
+                854
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "inner-gallery4.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/inner-gallery4-800x614.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                },
+                {
+                    "source": "templates\/smokygrill-gallery.json",
+                    "name": "Smokygrill Gallery"
+                }
+            ],
+            "filesize": 77351,
+            "dimensions": [
+                1136,
+                872
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/cook-preparing-food-in-kitchen-T7ZENUY"
+        },
+        {
+            "filename": "story-large-image.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/story-large-image-800x894.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                },
+                {
+                    "source": "templates\/smokygrill-contact-us.json",
+                    "name": "Smokygrill Contact Us"
+                }
+            ],
+            "filesize": 116324,
+            "dimensions": [
+                1162,
+                1298
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/empty-tables-set-at-restaurant-with-large-wall-to--N9NWR3U"
+        },
+        {
+            "filename": "story-small2.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/story-small2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                }
+            ],
+            "filesize": 63751,
+            "dimensions": [
+                656,
+                714
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/carved-three-game-bird-roast-for-christmas-lunch-CSAXHUN"
+        },
+        {
+            "filename": "story-small1.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/story-small1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                }
+            ],
+            "filesize": 181732,
+            "dimensions": [
+                656,
+                714
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/lunch-bowl-with-buckwheat-porridge-fried-chicken-c-CGYYK5Y"
+        },
+        {
+            "filename": "Smoky-food.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-food.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 1482,
+            "dimensions": [
+                78,
+                78
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Smoky-taste.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-taste.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 2579,
+            "dimensions": [
+                78,
+                78
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Smoky-delivery.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-delivery.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 1647,
+            "dimensions": [
+                78,
+                60
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "testimonial-background.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/testimonial-background-800x292.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 214217,
+            "dimensions": [
+                2000,
+                730
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/young-group-of-people-having-fun-cheering-with-bee-HF3CCME"
+        },
+        {
+            "filename": "Smoky-contact-image.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-contact-image-800x1127.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                }
+            ],
+            "filesize": 120985,
+            "dimensions": [
+                1136,
+                1600
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/empty-tables-set-at-restaurant-with-large-wall-to--N9NWR3U"
+        },
+        {
+            "filename": "image-8.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/image-8-800x477.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                }
+            ],
+            "filesize": 366817,
+            "dimensions": [
+                1920,
+                1144
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/3d-rendering-loft-wood-luxury-hotel-reception-and--Q9BDY26"
+        },
+        {
+            "filename": "insta-image1.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/insta-image1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                },
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 52756,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/healthy-sandwich-on-plate-6E7U62Y"
+        },
+        {
+            "filename": "insta-image2.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/insta-image2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                }
+            ],
+            "filesize": 60151,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/tasty-grilled-home-made-burger-E5SVPWA"
+        },
+        {
+            "filename": "insta-image3.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/insta-image3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                },
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 65715,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/croissant-sandwich-with-cream-cheese-salmon-and-ar-MJKW5HP"
+        },
+        {
+            "filename": "insta-image4.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/insta-image4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                },
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 66215,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/chicken-hakka-noodles-or-schezwan-or-szechwan-nood-5UKASX4"
+        },
+        {
+            "filename": "insta-image5.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/insta-image5.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                },
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 79328,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/chicken-hakka-noodles-or-schezwan-or-szechwan-nood-WA6A24B"
+        },
+        {
+            "filename": "insta-image6.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/insta-image6.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                }
+            ],
+            "filesize": 76518,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/fried-chicken-sandwich-with-coleslaw-and-french-fr-HHK3D3S"
+        },
+        {
+            "filename": "insta-image7.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/insta-image7.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-our-story.json",
+                    "name": "Smokygrill Our Story"
+                },
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 68183,
+            "dimensions": [
+                656,
+                656
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/herring-sandwich-with-beet-and-green-salad-QSXW7A5"
+        },
+        {
+            "filename": "COOKING.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/COOKING.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-coming-soon.json",
+                    "name": "Smokygrill Coming Soon"
+                }
+            ],
+            "filesize": 19970,
+            "dimensions": [
+                540,
+                436
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "menu-2-hero-image.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/menu-2-hero-image-800x208.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu-2.json",
+                    "name": "Smokygrill Menu 2"
+                }
+            ],
+            "filesize": 431878,
+            "dimensions": [
+                1920,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/grilled-in-bbq-sauce-veal-short-spare-rib-meat-on--C5KPK6N"
+        },
+        {
+            "filename": "Smoky-food-banner.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-food-banner-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu-2.json",
+                    "name": "Smokygrill Menu 2"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 127865,
+            "dimensions": [
+                896,
+                1344
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/carved-three-game-bird-roast-for-christmas-lunch-CSAXHUN"
+        },
+        {
+            "filename": "Smoky-beverages-banner.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-beverages-banner-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu-2.json",
+                    "name": "Smokygrill Menu 2"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 121592,
+            "dimensions": [
+                896,
+                1344
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/mojito-cocktail-YRFHBQB"
+        },
+        {
+            "filename": "Smoky-lunch-banner.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-lunch-banner-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu-2.json",
+                    "name": "Smokygrill Menu 2"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 155184,
+            "dimensions": [
+                896,
+                1344
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/healthy-lunch-menu-4KZY8LE"
+        },
+        {
+            "filename": "Smoky-special1.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-special1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu.json",
+                    "name": "Smokygrill Menu"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 49409,
+            "dimensions": [
+                656,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/tasty-grilled-home-made-burger-E5SVPWA"
+        },
+        {
+            "filename": "Smoky-special2.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-special2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu.json",
+                    "name": "Smokygrill Menu"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 57122,
+            "dimensions": [
+                656,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/healthy-sandwich-on-plate-6E7U62Y"
+        },
+        {
+            "filename": "Smoky-special3.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-special3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu.json",
+                    "name": "Smokygrill Menu"
+                },
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 90587,
+            "dimensions": [
+                656,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/croissant-sandwich-with-cream-cheese-salmon-and-ar-MJKW5HP"
+        },
+        {
+            "filename": "Smoky-special4.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-special4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu.json",
+                    "name": "Smokygrill Menu"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 68723,
+            "dimensions": [
+                656,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/chicken-hakka-noodles-or-schezwan-or-szechwan-nood-WA6A24B"
+        },
+        {
+            "filename": "burger1.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/burger1-800x446.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu.json",
+                    "name": "Smokygrill Menu"
+                },
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 77068,
+            "dimensions": [
+                896,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/tasty-grilled-home-made-burger-E5SVPWA"
+        },
+        {
+            "filename": "burger2.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/burger2-800x446.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu.json",
+                    "name": "Smokygrill Menu"
+                }
+            ],
+            "filesize": 91707,
+            "dimensions": [
+                896,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/fried-chicken-sandwich-with-coleslaw-and-french-fr-HHK3D3S"
+        },
+        {
+            "filename": "Sandwich1.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/Sandwich1-800x446.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu.json",
+                    "name": "Smokygrill Menu"
+                },
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 74454,
+            "dimensions": [
+                896,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/healthy-sandwich-on-plate-6E7U62Y"
+        },
+        {
+            "filename": "Sandwich2.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/Sandwich2-800x446.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu.json",
+                    "name": "Smokygrill Menu"
+                }
+            ],
+            "filesize": 104388,
+            "dimensions": [
+                896,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/herring-sandwich-with-beet-and-green-salad-QSXW7A5"
+        },
+        {
+            "filename": "Sandwich3.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/Sandwich3-800x446.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu.json",
+                    "name": "Smokygrill Menu"
+                }
+            ],
+            "filesize": 106467,
+            "dimensions": [
+                896,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/croissant-sandwich-with-cream-cheese-salmon-and-ar-MJKW5HP"
+        },
+        {
+            "filename": "Chowmin1.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/Chowmin1-800x446.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu.json",
+                    "name": "Smokygrill Menu"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 84508,
+            "dimensions": [
+                896,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/chicken-hakka-noodles-or-schezwan-or-szechwan-nood-WA6A24B"
+        },
+        {
+            "filename": "Chowmin2.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/Chowmin2-800x446.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-menu.json",
+                    "name": "Smokygrill Menu"
+                }
+            ],
+            "filesize": 129314,
+            "dimensions": [
+                896,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/chicken-hakka-noodles-or-schezwan-or-szechwan-nood-5UKASX4"
+        },
+        {
+            "filename": "home2-hero-banner.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/home2-hero-banner-800x391.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 159286,
+            "dimensions": [
+                1920,
+                939
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/multiracial-people-gathering-together-while-having-5NYZRDN"
+        },
+        {
+            "filename": "our-story-image1.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/our-story-image1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 101643,
+            "dimensions": [
+                656,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/top-view-of-woman-cutting-on-wooden-board-while-ma-4SH7R66"
+        },
+        {
+            "filename": "our-story-image2.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/our-story-image2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 87640,
+            "dimensions": [
+                656,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/healthy-lunch-menu-4KZY8LE"
+        },
+        {
+            "filename": "our-story-image3.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/our-story-image3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 110304,
+            "dimensions": [
+                656,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/oktoberfest-food-sausage-beer-and-bretzel-TY2VSNX"
+        },
+        {
+            "filename": "our-story-image4.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/our-story-image4.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 157264,
+            "dimensions": [
+                656,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/lunch-bowl-with-buckwheat-porridge-fried-chicken-c-CGYYK5Y"
+        },
+        {
+            "filename": "todays-special.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/todays-special-800x611.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                },
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 474478,
+            "dimensions": [
+                1920,
+                1466
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/oktoberfest-food-sausage-beer-and-bretzel-TY2VSNX"
+        },
+        {
+            "filename": "fast-delivery.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/fast-delivery-800x211.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 248638,
+            "dimensions": [
+                1920,
+                507
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "pot.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/pot.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 6567,
+            "dimensions": [
+                109,
+                140
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "service-image.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/service-image.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 78267,
+            "dimensions": [
+                800,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/fried-chicken-sandwich-with-coleslaw-and-french-fr-HHK3D3S"
+        },
+        {
+            "filename": "glass.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/glass.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 3265,
+            "dimensions": [
+                111,
+                140
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "cup.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/cup.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 4709,
+            "dimensions": [
+                134,
+                140
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "pattern.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/pattern-800x725.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home-2.json",
+                    "name": "Smokygrill Home 2"
+                }
+            ],
+            "filesize": 151476,
+            "dimensions": [
+                1920,
+                1739
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Smoky-header-image.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-header-image-800x454.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 477003,
+            "dimensions": [
+                2000,
+                1136
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/grilled-in-bbq-sauce-veal-short-spare-rib-meat-on--C5KPK6N"
+        },
+        {
+            "filename": "Smoky-chilly-icon.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-chilly-icon-800x807.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 166728,
+            "dimensions": [
+                814,
+                821
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Smoky-story-home-banner2.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-story-home-banner2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 208959,
+            "dimensions": [
+                688,
+                966
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/lunch-bowl-with-buckwheat-porridge-fried-chicken-c-CGYYK5Y"
+        },
+        {
+            "filename": "Smoky-story-home-banner1.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-story-home-banner1-800x562.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 244819,
+            "dimensions": [
+                1376,
+                966
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/top-view-of-woman-cutting-on-wooden-board-while-ma-4SH7R66"
+        },
+        {
+            "filename": "Smoky-garlic-icon.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-garlic-icon.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 111790,
+            "dimensions": [
+                396,
+                452
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Smoky-leaf.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-leaf.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 174047,
+            "dimensions": [
+                426,
+                428
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "inner-gallery2.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/inner-gallery2-800x614.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                },
+                {
+                    "source": "templates\/smokygrill-gallery.json",
+                    "name": "Smokygrill Gallery"
+                }
+            ],
+            "filesize": 172956,
+            "dimensions": [
+                1136,
+                872
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/pizza-with-salami-italian-food-3MQQNFM"
+        },
+        {
+            "filename": "Smoky-leafs.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-leafs.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 49550,
+            "dimensions": [
+                558,
+                584
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Smoky-home-parallax.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-home-parallax-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 356982,
+            "dimensions": [
+                2000,
+                1125
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/grilled-ribs-with-sauce-herbs-and-spices-LMPA3LL"
+        },
+        {
+            "filename": "Smoky-coconut.png",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/03\/Smoky-coconut.png",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-home.json",
+                    "name": "Smokygrill Home"
+                }
+            ],
+            "filesize": 40199,
+            "dimensions": [
+                432,
+                422
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "inner-gallery1.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/inner-gallery1-800x432.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-gallery.json",
+                    "name": "Smokygrill Gallery"
+                }
+            ],
+            "filesize": 519231,
+            "dimensions": [
+                1616,
+                872
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/oktoberfest-food-sausage-beer-and-bretzel-TY2VSNX"
+        },
+        {
+            "filename": "inner-gallery3.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/inner-gallery3-800x142.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-gallery.json",
+                    "name": "Smokygrill Gallery"
+                }
+            ],
+            "filesize": 317129,
+            "dimensions": [
+                1920,
+                341
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/grilled-ribs-with-sauce-herbs-and-spices-LMPA3LL"
+        },
+        {
+            "filename": "inner-gallery5.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/inner-gallery5-800x432.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-gallery.json",
+                    "name": "Smokygrill Gallery"
+                }
+            ],
+            "filesize": 292386,
+            "dimensions": [
+                1616,
+                872
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/restaurant-food-L8WSLAV"
+        },
+        {
+            "filename": "inner-gallery6.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/inner-gallery6-800x142.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-gallery.json",
+                    "name": "Smokygrill Gallery"
+                }
+            ],
+            "filesize": 151405,
+            "dimensions": [
+                1920,
+                341
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/young-group-of-people-having-fun-cheering-with-bee-HF3CCME"
+        },
+        {
+            "filename": "inner-gallery7.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/inner-gallery7-800x432.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-gallery.json",
+                    "name": "Smokygrill Gallery"
+                }
+            ],
+            "filesize": 125439,
+            "dimensions": [
+                1616,
+                872
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/chef-and-cook-with-face-masks-cutting-vegetables-i-9QE4DPA"
+        },
+        {
+            "filename": "inner-gallery8.jpg",
+            "thumbnail_url": "http:\/\/templatekits.wpmarvels.com\/smokygrill\/wp-content\/uploads\/sites\/21\/2023\/04\/inner-gallery8-800x614.jpg",
+            "templates": [
+                {
+                    "source": "templates\/smokygrill-gallery.json",
+                    "name": "Smokygrill Gallery"
+                }
+            ],
+            "filesize": 163336,
+            "dimensions": [
+                1136,
+                872
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/attractive-smiling-couple-having-dinner-in-restaur-A3A3FNX"
+        }
+    ]
+}

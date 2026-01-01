@@ -1,0 +1,1799 @@
+{
+    "version": "0.4",
+    "title": "Pricing",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "default"
+    },
+    "content": [
+        {
+            "id": "2e088dcb",
+            "settings": {
+                "gap": "no",
+                "padding": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "0",
+                    "bottom": "80",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "40",
+                    "bottom": "40",
+                    "left": "40",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "0",
+                    "right": "16",
+                    "bottom": "40",
+                    "left": "16",
+                    "isLinked": false
+                },
+                "pa_condition_repeater": []
+            },
+            "elements": [
+                {
+                    "id": "72c2c719",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null,
+                        "background_background": "classic",
+                        "background_image": {
+                            "url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/making-clay-jug-with-pottery-wheel.jpg",
+                            "id": 163,
+                            "alt": "Making clay jug with pottery wheel",
+                            "source": "library"
+                        },
+                        "background_position": "center center",
+                        "background_repeat": "no-repeat",
+                        "background_size": "cover",
+                        "padding": {
+                            "unit": "px",
+                            "top": "120",
+                            "right": "0",
+                            "bottom": "120",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding_tablet": {
+                            "unit": "px",
+                            "top": "40",
+                            "right": "0",
+                            "bottom": "40",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "padding_mobile": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "pa_condition_repeater": [],
+                        "__globals__": {
+                            "background_color": "globals\/colors?id=a35b14c"
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "55af9125",
+                            "settings": {
+                                "gap": "no",
+                                "pa_condition_repeater": []
+                            },
+                            "elements": [
+                                {
+                                    "id": "659661ed",
+                                    "settings": {
+                                        "_column_size": 100,
+                                        "_inline_size": null,
+                                        "background_background": "classic",
+                                        "margin": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "576",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "margin_tablet": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "184",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "margin_mobile": {
+                                            "unit": "px",
+                                            "top": "40",
+                                            "right": "56",
+                                            "bottom": "40",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "40",
+                                            "right": "40",
+                                            "bottom": "40",
+                                            "left": "40",
+                                            "isLinked": true
+                                        },
+                                        "padding_mobile": {
+                                            "unit": "px",
+                                            "top": "40",
+                                            "right": "40",
+                                            "bottom": "40",
+                                            "left": "40",
+                                            "isLinked": true
+                                        },
+                                        "pa_condition_repeater": [],
+                                        "animation": "fadeInLeft",
+                                        "__globals__": {
+                                            "background_color": "globals\/colors?id=a35b14c"
+                                        },
+                                        "animation_duration": "fast"
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "334d115a",
+                                            "settings": {
+                                                "title": "Pricing Plans",
+                                                "header_size": "h3",
+                                                "typography_typography": "custom",
+                                                "typography_font_size_tablet": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "typography_line_height_tablet": {
+                                                    "unit": "px",
+                                                    "size": 48,
+                                                    "sizes": []
+                                                },
+                                                "typography_line_height_mobile": {
+                                                    "unit": "px",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "pa_condition_repeater": []
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "heading",
+                                            "elType": "widget"
+                                        },
+                                        {
+                                            "id": "4de0a9b5",
+                                            "settings": {
+                                                "editor": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+                                                "pa_condition_repeater": []
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "text-editor",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "section"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "2a00604",
+            "settings": {
+                "gap": "no",
+                "padding": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "0",
+                    "bottom": "80",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "68",
+                    "right": "40",
+                    "bottom": "44",
+                    "left": "40",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "16",
+                    "bottom": "40",
+                    "left": "16",
+                    "isLinked": false
+                },
+                "pa_condition_repeater": []
+            },
+            "elements": [
+                {
+                    "id": "665e34d5",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null,
+                        "pa_condition_repeater": []
+                    },
+                    "elements": [
+                        {
+                            "id": "2211d685",
+                            "settings": {
+                                "title": "Get Cheaper Class Prices with Price Packages from us",
+                                "header_size": "h3",
+                                "align": "center",
+                                "typography_typography": "custom",
+                                "typography_font_size_tablet": {
+                                    "unit": "px",
+                                    "size": 32,
+                                    "sizes": []
+                                },
+                                "typography_line_height_tablet": {
+                                    "unit": "px",
+                                    "size": 48,
+                                    "sizes": []
+                                },
+                                "typography_line_height_mobile": {
+                                    "unit": "px",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "150",
+                                    "bottom": "0",
+                                    "left": "150",
+                                    "isLinked": false
+                                },
+                                "_margin_tablet": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "pa_condition_repeater": [],
+                                "_animation": "fadeInDown",
+                                "animation_duration": "fast"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "de9ca2e",
+                            "settings": {
+                                "editor": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+                                "align": "center",
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "190",
+                                    "bottom": "0",
+                                    "left": "190",
+                                    "isLinked": false
+                                },
+                                "_margin_tablet": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": true
+                                },
+                                "pa_condition_repeater": [],
+                                "_animation": "zoomIn",
+                                "animation_duration": "fast"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "2dc78bc7",
+                            "settings": {
+                                "gap": "no",
+                                "structure": "30",
+                                "pa_condition_repeater": []
+                            },
+                            "elements": [
+                                {
+                                    "id": "1dcc3626",
+                                    "settings": {
+                                        "_column_size": 33,
+                                        "_inline_size": null,
+                                        "border_border": "solid",
+                                        "border_width": {
+                                            "unit": "px",
+                                            "top": "1",
+                                            "right": "1",
+                                            "bottom": "1",
+                                            "left": "1",
+                                            "isLinked": true
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "40",
+                                            "right": "40",
+                                            "bottom": "40",
+                                            "left": "40",
+                                            "isLinked": true
+                                        },
+                                        "padding_tablet": {
+                                            "unit": "px",
+                                            "top": "24",
+                                            "right": "24",
+                                            "bottom": "24",
+                                            "left": "24",
+                                            "isLinked": true
+                                        },
+                                        "pa_condition_repeater": [],
+                                        "animation": "fadeInUp",
+                                        "animation_duration": "fast",
+                                        "animation_delay": 100,
+                                        "__globals__": {
+                                            "border_color": "globals\/colors?id=17eee80"
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "44fe5259",
+                                            "settings": {
+                                                "ekit_pricing_table_title": "Rookie Package",
+                                                "ekit_pricing_title_size": "h4",
+                                                "ekit_pricing_table_subtitle": "Lorem ipsum dolor sit amet, consect etur adipiscing elit, sed do.",
+                                                "ekit_pricing_icon_type": "icon",
+                                                "ekit_pricing_icons": {
+                                                    "value": "far fa-copy",
+                                                    "library": "fa-regular"
+                                                },
+                                                "ekit_pricing_currency_icon": "$",
+                                                "ekit_pricing_table_price": "89",
+                                                "ekit_pricing_table_duration": "\/ project",
+                                                "ekit_pricing_content_style": "list",
+                                                "ekit_pricing_table_content": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam",
+                                                "ekit_pricing_table_content_repeater": [
+                                                    {
+                                                        "item": "15 Email Account",
+                                                        "check_icon": "icon icon-tick",
+                                                        "_id": "5d4b34e",
+                                                        "ekit_pricing_list": "2 Class per Month",
+                                                        "ekit_pricing_check_icons": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "ekit_pricing_list_content_typography_group": {
+                                                            "unit": "px",
+                                                            "size": 24,
+                                                            "sizes": []
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_pricing_list_icon_color": "globals\/colors?id=text"
+                                                        }
+                                                    },
+                                                    {
+                                                        "item": "15 Email Account",
+                                                        "check_icon": "icon icon-tick",
+                                                        "ekit_pricing_list": "1 Meeting per weeks",
+                                                        "ekit_pricing_check_icons": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "ekit_pricing_list_content_typography_group": {
+                                                            "unit": "px",
+                                                            "size": 24,
+                                                            "sizes": []
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_pricing_list_icon_color": "globals\/colors?id=text"
+                                                        },
+                                                        "_id": "120cfe6"
+                                                    },
+                                                    {
+                                                        "item": "15 Email Account",
+                                                        "check_icon": "icon icon-tick",
+                                                        "ekit_pricing_list": "Money Guaranteed",
+                                                        "ekit_pricing_check_icons": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "ekit_pricing_list_content_typography_group": {
+                                                            "unit": "px",
+                                                            "size": 24,
+                                                            "sizes": []
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_pricing_list_icon_color": "globals\/colors?id=text"
+                                                        },
+                                                        "_id": "cc5f04b"
+                                                    }
+                                                ],
+                                                "ekit_pricing_btn_text": "Select Plan",
+                                                "ekit_pricing_pricing_content_align": "left",
+                                                "ekit_pricing_title_typography_group_typography": "custom",
+                                                "ekit_pricing_title_typography_group_font_family": "Libre Baskerville",
+                                                "ekit_pricing_title_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 24,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_title_typography_group_font_weight": "700",
+                                                "ekit_pricing_title_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 40,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_subtitle_align": "left",
+                                                "ekit_pricing_subtitle_typography_group_typography": "custom",
+                                                "ekit_pricing_subtitle_typography_group_font_family": "Inter",
+                                                "ekit_pricing_subtitle_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 16,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_subtitle_typography_group_font_weight": "400",
+                                                "ekit_pricing_subtitle_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_subtitle_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_icon_primary_color": "#3E3C3C",
+                                                "ekit_pricing_icon_space": {
+                                                    "unit": "px",
+                                                    "size": 0,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_icon_padding": {
+                                                    "unit": "px",
+                                                    "size": 0,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_tag_text_padding": {
+                                                    "unit": "px",
+                                                    "top": "",
+                                                    "right": "",
+                                                    "bottom": "",
+                                                    "left": "",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_pricing_tag_text_margin": {
+                                                    "unit": "px",
+                                                    "top": "-20",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "ekit_pricing_price_typography_group_typography": "custom",
+                                                "ekit_pricing_price_typography_group_font_family": "Libre Baskerville",
+                                                "ekit_pricing_price_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_price_typography_group_font_weight": "700",
+                                                "ekit_pricing_price_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 48,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_period_text_color": "#666666",
+                                                "ekit_pricing_period_typography_group_typography": "custom",
+                                                "ekit_pricing_period_typography_group_font_family": "Inter",
+                                                "ekit_pricing_period_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 16,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_period_typography_group_font_weight": "400",
+                                                "ekit_pricing_period_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_period_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_currency_size_typography": "custom",
+                                                "ekit_pricing_currency_size_font_family": "Libre Baskerville",
+                                                "ekit_pricing_currency_size_font_size": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_currency_size_font_weight": "700",
+                                                "ekit_pricing_currency_size_line_height": {
+                                                    "unit": "px",
+                                                    "size": 48,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_currency_vertical_position": "middle",
+                                                "ekit_pricing_tag_text_color": "#333333",
+                                                "ekit_pricing_tag_bg_color_background": "classic",
+                                                "ekit_pricing_tag_bg_color_color": "#D6D3D2",
+                                                "ekit_pricing_tag_border_color": "#000000",
+                                                "ekit_pricing_tag_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_pricing_btn_typography_group_typography": "custom",
+                                                "ekit_pricing_btn_typography_group_font_family": "Inter",
+                                                "ekit_pricing_btn_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 16,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_btn_typography_group_font_weight": "600",
+                                                "ekit_pricing_btn_typography_group_text_decoration": "none",
+                                                "ekit_pricing_btn_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_btn_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "pricing_btn_width": {
+                                                    "unit": "px",
+                                                    "size": 97,
+                                                    "sizes": []
+                                                },
+                                                "pricing_btn_align": "center",
+                                                "pricing_btn_align_tablet": "center",
+                                                "pricing_btn_align_mobile": "center",
+                                                "ekit_pricing_btn_text_color": "#333333",
+                                                "ekit_pricing_btn_bg_color_group_background": "classic",
+                                                "ekit_pricing_btn_bg_hover_color_group_background": "classic",
+                                                "ekit_pricing_text_padding_tablet": {
+                                                    "unit": "px",
+                                                    "top": "8",
+                                                    "right": "0",
+                                                    "bottom": "8",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "ekit_pricing_text_padding_mobile": {
+                                                    "unit": "px",
+                                                    "top": "8",
+                                                    "right": "0",
+                                                    "bottom": "8",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "ekit_pricing_btn_border_style": "solid",
+                                                "ekit_pricing_btn_border_dimensions": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_pricing_btn_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_pricing_button_box_shadow_group_box_shadow": {
+                                                    "horizontal": 4,
+                                                    "vertical": 4,
+                                                    "blur": 0,
+                                                    "spread": 0,
+                                                    "color": "#000000"
+                                                },
+                                                "_padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "10",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "__globals__": {
+                                                    "ekit_pricing_icon_primary_color": "globals\/colors?id=text",
+                                                    "ekit_pricing_icon_secondary_color_normal": "",
+                                                    "ekit_pricing_title_typography_group_typography": "globals\/typography?id=dbc679c",
+                                                    "ekit_pricing_subtitle_typography_group_typography": "globals\/typography?id=27fb966",
+                                                    "ekit_pricing_subtitle_text_color": "globals\/colors?id=e7a903c",
+                                                    "ekit_pricing_currency_size_typography": "globals\/typography?id=accent",
+                                                    "ekit_pricing_period_text_color": "globals\/colors?id=e7a903c",
+                                                    "ekit_pricing_period_typography_group_typography": "globals\/typography?id=27fb966",
+                                                    "ekit_pricing_price_typography_group_typography": "globals\/typography?id=accent",
+                                                    "ekit_pricing_tag_bg_color_color": "globals\/colors?id=a35b14c",
+                                                    "ekit_pricing_tag_border_color": "globals\/colors?id=primary",
+                                                    "ekit_pricing_period_text_color_hover": "",
+                                                    "ekit_pricing_tag_text_color": "globals\/colors?id=f5e49b4",
+                                                    "ekit_pricing_btn_typography_group_typography": "globals\/typography?id=3659238",
+                                                    "ekit_pricing_btn_bg_color_group_color": "globals\/colors?id=a35b14c",
+                                                    "ekit_pricing_btn_text_color": "globals\/colors?id=f5e49b4",
+                                                    "ekit_pricing_pricing_body_bg_sp": "",
+                                                    "ekit_pricing_btn_border_color": "globals\/colors?id=e7a903c",
+                                                    "ekit_pricing_btn_hover_color": "globals\/colors?id=f5e49b4",
+                                                    "ekit_pricing_btn_bg_hover_color_group_color": "globals\/colors?id=2b6a092",
+                                                    "ekit_pricing_btn_hover_border_color": "globals\/colors?id=e7a903c",
+                                                    "ekit_pricing_content_typography_group_typography": "globals\/typography?id=3659238",
+                                                    "ekit_pricing_content_text_color": "globals\/colors?id=f5e49b4"
+                                                },
+                                                "ekit_pricing_image": {
+                                                    "url": "https:\/\/themekit.strealstudio.com\/gonq\/wp-content\/plugins\/elementor\/assets\/images\/placeholder.png",
+                                                    "id": -1
+                                                },
+                                                "ekit_pricing_btn_hover_color": "#FFFFFF",
+                                                "ekit_pricing_btn_bg_hover_color_group_color": "#2E2E2E",
+                                                "ekit_pricing_btn_border_color": "#000000",
+                                                "ekit_pricing_btn_hover_border_color": "#97725A",
+                                                "pa_condition_repeater": [],
+                                                "ekit_pricing_title_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_subtitle_text_color": "#666666",
+                                                "ekit_pricing_period_vertical_position": "middle",
+                                                "ekit_pricing_content_typography_group_typography": "custom",
+                                                "ekit_pricing_content_typography_group_font_family": "Inter",
+                                                "ekit_pricing_content_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 16,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_content_typography_group_font_weight": "600",
+                                                "ekit_pricing_content_typography_group_text_decoration": "none",
+                                                "ekit_pricing_content_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_content_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_features_body_margin": {
+                                                    "unit": "px",
+                                                    "top": "30",
+                                                    "right": "0",
+                                                    "bottom": "50",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-pricing",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "37f3343a",
+                                    "settings": {
+                                        "_column_size": 33,
+                                        "_inline_size": null,
+                                        "border_border": "solid",
+                                        "border_width": {
+                                            "unit": "px",
+                                            "top": "1",
+                                            "right": "1",
+                                            "bottom": "1",
+                                            "left": "1",
+                                            "isLinked": true
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "40",
+                                            "right": "40",
+                                            "bottom": "40",
+                                            "left": "40",
+                                            "isLinked": true
+                                        },
+                                        "padding_tablet": {
+                                            "unit": "px",
+                                            "top": "24",
+                                            "right": "24",
+                                            "bottom": "24",
+                                            "left": "24",
+                                            "isLinked": true
+                                        },
+                                        "pa_condition_repeater": [],
+                                        "animation": "fadeInUp",
+                                        "animation_duration": "fast",
+                                        "animation_delay": 100,
+                                        "__globals__": {
+                                            "border_color": "globals\/colors?id=17eee80"
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "57c459a6",
+                                            "settings": {
+                                                "ekit_pricing_table_title": "Pro Package",
+                                                "ekit_pricing_title_size": "h4",
+                                                "ekit_pricing_table_subtitle": "Lorem ipsum dolor sit amet, consect etur adipiscing elit, sed do.",
+                                                "ekit_pricing_icon_type": "icon",
+                                                "ekit_pricing_icons": {
+                                                    "value": "far fa-copy",
+                                                    "library": "fa-regular"
+                                                },
+                                                "ekit_pricing_currency_icon": "$",
+                                                "ekit_pricing_table_price": "169",
+                                                "ekit_pricing_table_duration": "\/ project",
+                                                "ekit_pricing_content_style": "list",
+                                                "ekit_pricing_table_content": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam",
+                                                "ekit_pricing_table_content_repeater": [
+                                                    {
+                                                        "item": "15 Email Account",
+                                                        "check_icon": "icon icon-tick",
+                                                        "_id": "5d4b34e",
+                                                        "ekit_pricing_list": "5 Class per Month",
+                                                        "ekit_pricing_check_icons": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "ekit_pricing_list_content_typography_group": {
+                                                            "unit": "px",
+                                                            "size": 24,
+                                                            "sizes": []
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_pricing_list_icon_color": "globals\/colors?id=text"
+                                                        }
+                                                    },
+                                                    {
+                                                        "item": "15 Email Account",
+                                                        "check_icon": "icon icon-tick",
+                                                        "ekit_pricing_list": "2 Meeting per weeks",
+                                                        "ekit_pricing_check_icons": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "ekit_pricing_list_content_typography_group": {
+                                                            "unit": "px",
+                                                            "size": 24,
+                                                            "sizes": []
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_pricing_list_icon_color": "globals\/colors?id=text"
+                                                        },
+                                                        "_id": "120cfe6"
+                                                    },
+                                                    {
+                                                        "item": "15 Email Account",
+                                                        "check_icon": "icon icon-tick",
+                                                        "ekit_pricing_list": "Money Guaranteed",
+                                                        "ekit_pricing_check_icons": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "ekit_pricing_list_content_typography_group": {
+                                                            "unit": "px",
+                                                            "size": 24,
+                                                            "sizes": []
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_pricing_list_icon_color": "globals\/colors?id=text"
+                                                        },
+                                                        "_id": "cc5f04b"
+                                                    }
+                                                ],
+                                                "ekit_pricing_btn_text": "Select Plan",
+                                                "ekit_pricing_pricing_content_align": "left",
+                                                "ekit_pricing_title_typography_group_typography": "custom",
+                                                "ekit_pricing_title_typography_group_font_family": "Libre Baskerville",
+                                                "ekit_pricing_title_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 24,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_title_typography_group_font_weight": "700",
+                                                "ekit_pricing_title_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 40,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_subtitle_align": "left",
+                                                "ekit_pricing_subtitle_typography_group_typography": "custom",
+                                                "ekit_pricing_subtitle_typography_group_font_family": "Inter",
+                                                "ekit_pricing_subtitle_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 16,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_subtitle_typography_group_font_weight": "400",
+                                                "ekit_pricing_subtitle_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_subtitle_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_icon_primary_color": "#3E3C3C",
+                                                "ekit_pricing_icon_space": {
+                                                    "unit": "px",
+                                                    "size": 0,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_icon_padding": {
+                                                    "unit": "px",
+                                                    "size": 0,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_tag_text_padding": {
+                                                    "unit": "px",
+                                                    "top": "",
+                                                    "right": "",
+                                                    "bottom": "",
+                                                    "left": "",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_pricing_tag_text_margin": {
+                                                    "unit": "px",
+                                                    "top": "-20",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "ekit_pricing_price_typography_group_typography": "custom",
+                                                "ekit_pricing_price_typography_group_font_family": "Libre Baskerville",
+                                                "ekit_pricing_price_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_price_typography_group_font_weight": "700",
+                                                "ekit_pricing_price_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 48,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_period_text_color": "#666666",
+                                                "ekit_pricing_period_typography_group_typography": "custom",
+                                                "ekit_pricing_period_typography_group_font_family": "Inter",
+                                                "ekit_pricing_period_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 16,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_period_typography_group_font_weight": "400",
+                                                "ekit_pricing_period_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_period_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_currency_size_typography": "custom",
+                                                "ekit_pricing_currency_size_font_family": "Libre Baskerville",
+                                                "ekit_pricing_currency_size_font_size": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_currency_size_font_weight": "700",
+                                                "ekit_pricing_currency_size_line_height": {
+                                                    "unit": "px",
+                                                    "size": 48,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_currency_vertical_position": "middle",
+                                                "ekit_pricing_tag_text_color": "#333333",
+                                                "ekit_pricing_tag_bg_color_background": "classic",
+                                                "ekit_pricing_tag_bg_color_color": "#D6D3D2",
+                                                "ekit_pricing_tag_border_color": "#000000",
+                                                "ekit_pricing_tag_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_pricing_btn_typography_group_typography": "custom",
+                                                "ekit_pricing_btn_typography_group_font_family": "Inter",
+                                                "ekit_pricing_btn_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 16,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_btn_typography_group_font_weight": "600",
+                                                "ekit_pricing_btn_typography_group_text_decoration": "none",
+                                                "ekit_pricing_btn_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_btn_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "pricing_btn_width": {
+                                                    "unit": "px",
+                                                    "size": 97,
+                                                    "sizes": []
+                                                },
+                                                "pricing_btn_align": "center",
+                                                "pricing_btn_align_tablet": "center",
+                                                "pricing_btn_align_mobile": "center",
+                                                "ekit_pricing_btn_text_color": "#333333",
+                                                "ekit_pricing_btn_bg_color_group_background": "classic",
+                                                "ekit_pricing_btn_bg_hover_color_group_background": "classic",
+                                                "ekit_pricing_text_padding_tablet": {
+                                                    "unit": "px",
+                                                    "top": "8",
+                                                    "right": "0",
+                                                    "bottom": "8",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "ekit_pricing_text_padding_mobile": {
+                                                    "unit": "px",
+                                                    "top": "8",
+                                                    "right": "0",
+                                                    "bottom": "8",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "ekit_pricing_btn_border_style": "solid",
+                                                "ekit_pricing_btn_border_dimensions": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_pricing_btn_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_pricing_button_box_shadow_group_box_shadow": {
+                                                    "horizontal": 4,
+                                                    "vertical": 4,
+                                                    "blur": 0,
+                                                    "spread": 0,
+                                                    "color": "#000000"
+                                                },
+                                                "_padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "10",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "__globals__": {
+                                                    "ekit_pricing_icon_primary_color": "globals\/colors?id=text",
+                                                    "ekit_pricing_icon_secondary_color_normal": "",
+                                                    "ekit_pricing_title_typography_group_typography": "globals\/typography?id=dbc679c",
+                                                    "ekit_pricing_subtitle_typography_group_typography": "globals\/typography?id=27fb966",
+                                                    "ekit_pricing_subtitle_text_color": "globals\/colors?id=e7a903c",
+                                                    "ekit_pricing_currency_size_typography": "globals\/typography?id=accent",
+                                                    "ekit_pricing_period_text_color": "globals\/colors?id=e7a903c",
+                                                    "ekit_pricing_period_typography_group_typography": "globals\/typography?id=27fb966",
+                                                    "ekit_pricing_price_typography_group_typography": "globals\/typography?id=accent",
+                                                    "ekit_pricing_tag_bg_color_color": "globals\/colors?id=a35b14c",
+                                                    "ekit_pricing_tag_border_color": "globals\/colors?id=primary",
+                                                    "ekit_pricing_period_text_color_hover": "",
+                                                    "ekit_pricing_tag_text_color": "globals\/colors?id=f5e49b4",
+                                                    "ekit_pricing_btn_typography_group_typography": "globals\/typography?id=3659238",
+                                                    "ekit_pricing_btn_bg_color_group_color": "globals\/colors?id=a35b14c",
+                                                    "ekit_pricing_btn_text_color": "globals\/colors?id=f5e49b4",
+                                                    "ekit_pricing_pricing_body_bg_sp": "",
+                                                    "ekit_pricing_btn_border_color": "globals\/colors?id=e7a903c",
+                                                    "ekit_pricing_btn_hover_color": "globals\/colors?id=f5e49b4",
+                                                    "ekit_pricing_btn_bg_hover_color_group_color": "globals\/colors?id=2b6a092",
+                                                    "ekit_pricing_btn_hover_border_color": "globals\/colors?id=e7a903c",
+                                                    "ekit_pricing_content_typography_group_typography": "globals\/typography?id=3659238",
+                                                    "ekit_pricing_content_text_color": "globals\/colors?id=f5e49b4"
+                                                },
+                                                "ekit_pricing_image": {
+                                                    "url": "https:\/\/themekit.strealstudio.com\/gonq\/wp-content\/plugins\/elementor\/assets\/images\/placeholder.png",
+                                                    "id": -1
+                                                },
+                                                "ekit_pricing_btn_hover_color": "#FFFFFF",
+                                                "ekit_pricing_btn_bg_hover_color_group_color": "#2E2E2E",
+                                                "ekit_pricing_btn_border_color": "#000000",
+                                                "ekit_pricing_btn_hover_border_color": "#97725A",
+                                                "pa_condition_repeater": [],
+                                                "ekit_pricing_title_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_subtitle_text_color": "#666666",
+                                                "ekit_pricing_period_vertical_position": "middle",
+                                                "ekit_pricing_content_typography_group_typography": "custom",
+                                                "ekit_pricing_content_typography_group_font_family": "Inter",
+                                                "ekit_pricing_content_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 16,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_content_typography_group_font_weight": "600",
+                                                "ekit_pricing_content_typography_group_text_decoration": "none",
+                                                "ekit_pricing_content_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_content_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_features_body_margin": {
+                                                    "unit": "px",
+                                                    "top": "30",
+                                                    "right": "0",
+                                                    "bottom": "50",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-pricing",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                },
+                                {
+                                    "id": "3016dee",
+                                    "settings": {
+                                        "_column_size": 33,
+                                        "_inline_size": null,
+                                        "border_border": "solid",
+                                        "border_width": {
+                                            "unit": "px",
+                                            "top": "1",
+                                            "right": "1",
+                                            "bottom": "1",
+                                            "left": "1",
+                                            "isLinked": true
+                                        },
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "40",
+                                            "right": "40",
+                                            "bottom": "40",
+                                            "left": "40",
+                                            "isLinked": true
+                                        },
+                                        "padding_tablet": {
+                                            "unit": "px",
+                                            "top": "24",
+                                            "right": "24",
+                                            "bottom": "24",
+                                            "left": "24",
+                                            "isLinked": true
+                                        },
+                                        "pa_condition_repeater": [],
+                                        "animation": "fadeInUp",
+                                        "animation_duration": "fast",
+                                        "animation_delay": 100,
+                                        "__globals__": {
+                                            "border_color": "globals\/colors?id=17eee80"
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "5b2fc00d",
+                                            "settings": {
+                                                "ekit_pricing_table_title": "Expert Package",
+                                                "ekit_pricing_title_size": "h4",
+                                                "ekit_pricing_table_subtitle": "Lorem ipsum dolor sit amet, consect etur adipiscing elit, sed do.",
+                                                "ekit_pricing_icon_type": "icon",
+                                                "ekit_pricing_icons": {
+                                                    "value": "far fa-copy",
+                                                    "library": "fa-regular"
+                                                },
+                                                "ekit_pricing_currency_icon": "$",
+                                                "ekit_pricing_table_price": "489",
+                                                "ekit_pricing_table_duration": "\/ project",
+                                                "ekit_pricing_content_style": "list",
+                                                "ekit_pricing_table_content": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam",
+                                                "ekit_pricing_table_content_repeater": [
+                                                    {
+                                                        "item": "15 Email Account",
+                                                        "check_icon": "icon icon-tick",
+                                                        "_id": "5d4b34e",
+                                                        "ekit_pricing_list": "2 Class per Month",
+                                                        "ekit_pricing_check_icons": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "ekit_pricing_list_content_typography_group": {
+                                                            "unit": "px",
+                                                            "size": 24,
+                                                            "sizes": []
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_pricing_list_icon_color": "globals\/colors?id=text"
+                                                        }
+                                                    },
+                                                    {
+                                                        "item": "15 Email Account",
+                                                        "check_icon": "icon icon-tick",
+                                                        "ekit_pricing_list": "4 Meeting per weeks",
+                                                        "ekit_pricing_check_icons": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "ekit_pricing_list_content_typography_group": {
+                                                            "unit": "px",
+                                                            "size": 24,
+                                                            "sizes": []
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_pricing_list_icon_color": "globals\/colors?id=text"
+                                                        },
+                                                        "_id": "120cfe6"
+                                                    },
+                                                    {
+                                                        "item": "15 Email Account",
+                                                        "check_icon": "icon icon-tick",
+                                                        "ekit_pricing_list": "Money Guaranteed",
+                                                        "ekit_pricing_check_icons": {
+                                                            "value": "fas fa-check",
+                                                            "library": "fa-solid"
+                                                        },
+                                                        "ekit_pricing_list_content_typography_group": {
+                                                            "unit": "px",
+                                                            "size": 24,
+                                                            "sizes": []
+                                                        },
+                                                        "__globals__": {
+                                                            "ekit_pricing_list_icon_color": "globals\/colors?id=text"
+                                                        },
+                                                        "_id": "cc5f04b"
+                                                    }
+                                                ],
+                                                "ekit_pricing_btn_text": "Select Plan",
+                                                "ekit_pricing_pricing_content_align": "left",
+                                                "ekit_pricing_title_typography_group_typography": "custom",
+                                                "ekit_pricing_title_typography_group_font_family": "Libre Baskerville",
+                                                "ekit_pricing_title_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 24,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_title_typography_group_font_weight": "700",
+                                                "ekit_pricing_title_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 40,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_subtitle_align": "left",
+                                                "ekit_pricing_subtitle_typography_group_typography": "custom",
+                                                "ekit_pricing_subtitle_typography_group_font_family": "Inter",
+                                                "ekit_pricing_subtitle_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 16,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_subtitle_typography_group_font_weight": "400",
+                                                "ekit_pricing_subtitle_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_subtitle_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_icon_primary_color": "#3E3C3C",
+                                                "ekit_pricing_icon_space": {
+                                                    "unit": "px",
+                                                    "size": 0,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_icon_padding": {
+                                                    "unit": "px",
+                                                    "size": 0,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_tag_text_padding": {
+                                                    "unit": "px",
+                                                    "top": "",
+                                                    "right": "",
+                                                    "bottom": "",
+                                                    "left": "",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_pricing_tag_text_margin": {
+                                                    "unit": "px",
+                                                    "top": "-20",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "ekit_pricing_price_typography_group_typography": "custom",
+                                                "ekit_pricing_price_typography_group_font_family": "Libre Baskerville",
+                                                "ekit_pricing_price_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_price_typography_group_font_weight": "700",
+                                                "ekit_pricing_price_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 48,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_period_text_color": "#666666",
+                                                "ekit_pricing_period_typography_group_typography": "custom",
+                                                "ekit_pricing_period_typography_group_font_family": "Inter",
+                                                "ekit_pricing_period_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 16,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_period_typography_group_font_weight": "400",
+                                                "ekit_pricing_period_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_period_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_currency_size_typography": "custom",
+                                                "ekit_pricing_currency_size_font_family": "Libre Baskerville",
+                                                "ekit_pricing_currency_size_font_size": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_currency_size_font_weight": "700",
+                                                "ekit_pricing_currency_size_line_height": {
+                                                    "unit": "px",
+                                                    "size": 48,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_currency_vertical_position": "middle",
+                                                "ekit_pricing_tag_text_color": "#333333",
+                                                "ekit_pricing_tag_bg_color_background": "classic",
+                                                "ekit_pricing_tag_bg_color_color": "#D6D3D2",
+                                                "ekit_pricing_tag_border_color": "#000000",
+                                                "ekit_pricing_tag_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_pricing_btn_typography_group_typography": "custom",
+                                                "ekit_pricing_btn_typography_group_font_family": "Inter",
+                                                "ekit_pricing_btn_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 16,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_btn_typography_group_font_weight": "600",
+                                                "ekit_pricing_btn_typography_group_text_decoration": "none",
+                                                "ekit_pricing_btn_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_btn_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "pricing_btn_width": {
+                                                    "unit": "px",
+                                                    "size": 97,
+                                                    "sizes": []
+                                                },
+                                                "pricing_btn_align": "center",
+                                                "pricing_btn_align_tablet": "center",
+                                                "pricing_btn_align_mobile": "center",
+                                                "ekit_pricing_btn_text_color": "#333333",
+                                                "ekit_pricing_btn_bg_color_group_background": "classic",
+                                                "ekit_pricing_btn_bg_hover_color_group_background": "classic",
+                                                "ekit_pricing_text_padding_tablet": {
+                                                    "unit": "px",
+                                                    "top": "8",
+                                                    "right": "0",
+                                                    "bottom": "8",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "ekit_pricing_text_padding_mobile": {
+                                                    "unit": "px",
+                                                    "top": "8",
+                                                    "right": "0",
+                                                    "bottom": "8",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "ekit_pricing_btn_border_style": "solid",
+                                                "ekit_pricing_btn_border_dimensions": {
+                                                    "unit": "px",
+                                                    "top": "1",
+                                                    "right": "1",
+                                                    "bottom": "1",
+                                                    "left": "1",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_pricing_btn_border_radius": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": true
+                                                },
+                                                "ekit_pricing_button_box_shadow_group_box_shadow": {
+                                                    "horizontal": 4,
+                                                    "vertical": 4,
+                                                    "blur": 0,
+                                                    "spread": 0,
+                                                    "color": "#000000"
+                                                },
+                                                "_padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "10",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "__globals__": {
+                                                    "ekit_pricing_icon_primary_color": "globals\/colors?id=text",
+                                                    "ekit_pricing_icon_secondary_color_normal": "",
+                                                    "ekit_pricing_title_typography_group_typography": "globals\/typography?id=dbc679c",
+                                                    "ekit_pricing_subtitle_typography_group_typography": "globals\/typography?id=27fb966",
+                                                    "ekit_pricing_subtitle_text_color": "globals\/colors?id=e7a903c",
+                                                    "ekit_pricing_currency_size_typography": "globals\/typography?id=accent",
+                                                    "ekit_pricing_period_text_color": "globals\/colors?id=e7a903c",
+                                                    "ekit_pricing_period_typography_group_typography": "globals\/typography?id=27fb966",
+                                                    "ekit_pricing_price_typography_group_typography": "globals\/typography?id=accent",
+                                                    "ekit_pricing_tag_bg_color_color": "globals\/colors?id=a35b14c",
+                                                    "ekit_pricing_tag_border_color": "globals\/colors?id=primary",
+                                                    "ekit_pricing_period_text_color_hover": "",
+                                                    "ekit_pricing_tag_text_color": "globals\/colors?id=f5e49b4",
+                                                    "ekit_pricing_btn_typography_group_typography": "globals\/typography?id=3659238",
+                                                    "ekit_pricing_btn_bg_color_group_color": "globals\/colors?id=a35b14c",
+                                                    "ekit_pricing_btn_text_color": "globals\/colors?id=f5e49b4",
+                                                    "ekit_pricing_pricing_body_bg_sp": "",
+                                                    "ekit_pricing_btn_border_color": "globals\/colors?id=e7a903c",
+                                                    "ekit_pricing_btn_hover_color": "globals\/colors?id=f5e49b4",
+                                                    "ekit_pricing_btn_bg_hover_color_group_color": "globals\/colors?id=2b6a092",
+                                                    "ekit_pricing_btn_hover_border_color": "globals\/colors?id=e7a903c",
+                                                    "ekit_pricing_content_typography_group_typography": "globals\/typography?id=3659238",
+                                                    "ekit_pricing_content_text_color": "globals\/colors?id=f5e49b4"
+                                                },
+                                                "ekit_pricing_image": {
+                                                    "url": "https:\/\/themekit.strealstudio.com\/gonq\/wp-content\/plugins\/elementor\/assets\/images\/placeholder.png",
+                                                    "id": -1
+                                                },
+                                                "ekit_pricing_btn_hover_color": "#FFFFFF",
+                                                "ekit_pricing_btn_bg_hover_color_group_color": "#2E2E2E",
+                                                "ekit_pricing_btn_border_color": "#000000",
+                                                "ekit_pricing_btn_hover_border_color": "#97725A",
+                                                "pa_condition_repeater": [],
+                                                "ekit_pricing_title_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_subtitle_text_color": "#666666",
+                                                "ekit_pricing_period_vertical_position": "middle",
+                                                "ekit_pricing_content_typography_group_typography": "custom",
+                                                "ekit_pricing_content_typography_group_font_family": "Inter",
+                                                "ekit_pricing_content_typography_group_font_size": {
+                                                    "unit": "px",
+                                                    "size": 16,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_content_typography_group_font_weight": "600",
+                                                "ekit_pricing_content_typography_group_text_decoration": "none",
+                                                "ekit_pricing_content_typography_group_line_height": {
+                                                    "unit": "px",
+                                                    "size": 32,
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_content_typography_group_word_spacing": {
+                                                    "unit": "em",
+                                                    "size": "",
+                                                    "sizes": []
+                                                },
+                                                "ekit_pricing_features_body_margin": {
+                                                    "unit": "px",
+                                                    "top": "30",
+                                                    "right": "0",
+                                                    "bottom": "50",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "elementskit-pricing",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "section"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "59928a9d",
+            "settings": {
+                "gap": "no",
+                "structure": "20",
+                "padding": {
+                    "unit": "px",
+                    "top": "120",
+                    "right": "0",
+                    "bottom": "80",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "68",
+                    "right": "40",
+                    "bottom": "44",
+                    "left": "40",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "64",
+                    "right": "16",
+                    "bottom": "40",
+                    "left": "16",
+                    "isLinked": false
+                },
+                "pa_condition_repeater": [],
+                "reverse_order_tablet": "reverse-tablet",
+                "reverse_order_mobile": "reverse-mobile"
+            },
+            "elements": [
+                {
+                    "id": "1313fa2d",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": 60.387,
+                        "_inline_size_tablet": 100,
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "56",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "margin_tablet": {
+                            "unit": "px",
+                            "top": "40",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "pa_condition_repeater": [],
+                        "animation": "fadeInRight",
+                        "animation_duration": "fast",
+                        "content_position": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "66124284",
+                            "settings": {
+                                "title": "Frequently Ask Question",
+                                "header_size": "h3",
+                                "typography_typography": "custom",
+                                "typography_font_size_tablet": {
+                                    "unit": "px",
+                                    "size": 32,
+                                    "sizes": []
+                                },
+                                "typography_line_height_tablet": {
+                                    "unit": "px",
+                                    "size": 48,
+                                    "sizes": []
+                                },
+                                "typography_line_height_mobile": {
+                                    "unit": "px",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "pa_condition_repeater": []
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "66c27051",
+                            "settings": {
+                                "editor": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. ",
+                                "pa_condition_repeater": []
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "251a692d",
+                            "settings": {
+                                "ekit_accordion_items": [
+                                    {
+                                        "acc_title": "Lorem ipsum dolor sit amet, consectetur",
+                                        "ekit_acc_is_active": "",
+                                        "_id": "2c4d7f8"
+                                    },
+                                    {
+                                        "acc_title": "Lorem ipsum dolor sit amet, consectetur",
+                                        "ekit_acc_is_active": "",
+                                        "_id": "e0d926d"
+                                    },
+                                    {
+                                        "acc_title": "Lorem ipsum dolor sit amet, consectetur",
+                                        "ekit_acc_is_active": "",
+                                        "_id": "b16c4e0"
+                                    },
+                                    {
+                                        "acc_title": "Lorem ipsum dolor sit amet, consectetur",
+                                        "ekit_acc_is_active": "",
+                                        "_id": "643be26"
+                                    }
+                                ],
+                                "ekit_accordion_open_first_slide": "",
+                                "ekit_accordion_right_icons": {
+                                    "value": "fas fa-caret-down",
+                                    "library": "fa-solid"
+                                },
+                                "ekit_accordion_right_icon_actives": {
+                                    "value": "fas fa-caret-up",
+                                    "library": "fa-solid"
+                                },
+                                "ekit_accordion_background_background": "classic",
+                                "ekit_accordion_title_border_open_border": "solid",
+                                "ekit_accordion_title_border_open_width": {
+                                    "unit": "px",
+                                    "top": "1",
+                                    "right": "1",
+                                    "bottom": "1",
+                                    "left": "1",
+                                    "isLinked": true
+                                },
+                                "ekit_accordion_background_close_background": "classic",
+                                "ekit_accordion_title_border_close_border": "solid",
+                                "ekit_accordion_title_border_close_width": {
+                                    "unit": "px",
+                                    "top": "1",
+                                    "right": "1",
+                                    "bottom": "1",
+                                    "left": "1",
+                                    "isLinked": true
+                                },
+                                "ekit_accordion_title_padding": {
+                                    "unit": "px",
+                                    "top": "16",
+                                    "right": "16",
+                                    "bottom": "16",
+                                    "left": "16",
+                                    "isLinked": true
+                                },
+                                "ekit_accordion_title_margin_bottom": {
+                                    "unit": "px",
+                                    "size": 16,
+                                    "sizes": []
+                                },
+                                "ekit_accordion_content_padding": {
+                                    "unit": "px",
+                                    "top": "18",
+                                    "right": "18",
+                                    "bottom": "18",
+                                    "left": "18",
+                                    "isLinked": true
+                                },
+                                "ekit_accordion_border_open_border": "solid",
+                                "ekit_accordion_border_radious_open": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "1",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "ekit_accordion_section_icon_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "16",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "_animation": "bounceInRight",
+                                "__globals__": {
+                                    "ekit_accordion_title_typography_typography": "globals\/typography?id=27fb966",
+                                    "ekit_accordion_title_color": "globals\/colors?id=f5e49b4",
+                                    "ekit_accordion_title_color_close": "globals\/colors?id=f5e49b4",
+                                    "ekit_accordion_background_close_color": "globals\/colors?id=a35b14c",
+                                    "ekit_accordion_background_color": "globals\/colors?id=a35b14c",
+                                    "ekit_accordion_title_border_open_color": "globals\/colors?id=17eee80",
+                                    "ekit_accordion_title_border_close_color": "globals\/colors?id=17eee80",
+                                    "ekit_accordion_border_open_color": "globals\/colors?id=17eee80",
+                                    "ekit_accordion_icon_color_close": "globals\/colors?id=f5e49b4",
+                                    "ekit_accordion_icon_color": "globals\/colors?id=f5e49b4"
+                                },
+                                "pa_condition_repeater": [],
+                                "ekit_accordion_title_color": "#333333",
+                                "ekit_accordion_background_color": "#D6D3D2",
+                                "ekit_accordion_title_border_open_color": "#B8B8B8",
+                                "ekit_accordion_title_color_close": "#333333",
+                                "ekit_accordion_title_border_close_color": "#B8B8B8",
+                                "ekit_accordion_border_open_color": "#B8B8B8",
+                                "ekit_accordion_icon_color_close": "#333333",
+                                "ekit_accordion_icon_color": "#333333"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "elementskit-accordion",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                },
+                {
+                    "id": "4027366f",
+                    "settings": {
+                        "_column_size": 50,
+                        "_inline_size": 39.613,
+                        "_inline_size_tablet": 100,
+                        "margin": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "56",
+                            "isLinked": false
+                        },
+                        "margin_tablet": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": true
+                        },
+                        "pa_condition_repeater": [],
+                        "animation": "fadeInLeft",
+                        "animation_duration": "fast"
+                    },
+                    "elements": [
+                        {
+                            "id": "3e32f2f9",
+                            "settings": {
+                                "image": {
+                                    "url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/shaping-wet-clay-on-pottery-wheel.jpg",
+                                    "id": 157,
+                                    "alt": "Shaping wet clay on pottery wheel",
+                                    "source": "library"
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 100,
+                                    "sizes": []
+                                },
+                                "height": {
+                                    "unit": "px",
+                                    "size": 560,
+                                    "sizes": []
+                                },
+                                "height_tablet": {
+                                    "unit": "px",
+                                    "size": 320,
+                                    "sizes": []
+                                },
+                                "object-fit": "cover",
+                                "pa_condition_repeater": [],
+                                "height_mobile": {
+                                    "unit": "px",
+                                    "size": 240,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ],
+    "page_settings": {
+        "eael_ext_toc_title": "Table of Contents"
+    }
+}

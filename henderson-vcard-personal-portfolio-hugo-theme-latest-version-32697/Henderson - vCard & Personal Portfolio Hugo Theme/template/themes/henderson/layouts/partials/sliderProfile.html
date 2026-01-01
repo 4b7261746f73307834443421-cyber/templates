@@ -1,0 +1,24 @@
+
+{{ with .Site.Data.slider.slider }}
+{{ if .enable }}
+
+<div class="swiper-container slider-left">
+
+        <div class="swiper-wrapper">
+
+            {{ range .items }}
+            <div class="swiper-slide">
+            <div class="bg" style="background-image:url({{ .image | absURL }})"></div>
+            <div class="title">
+            <h3>{{ .title }}</h3>
+            </div>
+            </div>
+            {{ end }}
+
+        </div>
+        
+</div>
+
+
+{{ end }}
+{{ end }} 

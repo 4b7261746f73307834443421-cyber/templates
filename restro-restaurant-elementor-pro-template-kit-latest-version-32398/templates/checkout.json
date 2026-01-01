@@ -1,0 +1,436 @@
+{
+    "version": "0.4",
+    "title": "Checkout",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": "1",
+        "wp_page_template": "default"
+    },
+    "content": [
+        {
+            "id": "14762b78",
+            "settings": {
+                "gap": "no",
+                "background_background": "classic",
+                "padding": {
+                    "unit": "px",
+                    "top": "250",
+                    "right": "0",
+                    "bottom": "130",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=secondary"
+                },
+                "background_overlay_background": "classic",
+                "background_overlay_image": {
+                    "id": 238,
+                    "url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/european-beautiful-female-chef-in-a-dark-restauran-2022-02-02-03-58-53-utc.jpg",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_overlay_repeat": "no-repeat",
+                "background_overlay_size": "cover",
+                "background_image": {
+                    "url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/banner.png",
+                    "id": 85,
+                    "alt": "",
+                    "source": "library"
+                },
+                "margin": {
+                    "unit": "px",
+                    "top": "-162",
+                    "right": 0,
+                    "bottom": "0",
+                    "left": 0,
+                    "isLinked": false
+                },
+                "background_position": "center center",
+                "background_attachment": "fixed",
+                "background_repeat": "no-repeat",
+                "background_size": "cover",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 0.3,
+                    "sizes": []
+                },
+                "overlay_blend_mode": "difference",
+                "background_overlay_size_tablet": "cover",
+                "shape_divider_bottom_height": {
+                    "unit": "px",
+                    "size": 100,
+                    "sizes": []
+                },
+                "shape_divider_bottom_negative": "yes",
+                "shape_divider_bottom_above_content": "yes"
+            },
+            "elements": [
+                {
+                    "id": "6188f2d0",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null
+                    },
+                    "elements": [
+                        {
+                            "id": "5279a871",
+                            "settings": {
+                                "content_position": "middle",
+                                "content_width": {
+                                    "unit": "px",
+                                    "size": 800,
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "de60f70",
+                                    "settings": {
+                                        "_column_size": 100,
+                                        "_inline_size": null,
+                                        "margin": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "margin_mobile": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "730966af",
+                                            "settings": {
+                                                "title": "Checkout",
+                                                "__globals__": {
+                                                    "typography_typography": "globals\/typography?id=3f3e88c",
+                                                    "title_color": "globals\/colors?id=3c2ad25"
+                                                },
+                                                "align": "center"
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "heading",
+                                            "elType": "widget"
+                                        },
+                                        {
+                                            "id": "4327a3c3",
+                                            "settings": {
+                                                "width": {
+                                                    "unit": "%",
+                                                    "size": 15,
+                                                    "sizes": []
+                                                },
+                                                "align": "center",
+                                                "text": "Divider",
+                                                "weight": {
+                                                    "unit": "px",
+                                                    "size": 4,
+                                                    "sizes": []
+                                                },
+                                                "gap": {
+                                                    "unit": "px",
+                                                    "size": 0,
+                                                    "sizes": []
+                                                },
+                                                "__globals__": {
+                                                    "color": "globals\/colors?id=accent"
+                                                }
+                                            },
+                                            "elements": [],
+                                            "isInner": false,
+                                            "widgetType": "divider",
+                                            "elType": "widget"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "column"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "section"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "4b9f99c4",
+            "settings": {
+                "padding": {
+                    "unit": "px",
+                    "top": "90",
+                    "right": "0",
+                    "bottom": "90",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "background_background": "classic",
+                "background_overlay_background": "classic",
+                "background_overlay_image": {
+                    "url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/pizza.png",
+                    "id": 121,
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_overlay_position": "bottom right",
+                "background_overlay_repeat": "no-repeat",
+                "background_overlay_size": "contain",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 0.15,
+                    "sizes": []
+                },
+                "__globals__": {
+                    "background_overlay_color": "globals\/colors?id=728ce4e",
+                    "background_color": "globals\/colors?id=728ce4e"
+                }
+            },
+            "elements": [
+                {
+                    "id": "7e00f0ca",
+                    "settings": {
+                        "_column_size": 100
+                    },
+                    "elements": [
+                        {
+                            "id": "574d561b",
+                            "settings": {
+                                "sticky_right_column": "yes",
+                                "billing_details_section_title": "Billing Details",
+                                "billing_details_form_fields": [
+                                    {
+                                        "field_key": "billing_first_name",
+                                        "field_label": "First Name",
+                                        "label": "First Name",
+                                        "placeholder": "First Name",
+                                        "_id": "b7061d5"
+                                    },
+                                    {
+                                        "field_key": "billing_last_name",
+                                        "field_label": "Last Name",
+                                        "label": "Last Name",
+                                        "placeholder": "Last Name",
+                                        "_id": "3a695ff"
+                                    },
+                                    {
+                                        "field_key": "billing_company",
+                                        "field_label": "Company Name",
+                                        "label": "Company Name",
+                                        "placeholder": "Company Name",
+                                        "_id": "a913ae4"
+                                    },
+                                    {
+                                        "field_key": "billing_country",
+                                        "field_label": "Country \/ Region",
+                                        "label": "Country \/ Region",
+                                        "placeholder": "Country \/ Region",
+                                        "repeater_state": "locale",
+                                        "_id": "b95c905"
+                                    },
+                                    {
+                                        "field_key": "billing_address_1",
+                                        "field_label": "Street Address",
+                                        "label": "Street Address",
+                                        "placeholder": "Street Address",
+                                        "repeater_state": "locale",
+                                        "_id": "a40a236"
+                                    },
+                                    {
+                                        "field_key": "billing_postcode",
+                                        "field_label": "Post Code",
+                                        "label": "Post Code",
+                                        "placeholder": "Post Code",
+                                        "repeater_state": "locale",
+                                        "_id": "a069eb7"
+                                    },
+                                    {
+                                        "field_key": "billing_city",
+                                        "field_label": "Town \/ City",
+                                        "label": "Town \/ City",
+                                        "placeholder": "Town \/ City",
+                                        "repeater_state": "locale",
+                                        "_id": "0bb5361"
+                                    },
+                                    {
+                                        "field_key": "billing_state",
+                                        "field_label": "State",
+                                        "label": "State",
+                                        "placeholder": "State",
+                                        "repeater_state": "locale",
+                                        "_id": "c9f1a6c"
+                                    },
+                                    {
+                                        "field_key": "billing_phone",
+                                        "field_label": "Phone",
+                                        "label": "Phone",
+                                        "placeholder": "Phone",
+                                        "_id": "195ee5b"
+                                    },
+                                    {
+                                        "field_key": "billing_email",
+                                        "field_label": "Email Address",
+                                        "label": "Email Address",
+                                        "placeholder": "Email Address",
+                                        "_id": "77e2454"
+                                    }
+                                ],
+                                "additional_information_section_title": "Additional Information",
+                                "additional_information_alignment_mobile": "start",
+                                "additional_information_form_fields": [
+                                    {
+                                        "field_key": "order_comments",
+                                        "field_label": "Order Notes",
+                                        "label": "Order Notes",
+                                        "placeholder": "Notes about your order, e.g. special notes for delivery.",
+                                        "_id": "8c140bc"
+                                    }
+                                ],
+                                "order_summary_section_title": "Your Order",
+                                "order_summary_alignment_mobile": "start",
+                                "coupon_section_title_text": "Have a coupon?",
+                                "coupon_section_title_link_text": "Click here to enter your coupon code",
+                                "terms_conditions_message_text": "I have read and agree to the website",
+                                "terms_conditions_link_text": "terms and conditions",
+                                "purchase_button_alignment_tablet": "start",
+                                "purchase_button_alignment_mobile": "justify",
+                                "sections_border_type": "none",
+                                "sections_padding": {
+                                    "unit": "px",
+                                    "top": "30",
+                                    "right": "30",
+                                    "bottom": "30",
+                                    "left": "30",
+                                    "isLinked": true
+                                },
+                                "sections_padding_mobile": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "20",
+                                    "bottom": "20",
+                                    "left": "20",
+                                    "isLinked": true
+                                },
+                                "forms_rows_gap": {
+                                    "unit": "px",
+                                    "size": 20,
+                                    "sizes": [],
+                                    "px": 0
+                                },
+                                "forms_label_spacing": {
+                                    "unit": "px",
+                                    "size": 10,
+                                    "sizes": [],
+                                    "px": 0
+                                },
+                                "forms_fields_border_radius": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "20",
+                                    "bottom": "20",
+                                    "left": "20",
+                                    "isLinked": true
+                                },
+                                "forms_buttons_normal_background_background": "classic",
+                                "forms_buttons_hover_background_background": "classic",
+                                "forms_buttons_border_type": "none",
+                                "forms_buttons_border_radius": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "20",
+                                    "bottom": "20",
+                                    "left": "20",
+                                    "isLinked": true
+                                },
+                                "forms_buttons_padding": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "40",
+                                    "bottom": "20",
+                                    "left": "40",
+                                    "isLinked": false
+                                },
+                                "purchase_button_normal_background_background": "classic",
+                                "purchase_button_hover_background_background": "classic",
+                                "__globals__": {
+                                    "sections_background_color": "globals\/colors?id=3c2ad25",
+                                    "sections_title_color": "globals\/colors?id=secondary",
+                                    "sections_titles_typography_typography": "globals\/typography?id=94485de",
+                                    "sections_secondary_title_color": "globals\/colors?id=secondary",
+                                    "sections_secondary_titles_typography_typography": "globals\/typography?id=cbcd450",
+                                    "sections_descriptions_color": "globals\/colors?id=text",
+                                    "sections_descriptions_typography_typography": "globals\/typography?id=text",
+                                    "sections_messages_typography_typography": "globals\/typography?id=text",
+                                    "sections_messages_color": "globals\/colors?id=text",
+                                    "sections_checkboxes_typography_typography": "globals\/typography?id=text",
+                                    "sections_checkboxes_color": "globals\/colors?id=text",
+                                    "sections_radio_buttons_typography_typography": "globals\/typography?id=text",
+                                    "sections_radio_buttons_color": "globals\/colors?id=text",
+                                    "links_normal_color": "globals\/colors?id=text",
+                                    "links_hover_color": "globals\/colors?id=accent",
+                                    "forms_label_typography_typography": "globals\/typography?id=text",
+                                    "forms_label_color": "globals\/colors?id=text",
+                                    "forms_field_typography_typography": "globals\/typography?id=text",
+                                    "forms_buttons_normal_text_color": "globals\/colors?id=3c2ad25",
+                                    "forms_buttons_normal_background_color": "globals\/colors?id=accent",
+                                    "forms_buttons_hover_text_color": "globals\/colors?id=3c2ad25",
+                                    "forms_buttons_hover_background_color": "globals\/colors?id=secondary",
+                                    "order_summary_items_typography_typography": "globals\/typography?id=text",
+                                    "order_summary_items_color": "globals\/colors?id=text",
+                                    "order_summary_items_divider_color": "globals\/colors?id=8b564f1",
+                                    "order_summary_totals_typography_typography": "globals\/typography?id=cbcd450",
+                                    "order_summary_totals_color": "globals\/colors?id=text",
+                                    "order_summary_totals_divider_color": "globals\/colors?id=8b564f1",
+                                    "purchase_button_typography_typography": "globals\/typography?id=accent",
+                                    "purchase_button_normal_text_color": "globals\/colors?id=3c2ad25",
+                                    "purchase_button_normal_background_color": "globals\/colors?id=accent",
+                                    "purchase_button_hover_background_color": "globals\/colors?id=secondary",
+                                    "purchase_button_hover_text_color": "globals\/colors?id=3c2ad25"
+                                },
+                                "sections_border_radius": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "20",
+                                    "bottom": "20",
+                                    "left": "20",
+                                    "isLinked": true
+                                },
+                                "purchase_button_border_radius": {
+                                    "unit": "px",
+                                    "top": "20",
+                                    "right": "20",
+                                    "bottom": "20",
+                                    "left": "20",
+                                    "isLinked": true
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "woocommerce-checkout-page",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ]
+}

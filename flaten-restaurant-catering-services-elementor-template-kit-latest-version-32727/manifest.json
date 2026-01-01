@@ -1,0 +1,947 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Flaten",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/demo.sociolib.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Our Menu",
+            "screenshot": "screenshots\/our-menu.jpg",
+            "source": "templates\/our-menu.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/our-menu\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Reservation",
+            "screenshot": "screenshots\/reservation.jpg",
+            "source": "templates\/reservation.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/reservation\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Promotion",
+            "screenshot": "screenshots\/promotion.jpg",
+            "source": "templates\/promotion.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/promotion\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Gallery",
+            "screenshot": "screenshots\/gallery.jpg",
+            "source": "templates\/gallery.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/gallery\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Coming Soon",
+            "screenshot": "screenshots\/coming-soon.jpg",
+            "source": "templates\/coming-soon.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/coming-soon\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/blog\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Post",
+            "screenshot": "screenshots\/post.jpg",
+            "source": "templates\/post.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/post\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Metform Reservation",
+            "screenshot": "screenshots\/metform-reservation.jpg",
+            "source": "templates\/metform-reservation.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/metform-reservation\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Metform Contact",
+            "screenshot": "screenshots\/metform-contact.jpg",
+            "source": "templates\/metform-contact.json",
+            "preview_url": "https:\/\/demo.sociolib.com\/flaten\/template-kit\/metform-contact\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.7.3",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "MetForm",
+            "version": "2.2.1",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Qi Addons For Elementor",
+            "version": "1.5.4",
+            "file": "qi-addons-for-elementor\/class-qiaddonsforelementor.php",
+            "author": "Qode Interactive"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.7.7",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "55.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/55-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 117821,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/gaLryV6Hl2c"
+        },
+        {
+            "filename": "26.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/26-800x598.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-menu.json",
+                    "name": "Our Menu"
+                },
+                {
+                    "source": "templates\/promotion.json",
+                    "name": "Promotion"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/coming-soon.json",
+                    "name": "Coming Soon"
+                }
+            ],
+            "filesize": 85050,
+            "dimensions": [
+                1000,
+                748
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/lcZ9NxhOSlo"
+        },
+        {
+            "filename": "1.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 50527,
+            "dimensions": [
+                500,
+                750
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/25oy_6KE0lg"
+        },
+        {
+            "filename": "27.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/27.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 65923,
+            "dimensions": [
+                800,
+                533
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/L1ZhjK-R6uc"
+        },
+        {
+            "filename": "11.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/11.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/promotion.json",
+                    "name": "Promotion"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 49681,
+            "dimensions": [
+                500,
+                750
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/pmBxxRlNO6Y"
+        },
+        {
+            "filename": "9.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/9.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/promotion.json",
+                    "name": "Promotion"
+                }
+            ],
+            "filesize": 18908,
+            "dimensions": [
+                500,
+                750
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/aSUgCMV5Hbo"
+        },
+        {
+            "filename": "34.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/34.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/promotion.json",
+                    "name": "Promotion"
+                }
+            ],
+            "filesize": 45567,
+            "dimensions": [
+                500,
+                750
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/wcnE7-3w1wA"
+        },
+        {
+            "filename": "22.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/22.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 65151,
+            "dimensions": [
+                750,
+                500
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/KPDbRyFOTnE"
+        },
+        {
+            "filename": "8.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/8.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 56662,
+            "dimensions": [
+                500,
+                750
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/M0lUxgLnlfk"
+        },
+        {
+            "filename": "29.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/29.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/our-menu.json",
+                    "name": "Our Menu"
+                }
+            ],
+            "filesize": 44506,
+            "dimensions": [
+                500,
+                750
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/hVKIT1eO3to"
+        },
+        {
+            "filename": "33.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/33.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 52146,
+            "dimensions": [
+                500,
+                750
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/Ug7kk0kThLk"
+        },
+        {
+            "filename": "35.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/35.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-menu.json",
+                    "name": "Our Menu"
+                }
+            ],
+            "filesize": 6180,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/OzBLe_Eg1mg"
+        },
+        {
+            "filename": "36.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/36.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-menu.json",
+                    "name": "Our Menu"
+                }
+            ],
+            "filesize": 10620,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/M0lUxgLnlfk"
+        },
+        {
+            "filename": "38.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/38.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-menu.json",
+                    "name": "Our Menu"
+                }
+            ],
+            "filesize": 4695,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/6n_kXdPJa3s"
+        },
+        {
+            "filename": "37.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/37.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-menu.json",
+                    "name": "Our Menu"
+                }
+            ],
+            "filesize": 12224,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/H5Hj8QV2Tx4"
+        },
+        {
+            "filename": "45.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/45.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-menu.json",
+                    "name": "Our Menu"
+                }
+            ],
+            "filesize": 10581,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/wcnE7-3w1wA"
+        },
+        {
+            "filename": "44.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/44.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-menu.json",
+                    "name": "Our Menu"
+                }
+            ],
+            "filesize": 4661,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/aSUgCMV5Hbo"
+        },
+        {
+            "filename": "43.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/43.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-menu.json",
+                    "name": "Our Menu"
+                },
+                {
+                    "source": "templates\/promotion.json",
+                    "name": "Promotion"
+                }
+            ],
+            "filesize": 9266,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/hVKIT1eO3to"
+        },
+        {
+            "filename": "42.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/42.jpg",
+            "templates": [
+                {
+                    "source": "templates\/our-menu.json",
+                    "name": "Our Menu"
+                }
+            ],
+            "filesize": 8244,
+            "dimensions": [
+                200,
+                200
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/XkWn6NvQpPg"
+        },
+        {
+            "filename": "15.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/15.jpg",
+            "templates": [
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                }
+            ],
+            "filesize": 38112,
+            "dimensions": [
+                500,
+                750
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/JyhsOTegs-U"
+        },
+        {
+            "filename": "46.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/46-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 157260,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/rF3VnqExssQ"
+        },
+        {
+            "filename": "30.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/30.jpg",
+            "templates": [
+                {
+                    "source": "templates\/promotion.json",
+                    "name": "Promotion"
+                }
+            ],
+            "filesize": 69736,
+            "dimensions": [
+                500,
+                750
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/IX0Y2V2erUs"
+        },
+        {
+            "filename": "13.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/13.jpg",
+            "templates": [
+                {
+                    "source": "templates\/promotion.json",
+                    "name": "Promotion"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/post.json",
+                    "name": "Post"
+                }
+            ],
+            "filesize": 17575,
+            "dimensions": [
+                500,
+                750
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/6n_kXdPJa3s"
+        },
+        {
+            "filename": "21.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/21-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/promotion.json",
+                    "name": "Promotion"
+                }
+            ],
+            "filesize": 156180,
+            "dimensions": [
+                1920,
+                1280
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/wOISTbCpUCc"
+        },
+        {
+            "filename": "32.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/32.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 73440,
+            "dimensions": [
+                500,
+                750
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/X68a4jPM4c4"
+        },
+        {
+            "filename": "48.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/48.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 86731,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/Ug7kk0kThLk"
+        },
+        {
+            "filename": "54.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/54.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 44367,
+            "dimensions": [
+                800,
+                1600
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/aSUgCMV5Hbo"
+        },
+        {
+            "filename": "52.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/52.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 73738,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/pmBxxRlNO6Y"
+        },
+        {
+            "filename": "51.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/51.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 94801,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/M0lUxgLnlfk"
+        },
+        {
+            "filename": "49.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/49.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 95048,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/L1ZhjK-R6uc"
+        },
+        {
+            "filename": "50.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/50.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 82706,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/wOISTbCpUCc"
+        },
+        {
+            "filename": "47.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/47.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 61490,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/hVKIT1eO3to"
+        },
+        {
+            "filename": "53.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/53.jpg",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 26595,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/6n_kXdPJa3s"
+        },
+        {
+            "filename": "logo.png",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/logo.png",
+            "templates": [
+                {
+                    "source": "templates\/coming-soon.json",
+                    "name": "Coming Soon"
+                },
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 3435,
+            "dimensions": [
+                280,
+                80
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "57.jpg",
+            "thumbnail_url": "https:\/\/demo.sociolib.com\/flaten\/wp-content\/uploads\/sites\/21\/2022\/10\/57-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/post.json",
+                    "name": "Post"
+                }
+            ],
+            "filesize": 82696,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "cc0",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/unsplash.com\/photos\/pmBxxRlNO6Y"
+        }
+    ]
+}

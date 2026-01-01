@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>RESTETO - Modern Restaurant Premium Template</title>
+<!--  FAVICON  -->
+<link rel="shortcut icon" href="../favicon.ico" />
+<!--  //FAVICON  -->
+
+<!--  JQUERY CSS  -->
+<link rel="stylesheet" type="text/css" href="../style/jquery/magnific-popup.css" />
+<!--  //JQUERY CSS  -->
+
+<!--  ANIMATE CSS  -->
+<link rel="stylesheet" type="text/css" href="../style/animate/animate.css" />
+<!--  //ANIMATE CSS  -->
+
+<!--  FONTS  -->
+<link href='http://fonts.googleapis.com/css?family=Bad+Script' rel='stylesheet' type='text/css'>
+<link href='http://fonts.googleapis.com/css?family=Merriweather:400,700' rel='stylesheet' type='text/css'>
+<link rel="stylesheet" type="text/css" href="../style/font-awesome.min.css" />
+<!--  //FONTS  -->
+
+<!--  CSS  -->
+<link rel="stylesheet" type="text/css" href="../style/bootstrap.min.css" />
+<link rel="stylesheet" type="text/css" href="../style/switch.color.css" />
+<link rel="stylesheet" type="text/css" href="../style/style.css" />
+<!--  //CSS  -->
+
+
+<!--  THEMES COLOR STYLE  -->
+<link rel="stylesheet" type="text/css" href="../style/template_color/yellow.color.css" />
+<link rel="stylesheet" type="text/css" href="../style/template_color/turquoise.color.css" />
+<link rel="stylesheet" type="text/css" href="../style/template_color/pink.color.css" />
+<link rel="stylesheet" type="text/css" href="../style/template_color/purple.color.css" />
+<link rel="stylesheet" type="text/css" href="../style/template_color/green.color.css" />
+<link rel="stylesheet" type="text/css" href="../style/template_color/red.color.css" />
+<link rel="stylesheet" type="text/css" href="../style/template_color/blue.color.css" />
+<link rel="stylesheet" type="text/css" href="../style/template_color/lightgreen.color.css" />
+<link rel="stylesheet" type="text/css" href="../style/template_color/lightred.color.css" />
+<!--  //THEMES COLOR STYLE  -->
+
+
+</head>
+    
+<body>
+    <!--  PRELOADER  -->
+    <img id="preloader" alt="" src="../images/preloader/preloader.GIF">
+    <!--  //PRELOADER  -->
+
+    <div class="page-wrapper">
+
+        <!--  HEADER  -->
+        <header id="header" class="header">
+            <div class="container">
+                <!--  LOGO  -->
+                <a class="logo pull-left slide-page" href="#home">Resteto</a>
+                <!--  //LOGO  -->
+
+                <!--  MENU  -->
+                <em id="mobileMenu" class="glyph fa-bars mobile-menu"></em>
+                <nav id="mainNavi" class="main-navi pull-right">
+                    <a href="#home">home</a>
+                    <a href="#restaurant">about</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#events">Events</a>
+                    <a href="#contacts">book a table</a>
+                </nav> 
+                <!--  //MENU  -->
+            </div>            
+        </header>
+        <!--  //HEADER  -->
+        
+        <section id="home" class="home">
+            <!--  HOME  -->
+
+            <!-- VIDEO WRAPPER -->
+            <video id="video_player" autoplay loop muted poster="../images/big-slider/1.jpg">
+                <!-- WebM/VP8 for Firefox4, Opera, and Chrome -->
+                <source class="webm" type="video/webm"  src="../video/top_bg.webm">
+                <!-- MP4 for Safari, IE9, iPhone, iPad, Android, and Windows Phone 7 -->
+                <source class="mp4" type="video/mp4" src="../video/top_bg.mp4">
+            </video>
+            <!-- //VIDEO WRAPPER -->
+            
+            <script>
+            
+                var video = document.getElementById("video_player");
+                video.addEventListener('touchstart', function(e) {
+                    e.preventDefault();
+                    video.play();
+                });
+            
+            </script>
+            
+            <!--  TOP SLIDER  -->
+            <div class="flexslider video">
+                <ul class="slides">
+                    <li>
+                        <div class="slider-text-wrapper first">
+                            <div class="slider-logo">Resteto</div>
+                            <div class="middle">moder Restaurant html template</div>
+                            <div class="big">Italian Restaurant</div>
+                            <div class="dot"></div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sit amet est non porttitor consectetur. Nulla eleifend arcu eu neque elementum ornare.</p>
+                            <a class="button slide-page" href="#restaurant">
+                                <span>welcome</span>
+                                <span>Get started</span>
+                            </a>
+                        </div>
+                        <img src="../images/big-slider/1.jpg" alt="">
+                    </li>
+                    <li>
+                        <div class="slider-text-wrapper second">
+                            <div class="slider-logo">Resteto</div>
+                            <div class="middle">creative Restaurant html template</div>
+                            <div class="big">Amazing Restaurant</div>
+                            <div class="dot"></div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sit amet est non porttitor consectetur. Nulla eleifend arcu eu neque elementum ornare.</p>
+                            <a class="button slide-page" href="#restaurant">
+                                <span>welcome</span>
+                                <span>Get started</span>
+                            </a>
+                        </div>
+                        <img src="../images/big-slider/2.jpg" alt="">
+                    </li>
+                    <li>
+                        <div class="slider-text-wrapper third">
+                            <div class="slider-logo">Resteto</div>
+                            <div class="middle">comfortable Restaurant html template</div>
+                            <div class="big">Delicious Restaurant</div>
+                            <div class="dot"></div>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sit amet est non porttitor consectetur. Nulla eleifend arcu eu neque elementum ornare.</p>
+                            <a class="button slide-page" href="#restaurant">
+                                <span>welcome</span>
+                                <span>Get started</span>
+                            </a>
+                        </div>
+                        <img src="../images/big-slider/3.jpg" alt="">
+                    </li>
+                </ul>
+            </div>
+            <img class="scroll-image" src="../images/icons/scroll.png" alt="">
+            <!--  //TOP SLIDER  -->
+        </section>
+        <!--  //HOME  -->
+
+        <!--  RESTAURANT  -->
+        <section id="restaurant" class="restaurant images-bg animate">
+            <div class="container">
+                <div class="title">
+                    <div>about restaurant</div>
+                    Welcome to Resteto
+                </div>
+                <div class="row">
+                    <div class="col-lg-6 col-md-6 col-sm-6 restaurant-block">
+                        <img src="../images/about/1.png" alt="">
+                        <div class="block-title">Restaurant Story</div>
+                        <div class="dot"></div>
+                        <p class="mini">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse pulvinar est eget odio porttitor molestie. Vestibulum id dui quis erat vehicula pulvinar. Duis eu felis justo, vitae viverra dui. Pellentesque venenatis mi vel sapien adipiscing venenatis.</p>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-6 restaurant-block">
+                        <img src="../images/about/2.png" alt="">
+                        <div class="block-title">Chef Antonia Bonucchi</div>
+                        <div class="dot"></div>
+                        <p class="mini">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse pulvinar est eget odio porttitor molestie. Vestibulum id dui quis erat vehicula pulvinar. Duis eu felis justo, vitae viverra dui. Pellentesque venenatis mi vel sapien adipiscing venenatis.</p>
+                    </div>
+                </div>
+            </div>
+            <img src="../images/about/1.jpg" alt="">
+        </section>
+        <!--  //RESTAURANT  -->
+
+        <!--  MENU  -->
+        <section id="menu" class="menu animate">
+            <div class="clearfix">
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/1.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-fire"></em>
+                            <span>Hot</span>
+                        </div>
+                        <div class="food-name">Mussels with nduja</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/2.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-pagelines"></em>
+                            <span>Salads</span>
+                        </div>
+                        <div class="food-name">Chestnut tagliatelle</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/3.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-beer"></em>
+                            <span>For Drink</span>
+                        </div>
+                        <div class="food-name">Panipuri at Sakonis</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/4.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-cutlery"></em>
+                            <span>Pasta</span>
+                        </div>
+                        <div class="food-name">Walnut miso udon at Koya</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/5.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-cutlery"></em>
+                            <span>Soup</span>
+                        </div>
+                        <div class="food-name">Lagman noodles at Samarqand</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/6.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-cutlery"></em>
+                            <span>Pasta</span>
+                        </div>
+                        <div class="food-name">Kedgeree at The Wolseley</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/7.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-cutlery"></em>
+                            <span>Pasta</span>
+                        </div>
+                        <div class="food-name">Khow suey at Mandalay</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/8.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-pagelines"></em>
+                            <span>Salads</span>
+                        </div>
+                        <div class="food-name">Veal chop at Zucca</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>                
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/9.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-beer"></em>
+                            <span>For Drink</span>
+                        </div>
+                        <div class="food-name">Chargrilled quail at Song Que</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/10.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-fire"></em>
+                            <span>Hot</span>
+                        </div>
+                        <div class="food-name">Pie and Mash</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/11.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-beer"></em>
+                            <span>For Drink</span>
+                        </div>
+                        <div class="food-name">Grilled razor clams at José</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/12.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-pagelines"></em>
+                            <span>Salads</span>
+                        </div>
+                        <div class="food-name">Bocca di Lupo</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/13.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-pagelines"></em>
+                            <span>Salads</span>
+                        </div>
+                        <div class="food-name">Baby gem Salad</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/14.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-cutlery"></em>
+                            <span>Dessert</span>
+                        </div>
+                        <div class="food-name">Opera Tavern</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/15.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-cutlery"></em>
+                            <span>Pasta</span>
+                        </div>
+                        <div class="food-name">To Die for Crock Pot Roast</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-4 menu-block">
+                    <img src="../images/food/16.jpg" alt="">
+                    <div>
+                        <div class="position">
+                            <em class="glyph fa-fire"></em>
+                            <span>Hot</span>
+                        </div>
+                        <div class="food-name">Grilled Pork Chop</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </div>
+            </div>
+            <a class="more-food" href="">
+                <em class="glyph fa-repeat"></em>
+                <span>show other dishes</span>
+            </a>
+        </section>
+        <!--  //MENU  -->
+
+        <!--  MENU POPUP  -->
+        <section id="popup" class="popup">
+            <div class="clearfix">
+                <article class="col-lg-6 col-md-6 col-sm-6">
+                    <img src="../images/food/big/1.jpg" alt="">
+                </article>
+                <article class="col-lg-6 col-md-6 col-sm-6">
+                    <div class="details-wrapper">
+                        <div class="position">
+                            <em class="glyph fa-pagelines"></em>
+                            <span>Salads</span>
+                        </div>
+                        <div class="food-name">To Die for Crock Pot Roast</div>
+                        <div class="price">$64.99</div>
+                        <p class="food-details mini">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia qui ratione voluptatem.</p>
+                    </div>
+                </article>
+                <a href="" class="button glyph prev fa-angle-left"></a>
+                <a href="" class="button close-button">Close</a>
+                <a href="" class="button glyph next fa-angle-right"></a>
+            </div>
+        </section>
+        <!--  //MENU POPUP  -->
+
+        <!--  ACHIEVMENT  -->
+        <section class="achievement images-bg animate">
+            <div class="container">
+                <div class="row">
+                    <article class="col-lg-3 col-md-3 col-sm-3 achievement-block">
+                        <span class="calc" data-to="1845">0</span>
+                        <div>COFFEE CUPS SOLD</div>
+                    </article>
+                    <article class="col-lg-3 col-md-3 col-sm-3 achievement-block">
+                        <span class="calc" data-to="345">0</span>
+                        <div>REGULAR CUSTOMERS</div>
+                    </article>
+                    <article class="col-lg-3 col-md-3 col-sm-3 achievement-block">
+                        <span class="calc" data-to="648">0</span>
+                        <div>MUFFINS BAKED</div>
+                    </article>
+                    <article class="col-lg-3 col-md-3 col-sm-3 achievement-block">
+                        <span class="calc" data-to="74">0</span>
+                        <div>SUCCESSFUL PARTIES</div>
+                    </article>
+                </div>
+            </div>
+            <img src="../images/achievement/1.jpg" alt="">
+        </section>
+        <!--  //ACHIEVMENT  -->
+
+        <!--  EVENTS  -->
+        <section id="events" class="events animate">
+            <div class="container">
+                <div class="flexslider">
+                    <ul class="slides">
+                        <li>
+                            <div class="title bottom">
+                                <div>today from 20 pm</div>
+                                Valentines Party
+                            </div>
+                            <div class="dot"></div>
+                            <p class="mini">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse pulvinar est eget odio porttitor molestie. Vestibulum id dui quis erat vehicula pulvinar. Duis eu felis justo, vitae viverra dui. Pellentesque venenatis mi vel sapien adipiscing venenatis.</p>
+                            <a class="button slide-page" href="#contacts">
+                                <span>welcome</span>
+                                <span>Book a table</span>
+                            </a>
+                        </li>
+                        <li>
+                            <div class="title bottom">
+                                <div>Monday from 14 pm</div>
+                                Hollydays
+                            </div>
+                            <div class="dot"></div>
+                            <p class="mini">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse pulvinar est eget odio porttitor molestie. Vestibulum id dui quis erat vehicula pulvinar. Duis eu felis justo, vitae viverra dui. Pellentesque </p>
+                            <a class="button slide-page" href="#contacts">
+                                <span>welcome</span>
+                                <span>Book a table</span>
+                            </a>
+                        </li>
+                        <li>
+                            <div class="title bottom">
+                                <div>Friday from 19 pm</div>
+                                Birthday Party
+                            </div>
+                            <div class="dot"></div>
+                            <p class="mini">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse pulvinar est eget odio porttitor molestie. Vestibulum id dui quis erat vehicula pulvinar. Duis eu felis justo, vitae viverra dui. Pellentesque venenatis mi vel sapien adipiscing venenatis</p>
+                            <a class="button slide-page" href="#contacts">
+                                <span>welcome</span>
+                                <span>Book a table</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!--  //EVENTS  -->
+
+        <!--  RESERVATION  -->
+        <section id="reservation" class="reservation animate">
+            <div class="clearfix">
+                <div class="col-lg-3 col-md-3 col-sm-6 reservation-block">
+                    <a href="../images/reservation/big/1.jpg">
+                        <img src="../images/reservation/1.jpg" alt="">
+                        <span>
+                            <em class="glyph fa-search"></em>
+                        </span>
+                    </a>                    
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-6 reservation-block">
+                    <a href="../images/reservation/big/2.jpg">
+                        <img src="../images/reservation/2.jpg" alt="">
+                        <span>
+                            <em class="glyph fa-search"></em>
+                        </span>
+                    </a>                    
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-6 reservation-block">
+                    <a href="../images/reservation/big/3.jpg">
+                        <img src="../images/reservation/3.jpg" alt="">
+                        <span>
+                            <em class="glyph fa-search"></em>
+                        </span>
+                    </a>                    
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-6 reservation-block">
+                    <a href="../images/reservation/big/4.jpg">
+                        <img src="../images/reservation/4.jpg" alt="">
+                        <span>
+                            <em class="glyph fa-search"></em>
+                        </span>
+                    </a>                    
+                </div>
+        </section>
+        <!--  //RESERVATION  -->
+
+        <!--  COMMENT  -->
+        <section class="comment animate">
+            <div class="container">
+                <div class="flexslider">
+                    <ul class="slides">
+                        <li>
+                            <em>“</em>
+                            <div class="block-title">Mary & Frank, Los Angeles</div>
+                            <div class="dot"></div>
+                            <p class="mini">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse pulvinar est eget odio porttitor molestie. </p>                        
+                        </li>
+                        <li>
+                            <em>“</em>
+                            <div class="block-title">Andre & Monika, New York</div>
+                            <div class="dot"></div>
+                            <p class="mini">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse pulvinar est eget odio porttitor molestie. </p>                        
+                        </li>
+                        <li>
+                            <em>“</em>
+                            <div class="block-title">Stiv & Anna, Detroit</div>
+                            <div class="dot"></div>
+                            <p class="mini">Dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse pulvinar est eget odio porttitor molestie. </p>                        
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!--  //COMMENT  -->
+
+        <!--  CONTACTS  -->
+        <section id="contacts" class="contacts images-bg animate">            
+            <div class="container">
+                <div class="title">
+                    <div>come to us</div>
+                    Book a Table
+                </div>
+                <form id="ajax-contact-form" action="javascript:void(0);">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-4 col-sm-4">
+                            <input name="name" placeholder="Name" type="text">
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-4">
+                            <input name="email" id="email" placeholder="E-Mail" type="text">
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-4">
+                            <input name="phone" id="phone" placeholder="Phone" type="text">
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-4">
+                            <input name="amount" id="amount" placeholder="Guests (Amount)" type="text">
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-4">
+                            <input name="date" id="date" placeholder="Date" type="text">
+                        </div>
+                        <div class="col-lg-4 col-md-4 col-sm-4">
+                            <input name="time" id="time" placeholder="Time" type="text">
+                        </div>
+                    </div>
+                    <a class="button" id="submit" href="">
+                        <span>welcome</span>
+                        <span>Book a table</span>
+                    </a>
+                </form>
+            </div>
+            <img src="../images/contacts/1.jpg" alt="">
+        </section>
+        <!--  //CONTACTS  -->
+
+        <!--  BLOG  -->
+        <section class="blog">
+            <div class="container">
+                <div class="title">
+                    <div>News & articles</div>
+                    Restaurant Blog
+                </div>
+                <div class="row">
+                    <article class="col-lg-6 col-md-6 col-sm-6 blog-block">
+                        <span class="date">SEPTEMBER 29, 2014</span>
+                        <span class="label">FOOD</span>
+                        <a class="name" href="blog.html">Chef Favorite dishes</a>
+                        <p class="mini">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse pulvinar est eget odio porttitor molestie.</p>
+                    </article>
+                    <article class="col-lg-6 col-md-6 col-sm-6 blog-block">
+                        <span class="date">SEPTEMBER 29, 2014</span>
+                        <span class="label">FOOD</span>
+                        <a class="name" href="blog.html">choose the dishes</a>
+                        <p class="mini">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse pulvinar est eget odio porttitor molestie.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!--  //BLOG  -->
+        
+        <!--  FOOTER  -->
+        <footer class="footer">          
+            <div class="container">
+                <article class="opening">
+                    <div class="row">
+                        <strong>Opening Hours</strong>
+                        <div class="opening-hours">
+                            <span>Mondays</span>
+                            <div>10:00 - 22:00</div>
+                        </div>
+                        <div class="opening-hours">
+                            <span>Tuedays</span>
+                            <div>10:00 - 22:00</div>
+                        </div>
+                        <div class="opening-hours">
+                            <span>Wednesdays</span>
+                            <div>10:00 - 22:00</div>
+                        </div>
+                        <div class="opening-hours">
+                            <span>Thursdays</span>
+                            <div>10:00 - 22:00</div>
+                        </div>
+                        <div class="opening-hours">
+                            <span>Fridays</span>
+                            <div>10:00 - 22:00</div>
+                        </div>
+                        <div class="opening-hours">
+                            <span>Saturdays</span>
+                            <div>12:00 - 24:00</div>
+                        </div>
+                        <div class="opening-hours">
+                            <span>Sundays</span>
+                            <div>CLOSED</div>
+                        </div>
+                    </div>
+                </article>
+                <article class="address row">
+                    <div class="col-lg-4 col-md-4 col-sm-6">
+                        <div class="clearfix">
+                            <strong class="pull-left">Address</strong>
+                            <span>Restetro Restaurant<br>25 Bich St., New York, NY 10002<br><br></span>
+                            <a id="showMap" href="">SHOW ON THE MAP</a>
+                        </div>                    
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-6">
+                        <div class="clearfix">
+                            <strong class="pull-left">Phone</strong>
+                            <span class="phone">+1 234-242-9599</span>
+                        </div>       
+                        <div class="clearfix">
+                            <strong class="pull-left">E-mail</strong>
+                            <a href="">info@resteto.com</a>
+                        </div>                      
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-12">
+                        <div class="share-button">
+                            <a class="glyph fa-twitter" href=""></a>
+                            <a class="glyph fa-facebook" href=""></a>
+                            <a class="glyph fa-linkedin" href=""></a>
+                            <a class="glyph fa-pinterest" href=""></a>
+                            <a class="glyph fa-flickr" href=""></a>
+                        </div>
+                        <span>© Evatheme 2014 . All Rights Reserved.</span>
+                    </div>
+                </article>
+                <a href="#home" class="glyph fa-angle-up move-up slide-page"></a>
+            </div>
+        </footer>
+        <!--  //FOOTER  -->
+
+        <!--  MAP  -->
+        <div id="map" class="map clearfix"></div>
+        <!--  //MAP  -->
+
+        <!--  COLOR PICKER  --> 
+        <div class="color-picker">
+            <div class="picker-btn glyph fa-cog"></div>
+            <div class="pickerTitle">Style Switcher</div>            
+            <div class="pwrapper">
+                <!--  COLOR  --> 
+                <div class="pickersubTitle"> Color scheme </div>
+                <div data-color="turquoise" class="picker-turquoise color"></div>
+                <div data-color="purple" class="picker-purple color"></div>
+                <div data-color="pink" class="picker-pink color"></div>
+                <div data-color="green" class="picker-green color"></div>
+                <div data-color="yellow" class="picker-yellow color"></div>
+                <div data-color="red" class="picker-red color"></div>
+                <div data-color="blue" class="picker-blue color"></div>
+                <div data-color="lightgreen" class="picker-lightgreen color"></div>
+                <div data-color="lightred" class="picker-lightred color"></div>
+                <div class="clear nopick"></div>
+                <!--  //COLOR  --> 
+            </div>
+        </div>
+        <!--  //COLOR PICKER  --> 
+    </div>    
+
+<!--  JQUERY SCRIPT  --> 
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAaXCxqnCwD2cQ4RE_WuFfW0ECKkYBelhU&sensor=true"></script>
+<script type="text/javascript" src="../js/jquery/jquery.min.js"></script>
+<script type="text/javascript" src="../js/jquery/jquery.mb.YTPlayer.js"></script>
+<script type="text/javascript" src="../js/jquery/jquery.flexslider-min.js"></script>
+<script type="text/javascript" src="../js/jquery/jquery.parallax-1.1.3.js"></script>
+<script type="text/javascript" src="../js/jquery/jquery.countTo.js"></script>
+<script type="text/javascript" src="../js/jquery/jquery.scrollTo-min.js"></script>
+<script type="text/javascript" src="../js/jquery/jquery.magnific-popup.min.js"></script>
+<!--  //JQUERY SCRIPT  --> 
+
+<!--  BOOTSTRAP SCRIPT  --> 
+<script type="text/javascript" src="../js/bootstrap/bootstrap.min.js"></script>
+<!--  //BOOTSTRAP SCRIPT  --> 
+
+<!--  SITE SCRIPT  --> 
+<script type="text/javascript" src="../js/custom.script.js"></script>
+<!--  //SITE SCRIPT  --> 
+</body>
+</html>

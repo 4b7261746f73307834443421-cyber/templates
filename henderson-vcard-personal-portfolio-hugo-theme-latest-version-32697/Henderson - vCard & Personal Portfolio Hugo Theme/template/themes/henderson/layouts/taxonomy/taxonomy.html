@@ -1,0 +1,63 @@
+{{ define "main" }}
+{{ $paginator := .Paginator }}
+{{ $dateFormat := .Site.Params.dateFormat }}
+
+{{ "<!-- Section Taxonomy -->" | safeHTML }}
+<li class="visible">
+  <div class="content">
+
+    <section class="section-blog">
+
+        <div class="col-md-10">
+
+            <h2><i class="fa-solid fa-newspaper"></i>{{ i18n "taxonomyPageList" . }} <span>{{ .Title }}</span></h2>
+
+            <div class="blogContainer ajaxContainer isotope">
+
+              <div class="gutter-sizer"></div>
+
+                  {{ range .Paginator.Pages }}
+                  <article class="post-item">
+                    {{ if .Params.featureImage }}
+                      <div class="image-box">
+                        <a href="{{ .Permalink }}">
+                          <img src="{{ .Params.featureImage | absURL }}" alt="{{ .Title }}" />
+                        </a>
+                      </div>
+                    {{ end }}
+                    <h3 class="title">
+                      <a href="{{ .Permalink }}">{{ .Title }}</a>
+                    </h3>
+                    <div class="post-details">
+                      <div class="date"><i class="fa-solid fa-calendar-days"></i><span> {{ .PublishDate.Format $dateFormat }}</span></div>
+                      {{ if .Params.author }}<div class="author"><i class="fa-solid fa-user"></i> {{ i18n "authorBy" }} {{ .Params.author }}</div>{{ end }}
+                      {{ if .Params.categories }}<div class="category"><i class="fa-solid fa-folder-open"></i> {{ with (.GetTerms "categories") }}{{ range $i, $t := . }}{{ if $i }},&nbsp;{{ end }}<a href="{{ $t.Permalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}</div>{{ end }}
+                    </div>
+                    <div class="text">
+                        {{ .Summary }} &#8230;
+                    </div>
+                    <div class="button">
+                        <a href="{{ .Permalink }}">{{ i18n "readMore" }}</a>
+                    </div>
+                    
+                  </article>
+                  {{ end }}
+
+            </div>
+  
+            {{ if and (gt $paginator.TotalPages 1) ($paginator.HasNext) }}
+            <div class="load-more">
+              <a class="load-more-trigger" data-page="{{ $paginator.PageNumber }}" data-pages="{{ $paginator.TotalPages }}" data-next="{{ $paginator.Next.URL }}"><i class="fas fa-spinner fa-spin"></i><span>Load More</span></a>
+            </div>
+            {{ end }}
+     
+
+        </div>
+
+    </section>
+
+</div>
+</li>
+
+
+{{ end }}

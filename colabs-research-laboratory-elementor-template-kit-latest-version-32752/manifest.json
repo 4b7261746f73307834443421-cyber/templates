@@ -1,0 +1,1545 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Colabs",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/kitpro.site",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Service",
+            "screenshot": "screenshots\/service.jpg",
+            "source": "templates\/service.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/service\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact Us",
+            "screenshot": "screenshots\/contact-us.jpg",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Team",
+            "screenshot": "screenshots\/team.jpg",
+            "source": "templates\/team.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Faq",
+            "screenshot": "screenshots\/faq.jpg",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Career",
+            "screenshot": "screenshots\/career.jpg",
+            "source": "templates\/career.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/career\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404",
+            "screenshot": "screenshots\/404.jpg",
+            "source": "templates\/404.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/404\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact-Metform",
+            "screenshot": "screenshots\/contact-metform.jpg",
+            "source": "templates\/contact-metform.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/contact-metform\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Newsletter-Metform",
+            "screenshot": "screenshots\/newsletter-metform.jpg",
+            "source": "templates\/newsletter-metform.json",
+            "preview_url": "https:\/\/kitpro.site\/colabs\/template-kit\/newsletter-metform\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.6.2",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Jeg Elementor Kit",
+            "version": "2.5.10",
+            "file": "jeg-elementor-kit\/jeg-elementor-kit.php",
+            "author": "Jegtheme"
+        },
+        {
+            "name": "Elementor Header & Footer Builder",
+            "version": "1.6.9",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force, Nikhil Chavan"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.2.1",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.7.2",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        }
+    ],
+    "images": [
+        {
+            "filename": "ele10.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/ele10.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 10841,
+            "dimensions": [
+                538,
+                569
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "ele11.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/ele11.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 2261,
+            "dimensions": [
+                76,
+                76
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "ele6.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/ele6.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 2665,
+            "dimensions": [
+                238,
+                194
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "laboratory-2021-12-09-19-51-19-utc.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/laboratory-2021-12-09-19-51-19-utc.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 128382,
+            "dimensions": [
+                745,
+                801
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "laboratory-2021-12-09-19-51-19-utc.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/laboratory-2021-12-09-19-51-19-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 132854,
+            "dimensions": [
+                745,
+                801
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "closeup-shot-of-microscope-on-the-table-with-other-2022-11-09-15-04-35-utc-copy.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/closeup-shot-of-microscope-on-the-table-with-other-2022-11-09-15-04-35-utc-copy-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 171693,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "Bioinformatics.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/Bioinformatics.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 14753,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "Asset-3.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/Asset-3.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 2824,
+            "dimensions": [
+                158,
+                178
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "Asset-5.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/Asset-5.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 1836,
+            "dimensions": [
+                114,
+                134
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "Asset-7.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/Asset-7.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 7106,
+            "dimensions": [
+                190,
+                182
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "Asset-8.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/Asset-8.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 2205,
+            "dimensions": [
+                186,
+                162
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "Asset-9.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/Asset-9.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 3559,
+            "dimensions": [
+                193,
+                186
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "Asset-10.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/Asset-10.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 6985,
+            "dimensions": [
+                222,
+                178
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "Asset-11.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/Asset-11.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 4771,
+            "dimensions": [
+                172,
+                147
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "high-angle-view-of-multiracial-group-of-scientists-2022-12-16-19-23-43-utc-copy.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/high-angle-view-of-multiracial-group-of-scientists-2022-12-16-19-23-43-utc-copy.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 149770,
+            "dimensions": [
+                753,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "high-angle-view-of-multiracial-group-of-scientists-2022-12-16-19-23-43-utc-copy-z.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/high-angle-view-of-multiracial-group-of-scientists-2022-12-16-19-23-43-utc-copy-z.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 214086,
+            "dimensions": [
+                753,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "laboratory-glassware-2021-09-24-04-04-31-utc-copy.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/laboratory-glassware-2021-09-24-04-04-31-utc-copy-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 132746,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "ele-1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/ele-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 6866,
+            "dimensions": [
+                353,
+                277
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "ele2-1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/ele2-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 7536,
+            "dimensions": [
+                365,
+                294
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "24-Microscope-copy.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/24-Microscope-copy.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                }
+            ],
+            "filesize": 9235,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "A.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/A.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                }
+            ],
+            "filesize": 96694,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "01-Chemistry-copy.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/01-Chemistry-copy.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                }
+            ],
+            "filesize": 9532,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "d.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/d.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                }
+            ],
+            "filesize": 109692,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "15-First-aid-kit-copy.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/15-First-aid-kit-copy.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                }
+            ],
+            "filesize": 6694,
+            "dimensions": [
+                512,
+                512
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "c.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/c.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                }
+            ],
+            "filesize": 127039,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "hex2.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/hex2-800x717.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                }
+            ],
+            "filesize": 37349,
+            "dimensions": [
+                1024,
+                918
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Acanthus-black-white-02-copy.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/Acanthus-black-white-02-copy-800x800.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 102379,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "p2.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/p2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 119123,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "p1.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/p1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 118160,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "p3.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/p3.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 123358,
+            "dimensions": [
+                800,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "scientist-in-lab-2021-09-02-10-31-12-utc-copy.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/scientist-in-lab-2021-09-02-10-31-12-utc-copy-800x548.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 207450,
+            "dimensions": [
+                1300,
+                890
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "laboratory-2021-12-09-19-51-01-utc-copyb.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/laboratory-2021-12-09-19-51-01-utc-copyb.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 123720,
+            "dimensions": [
+                800,
+                534
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "laboratory-2021-12-09-19-51-01-utc-copy.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/laboratory-2021-12-09-19-51-01-utc-copy-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 174698,
+            "dimensions": [
+                1200,
+                801
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "ele4-1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/ele4-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 6407,
+            "dimensions": [
+                335,
+                232
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "ele8.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/ele8.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 1952,
+            "dimensions": [
+                242,
+                257
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "people-working-in-the-laboratory-2022-01-12-04-37-56-utc-copy.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/people-working-in-the-laboratory-2022-01-12-04-37-56-utc-copy-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 164825,
+            "dimensions": [
+                1300,
+                867
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "science-tablet-and-portrait-of-a-male-scientist-d-2023-01-10-23-24-49-utc-copy.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/science-tablet-and-portrait-of-a-male-scientist-d-2023-01-10-23-24-49-utc-copy-800x543.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service.json",
+                    "name": "Service"
+                }
+            ],
+            "filesize": 170122,
+            "dimensions": [
+                1200,
+                814
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "portrait-of-a-senior-scientist-standing-with-his-a-2022-10-06-03-15-30-utc-copy.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/portrait-of-a-senior-scientist-standing-with-his-a-2022-10-06-03-15-30-utc-copy-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 114338,
+            "dimensions": [
+                1200,
+                801
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "smiling-caucasian-mature-man-scientist-or-doctor-t-2021-12-09-05-01-03-utc-copy.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/smiling-caucasian-mature-man-scientist-or-doctor-t-2021-12-09-05-01-03-utc-copy-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 191373,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "pp2-1.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/pp2-1-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 122133,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "pp3.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/pp3-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 181608,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "pp1-1.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/pp1-1-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 140743,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "pp4.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/pp4-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 109960,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "pp9.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/pp9-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 198292,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "pp5.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/pp5-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 89602,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "pp6.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/pp6-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 99989,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "portrait-of-scientist-man-smiling-at-camera-sittin-2021-08-29-21-51-42-utc-copy.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/portrait-of-scientist-man-smiling-at-camera-sittin-2021-08-29-21-51-42-utc-copy-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                }
+            ],
+            "filesize": 163396,
+            "dimensions": [
+                1200,
+                675
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "health-care-researchers-working-in-life-science-la-2022-12-16-02-53-56-utc-copy.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/health-care-researchers-working-in-life-science-la-2022-12-16-02-53-56-utc-copy-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 200167,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "health-care-researchers-working-in-life-science-la-2022-12-16-02-57-39-utc-copy.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/health-care-researchers-working-in-life-science-la-2022-12-16-02-57-39-utc-copy-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/career.json",
+                    "name": "Career"
+                }
+            ],
+            "filesize": 120328,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "research-on-vaccine-for-coronavirus-treatment-2022-12-16-11-10-18-utc-copy.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/research-on-vaccine-for-coronavirus-treatment-2022-12-16-11-10-18-utc-copy-800x400.jpg",
+            "templates": [
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 191898,
+            "dimensions": [
+                1200,
+                600
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "laboratory-glassware-2021-09-24-04-04-31-utc-copy-1.jpg",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/laboratory-glassware-2021-09-24-04-04-31-utc-copy-1-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                }
+            ],
+            "filesize": 132746,
+            "dimensions": [
+                1200,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "logo3-1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/logo3-1.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 19810,
+            "dimensions": [
+                583,
+                194
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        },
+        {
+            "filename": "logo4-1.png",
+            "thumbnail_url": "https:\/\/kitpro.site\/colabs\/wp-content\/uploads\/sites\/139\/2023\/01\/logo4-1.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 13842,
+            "dimensions": [
+                583,
+                194
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/B6PCNZQDAV"
+        }
+    ]
+}

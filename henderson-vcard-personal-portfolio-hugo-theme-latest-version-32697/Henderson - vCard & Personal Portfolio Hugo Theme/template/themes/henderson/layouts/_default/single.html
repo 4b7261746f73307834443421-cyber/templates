@@ -1,0 +1,35 @@
+{{ define "main" }}
+
+{{ $builder := .Params.builder }}
+{{ $page := . }}
+
+{{ if $builder }}
+
+{{ range $section := .Params.sections }}
+
+{{ $partialPath := $section | printf "partials/%s.html" }}
+{{ if templates.Exists ( $partialPath ) }}
+  {{ partial $partialPath $page }}
+{{ end }}
+
+{{ end }}
+
+{{ else }}
+
+{{ "<!-- page -->" | safeHTML }}
+
+<li class="visible">
+
+  <div class="content">
+      <div class="col-md-10">
+        <div class="heading-box">
+          <h2>{{ .Title }}</h2>
+        </div>
+        {{ .Content }}
+      </div>
+  </div>
+
+</li>
+
+{{ end }}
+{{ end }}

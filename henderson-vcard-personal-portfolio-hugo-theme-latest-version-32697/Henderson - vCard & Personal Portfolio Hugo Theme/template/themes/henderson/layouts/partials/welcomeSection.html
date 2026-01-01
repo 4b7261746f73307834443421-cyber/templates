@@ -1,0 +1,34 @@
+{{ with .Site.Data.vcard.welcome }}
+{{ if .enable }}
+
+{{ "<!-- Section Welcome -->" | safeHTML }}
+<li class="visible">
+  <div class="content">
+
+    <section class="section-welcome">
+
+      <div class="profile">
+        <div class="welcome">
+              <div class="hello">
+                  <h1>{{ .hello }}</h1>
+                  <div class="name">{{ .name }}</div>
+              </div>
+              <h2>{{ .signature }}</h2>
+              {{ .text | safeHTML }}
+
+            <div class="personal-info">
+              {{ range .items }}
+              <div class="item-info"><i class="{{ .icon }}"></i>{{ .title }}</div>
+              {{ end }}
+            </div>
+
+          </div>
+      </div>
+
+    </section>
+     
+  </div>
+</li>
+
+{{ end }}
+{{ end }}

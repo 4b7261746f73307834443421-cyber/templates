@@ -1,0 +1,879 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Mebel - Pottery & Ceramic Studio Elementor Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm Register Form",
+            "screenshot": "screenshots\/metform-register-form.jpg",
+            "source": "templates\/metform-register-form.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/metform-register-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm Newsletter Form",
+            "screenshot": "screenshots\/metform-newsletter-form.jpg",
+            "source": "templates\/metform-newsletter-form.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/metform-newsletter-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm Join Class Form",
+            "screenshot": "screenshots\/metform-join-class-form.jpg",
+            "source": "templates\/metform-join-class-form.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/metform-join-class-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "MetForm Contact Form",
+            "screenshot": "screenshots\/metform-contact-form.jpg",
+            "source": "templates\/metform-contact-form.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/metform-contact-form\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-contact",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404",
+            "screenshot": "screenshots\/404.jpg",
+            "source": "templates\/404.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/404\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQ",
+            "screenshot": "screenshots\/faq.jpg",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.jpg",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/single-post\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/blog\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Mentor",
+            "screenshot": "screenshots\/mentor.jpg",
+            "source": "templates\/mentor.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/mentor\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Portfolio",
+            "screenshot": "screenshots\/portfolio.jpg",
+            "source": "templates\/portfolio.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/portfolio\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Detail Class",
+            "screenshot": "screenshots\/detail-class.jpg",
+            "source": "templates\/detail-class.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/detail-class\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Class",
+            "screenshot": "screenshots\/class.jpg",
+            "source": "templates\/class.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/class\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/themekit.strealstudio.com\/mebel\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor",
+            "version": "3.10.0",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.8.0",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.2.1",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Sticky Header Effects for Elementor",
+            "version": "1.5.5",
+            "file": "sticky-header-effects-for-elementor\/sticky-header-effects-for-elementor.php",
+            "author": "Rwattner"
+        },
+        {
+            "name": "Elementor Header & Footer Builder",
+            "version": "1.6.13",
+            "file": "header-footer-elementor\/header-footer-elementor.php",
+            "author": "Brainstorm Force, Nikhil Chavan"
+        },
+        {
+            "name": "Premium Addons for Elementor",
+            "version": "4.9.46",
+            "file": "premium-addons-for-elementor\/premium-addons-for-elementor.php",
+            "author": "Leap13"
+        }
+    ],
+    "images": [
+        {
+            "filename": "Logo-white.png",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/Logo-white.png",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 843,
+            "dimensions": [
+                112,
+                40
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "Logo-1.png",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/Logo-1.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 857,
+            "dimensions": [
+                112,
+                40
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": "#"
+        },
+        {
+            "filename": "young-potter-working-on-pottery-wheel-in-workshop-e1674802901424.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/young-potter-working-on-pottery-wheel-in-workshop-e1674802901424-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/404.json",
+                    "name": "404"
+                },
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                },
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 79763,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-Q6HQ4KM"
+        },
+        {
+            "filename": "two-young-people-in-pottery-workshop-side-view-e1674802896682.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/two-young-people-in-pottery-workshop-side-view-e1674802896682-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 94523,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-EGPSTS7"
+        },
+        {
+            "filename": "making-jug-no-the-pottery-wheel-e1674802906831.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/making-jug-no-the-pottery-wheel-e1674802906831-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 77588,
+            "dimensions": [
+                1000,
+                668
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-UJRAT7R"
+        },
+        {
+            "filename": "shaping-wet-clay-on-pottery-wheel-e1674802942852.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/shaping-wet-clay-on-pottery-wheel-e1674802942852-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/mentor.json",
+                    "name": "Mentor"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/detail-class.json",
+                    "name": "Detail Class"
+                },
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 85540,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-HTSMZ4V"
+        },
+        {
+            "filename": "a-young-woman-makes-dishes-in-a-pottery-e1674802936766.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/a-young-woman-makes-dishes-in-a-pottery-e1674802936766-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faq.json",
+                    "name": "FAQ"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                },
+                {
+                    "source": "templates\/detail-class.json",
+                    "name": "Detail Class"
+                },
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 83163,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-G277K5S"
+        },
+        {
+            "filename": "process-of-creating-a-clay-cup-in-pottery-workshop-e1674802924958.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/process-of-creating-a-clay-cup-in-pottery-workshop-e1674802924958-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/detail-class.json",
+                    "name": "Detail Class"
+                },
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 115583,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-86JRWKQ"
+        },
+        {
+            "filename": "couple-in-pottery-studio-e1674802919764.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/couple-in-pottery-studio-e1674802919764-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 115746,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-CLQFWJD"
+        },
+        {
+            "filename": "making-clay-jug-with-pottery-wheel-e1674802914458.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/making-clay-jug-with-pottery-wheel-e1674802914458-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                },
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 70943,
+            "dimensions": [
+                1000,
+                668
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-FRJYSEU"
+        },
+        {
+            "filename": "people-creating-pottery-in-studio-e1674802930209.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/people-creating-pottery-in-studio-e1674802930209-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/mentor.json",
+                    "name": "Mentor"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 119668,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-YB4A92L"
+        },
+        {
+            "filename": "ceramic-artist-painting-exterior-surface-of-pottery-piece-e1674802842746.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/ceramic-artist-painting-exterior-surface-of-pottery-piece-e1674802842746-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/mentor.json",
+                    "name": "Mentor"
+                }
+            ],
+            "filesize": 91569,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-B6MT9LY"
+        },
+        {
+            "filename": "female-potter-making-pot-e1674802836319.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/female-potter-making-pot-e1674802836319-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/mentor.json",
+                    "name": "Mentor"
+                }
+            ],
+            "filesize": 113413,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-DVM8ZMM"
+        },
+        {
+            "filename": "young-woman-making-clay-pot-in-pottery-workshop--e1674802828890.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/young-woman-making-clay-pot-in-pottery-workshop--e1674802828890-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/mentor.json",
+                    "name": "Mentor"
+                }
+            ],
+            "filesize": 96759,
+            "dimensions": [
+                1000,
+                668
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-M8ZM3KR"
+        },
+        {
+            "filename": "creative-young-woman-artist-molding-clay-on-pottery-wheel-workshop-in-ceramic-studio-e1674802822650.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/creative-young-woman-artist-molding-clay-on-pottery-wheel-workshop-in-ceramic-studio-e1674802822650-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/mentor.json",
+                    "name": "Mentor"
+                }
+            ],
+            "filesize": 103155,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-24UNKNH"
+        },
+        {
+            "filename": "pottery-designer-smiling-to-phone-camera-during-work-on-wheel-e1674802809135.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/pottery-designer-smiling-to-phone-camera-during-work-on-wheel-e1674802809135-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/mentor.json",
+                    "name": "Mentor"
+                }
+            ],
+            "filesize": 99278,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-EH49YKY"
+        },
+        {
+            "filename": "painting-clay-pot-in-workshop-e1674802816574.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/painting-clay-pot-in-workshop-800x1199.jpg",
+            "templates": [
+                {
+                    "source": "templates\/mentor.json",
+                    "name": "Mentor"
+                }
+            ],
+            "filesize": 88262,
+            "dimensions": [
+                668,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-BQSQMWB"
+        },
+        {
+            "filename": "making-pottery-e1674802862645.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/making-pottery-e1674802862645-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                },
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                }
+            ],
+            "filesize": 71739,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-5NYTL76"
+        },
+        {
+            "filename": "creative-afro-american-young-woman-artist-molding-clay-on-pottery-wheel-workshop-in-ceramic-studio-e1674802849489.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/creative-afro-american-young-woman-artist-molding-clay-on-pottery-wheel-workshop-in-ceramic-studio-e1674802849489-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                }
+            ],
+            "filesize": 92646,
+            "dimensions": [
+                1000,
+                667
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-H8NP8XA"
+        },
+        {
+            "filename": "pottery-and-pottery-made-of-clay-handwork-e1674802871896.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/pottery-and-pottery-made-of-clay-handwork-e1674802871896-800x534.jpg",
+            "templates": [
+                {
+                    "source": "templates\/portfolio.json",
+                    "name": "Portfolio"
+                },
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                }
+            ],
+            "filesize": 108404,
+            "dimensions": [
+                1000,
+                668
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-WQZFJBA"
+        },
+        {
+            "filename": "stylish-man-e1674802891574.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/stylish-man-e1674802891574-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 93233,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-4N6J76M"
+        },
+        {
+            "filename": "happy-senior-man-pointing-at-the-camera-e1674802885945.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/happy-senior-man-pointing-at-the-camera-e1674802885945-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 182940,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-9HYMX76"
+        },
+        {
+            "filename": "young-man-with-jean-jacket-and-cap-e1674802880386.jpg",
+            "thumbnail_url": "https:\/\/themekit.strealstudio.com\/mebel\/wp-content\/uploads\/sites\/14\/2022\/12\/young-man-with-jean-jacket-and-cap-e1674802880386-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/class.json",
+                    "name": "Class"
+                },
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 90250,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PBG8S54"
+        }
+    ]
+}

@@ -1,0 +1,110 @@
+{{ with .Site.Data.vcard.about }}
+{{ if .enable }}
+
+{{ "<!-- Section About -->" | safeHTML }}
+<li>
+  <div class="content">
+
+    <section class="section-about">
+
+          <div class="col-md-10">
+
+            <div class="about">
+
+              <h2><i class="{{ .icon }}"></i>{{ .title }} <span>{{ .suffixTitle }}</span></h2>
+            
+              <div class="row gx-5">
+
+                <div class="col-md-6">
+                    <div class="about-info">
+                    <h3 class="title-section">{{ .subTitle1 }} <span>{{ .suffixSubTitle1 }}</span></h3>
+                    <ul>
+                      {{ range .aboutItems }}
+                      <li><span><i class="{{ .icon }}"></i> {{ .title }}</span><label>{{ .text }}</label></li>
+                      {{ end }}
+                    </ul>
+                    {{ .aboutText | safeHTML }}
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                  
+                  <h3 class="title-section">{{ .subTitle2 }} <span>{{ .suffixSubTitle2 }}</span></h3>
+                
+                  <div class="skills">
+                    {{ range .skills }}
+                      <div class="skillbar" data-percent="{{ .percent }}">
+                        <div class="skillbar-title"><span>{{ .title }}</span></div>
+                        <div class="skillbar-bar"></div>
+                        <div class="skill-bar-percent">{{ .percent }}</div>
+                      </div>
+                    {{ end }}  
+
+                  </div>
+                </div>
+
+              </div>
+
+              <div class="download-info">
+                <a href="{{ .buttonUrl }}" class="btn-download">{{ .buttonTitle }}  <i class="{{ .buttonIcon }}"></i></a>
+              </div>
+
+          </div>
+
+          <div class="experience">
+            <h3 class="title-section">{{ .subTitle3 }} <span>{{ .suffixSubTitle3 }}</span></h3>
+             {{ .experienceText | safeHTML }}
+             <div class="row gy-5">
+              {{ range .experience }}
+                <div class="col-md-3">
+                  <div class="icon">
+                      <i class="{{ .icon }}"></i>
+                  </div>
+                  <h4>{{ .title }}</h4>
+                  <div class="timer"><span class="number" data-speed="5000" data-refresh-interval="60" data-from="0" data-to="{{ .number }}">{{ .number }}</span></div>
+                </div>
+             {{ end }}
+             </div>
+          </div>
+
+          <div class="hobbies">
+            <h3 class="title-section">{{ .subTitle4 }} <span>{{ .suffixSubTitle4 }}</span></h3>
+            {{ .hobbiesText | safeHTML }}
+            <div class="row gy-5">
+              {{ range .hobbies }}
+              <div class="col-md-3">
+                <div class="icon">
+                    <i class="{{ .icon }}"></i>
+                </div>
+                <h4>{{ .title }}</h4>
+              </div>
+              {{ end }}
+            </div>
+          </div>
+
+          <div class="services">        
+           <h3 class="title-section">{{ .subTitle5 }} <span>{{ .suffixSubTitle5 }}</span></h3>
+           {{ .servicesText | safeHTML }}
+            <div class="row">
+              {{ range .services }}
+                <div class="col-md-6">
+                  <div class="services-box">
+                    <div class="icon">
+                      <i class="{{ .icon }}"></i>
+                    </div>
+                    <h4>{{ .title }}</h4>
+                    <div class="line"><span></span></div>
+                    {{ .text | safeHTML }}
+                  </div>
+                </div>  
+              {{ end }}
+            </div>
+          </div>
+
+    </section>
+
+</div>
+</li>
+
+{{ end }}
+{{ end }}

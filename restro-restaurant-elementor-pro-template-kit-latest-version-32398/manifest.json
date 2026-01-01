@@ -1,0 +1,1743 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Restro- Restaurant Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/?elementor_library=header",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/?elementor_library=footer",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Search Result",
+            "screenshot": "screenshots\/search-result.jpg",
+            "source": "templates\/search-result.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/?elementor_library=search-result",
+            "type": "archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-search",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "archive",
+                "elementor_pro_conditions": [
+                    "include\/archive\/search"
+                ],
+                "additional_template_information": [
+                    "This is a \"Archive\" template for Elementor Pro.",
+                    "This template will display on: Search Results."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Archive",
+            "screenshot": "screenshots\/archive.jpg",
+            "source": "templates\/archive.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/?elementor_library=elementor-archive-1003",
+            "type": "archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-blog",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "archive",
+                "elementor_pro_conditions": [
+                    "include\/archive"
+                ],
+                "additional_template_information": [
+                    "This is a \"Archive\" template for Elementor Pro.",
+                    "This template will display on: All Archives."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.jpg",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/?elementor_library=elementor-single-post-1037",
+            "type": "single-post",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "single-post",
+                "elementor_pro_conditions": [
+                    "include\/singular\/post"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single Post\" template for Elementor Pro.",
+                    "This template will display on: Posts."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Error 404",
+            "screenshot": "screenshots\/error-404.jpg",
+            "source": "templates\/error-404.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/?elementor_library=elementor-error-404-1044",
+            "type": "error-404",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "error-404",
+                "elementor_pro_conditions": [
+                    "include\/singular\/not_found404"
+                ],
+                "additional_template_information": [
+                    "This is a \"Error 404\" template for Elementor Pro.",
+                    "This template will display on: 404 Page."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Products Archive",
+            "screenshot": "screenshots\/products-archive.jpg",
+            "source": "templates\/products-archive.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/?elementor_library=elementor-products-archive-1060",
+            "type": "product-archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "archive-product",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "product-archive",
+                "elementor_pro_conditions": [
+                    "include\/product_archive"
+                ],
+                "additional_template_information": [
+                    "This is a \"Product Archive\" template for Elementor Pro.",
+                    "This template will display on: All Product Archives."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Single Product",
+            "screenshot": "screenshots\/single-product.jpg",
+            "source": "templates\/single-product.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/?elementor_library=elementor-single-product-1086",
+            "type": "product",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-product",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "product",
+                "elementor_pro_conditions": [
+                    "include\/product"
+                ],
+                "additional_template_information": [
+                    "This is a \"Product\" template for Elementor Pro.",
+                    "This template will display on: Products."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Cart",
+            "screenshot": "screenshots\/cart.jpg",
+            "source": "templates\/cart.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/cart\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Checkout",
+            "screenshot": "screenshots\/checkout.jpg",
+            "source": "templates\/checkout.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/checkout\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Myaccount",
+            "screenshot": "screenshots\/myaccount.jpg",
+            "source": "templates\/myaccount.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/myaccount\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Coming soon",
+            "screenshot": "screenshots\/coming-soon.jpg",
+            "source": "templates\/coming-soon.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/coming-soon\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Menu",
+            "screenshot": "screenshots\/menu.jpg",
+            "source": "templates\/menu.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/menu\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Chef",
+            "screenshot": "screenshots\/chef.jpg",
+            "source": "templates\/chef.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/chef\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Careers",
+            "screenshot": "screenshots\/careers.jpg",
+            "source": "templates\/careers.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/careers\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Career Detail",
+            "screenshot": "screenshots\/career-detail.jpg",
+            "source": "templates\/career-detail.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/career-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Faq",
+            "screenshot": "screenshots\/faq.jpg",
+            "source": "templates\/faq.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/faq\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Testimonials",
+            "screenshot": "screenshots\/testimonials.jpg",
+            "source": "templates\/testimonials.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/testimonials\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Gallery",
+            "screenshot": "screenshots\/gallery.jpg",
+            "source": "templates\/gallery.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/gallery\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Reservation",
+            "screenshot": "screenshots\/reservation.jpg",
+            "source": "templates\/reservation.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/reservation\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor Pro",
+            "version": "3.6.3",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.7.2",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.7.0",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "WooCommerce",
+            "version": "6.8.2",
+            "file": "woocommerce\/woocommerce.php",
+            "author": "Automattic"
+        }
+    ],
+    "images": [
+        {
+            "filename": "european-beautiful-female-chef-in-a-dark-restauran-2022-02-02-03-58-53-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/european-beautiful-female-chef-in-a-dark-restauran-2022-02-02-03-58-53-utc-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/search-result.json",
+                    "name": "Search Result"
+                },
+                {
+                    "source": "templates\/archive.json",
+                    "name": "Archive"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                },
+                {
+                    "source": "templates\/error-404.json",
+                    "name": "Error 404"
+                },
+                {
+                    "source": "templates\/products-archive.json",
+                    "name": "Products Archive"
+                },
+                {
+                    "source": "templates\/single-product.json",
+                    "name": "Single Product"
+                },
+                {
+                    "source": "templates\/cart.json",
+                    "name": "Cart"
+                },
+                {
+                    "source": "templates\/checkout.json",
+                    "name": "Checkout"
+                },
+                {
+                    "source": "templates\/myaccount.json",
+                    "name": "Myaccount"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                },
+                {
+                    "source": "templates\/career-detail.json",
+                    "name": "Career Detail"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 130818,
+            "dimensions": [
+                1040,
+                693
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "bg2.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/bg2-800x400.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 122960,
+            "dimensions": [
+                1600,
+                800
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "woman-in-restaurant-2021-09-24-03-28-30-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/woman-in-restaurant-2021-09-24-03-28-30-utc-800x1026.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/archive.json",
+                    "name": "Archive"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 171174,
+            "dimensions": [
+                922,
+                1182
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "shape-1-2.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/shape-1-2-800x362.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 291972,
+            "dimensions": [
+                1920,
+                868
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "chef-cook-portrait-2022-05-11-02-57-19-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/chef-cook-portrait-2022-05-11-02-57-19-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 116722,
+            "dimensions": [
+                736,
+                1103
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "7.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/7-800x473.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                }
+            ],
+            "filesize": 150756,
+            "dimensions": [
+                1920,
+                1134
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "bacon-cheeseburger-with-fries-and-open-bun-served-2022-03-29-07-03-47-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/bacon-cheeseburger-with-fries-and-open-bun-served-2022-03-29-07-03-47-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 125790,
+            "dimensions": [
+                760,
+                760
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "bruschetta-with-tomatoes-cheese-and-olive-tapenad-2022-02-02-03-55-48-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/bruschetta-with-tomatoes-cheese-and-olive-tapenad-2022-02-02-03-55-48-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 235029,
+            "dimensions": [
+                764,
+                764
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "canape-with-smoked-salmon-2021-08-26-15-42-01-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/canape-with-smoked-salmon-2021-08-26-15-42-01-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 160341,
+            "dimensions": [
+                739,
+                739
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "prawns-with-lemon-and-fresh-herbs-in-a-black-fryin-2021-08-27-17-57-46-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/prawns-with-lemon-and-fresh-herbs-in-a-black-fryin-2021-08-27-17-57-46-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 209954,
+            "dimensions": [
+                759,
+                759
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "pulled-pork-sandwich-2021-08-26-17-52-40-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/pulled-pork-sandwich-2021-08-26-17-52-40-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 133961,
+            "dimensions": [
+                750,
+                750
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "girl-photographing-food-in-a-restaurant-2021-08-26-16-53-47-utc1.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/girl-photographing-food-in-a-restaurant-2021-08-26-16-53-47-utc1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 108791,
+            "dimensions": [
+                758,
+                686
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "hand-adding-parsley-into-frying-pan-with-vegetable-2021-08-27-09-01-22-utc2.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/hand-adding-parsley-into-frying-pan-with-vegetable-2021-08-27-09-01-22-utc2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 120483,
+            "dimensions": [
+                758,
+                686
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "restaurant-chilling-out-classy-lifestyle-reserved-2021-08-27-00-01-03-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/restaurant-chilling-out-classy-lifestyle-reserved-2021-08-27-00-01-03-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 98255,
+            "dimensions": [
+                738,
+                738
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "food4.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/food4.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 139894,
+            "dimensions": [
+                500,
+                459
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "food3.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/food3.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 151575,
+            "dimensions": [
+                500,
+                459
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "food1.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/food1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                }
+            ],
+            "filesize": 190911,
+            "dimensions": [
+                500,
+                459
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "team-bg.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/team-bg-800x355.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/coming-soon.json",
+                    "name": "Coming soon"
+                }
+            ],
+            "filesize": 261578,
+            "dimensions": [
+                1600,
+                710
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "portrait-of-a-female-chef-with-fruit-2022-03-04-01-53-06-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/portrait-of-a-female-chef-with-fruit-2022-03-04-01-53-06-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                }
+            ],
+            "filesize": 96742,
+            "dimensions": [
+                734,
+                864
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "portrait-of-professional-chef-2021-09-24-04-04-31-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/portrait-of-professional-chef-2021-09-24-04-04-31-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                }
+            ],
+            "filesize": 72979,
+            "dimensions": [
+                734,
+                864
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "chef-2022-02-18-18-13-33-utc2.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/chef-2022-02-18-18-13-33-utc2.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                }
+            ],
+            "filesize": 81633,
+            "dimensions": [
+                734,
+                864
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "testimonial-1.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/testimonial-1-800x391.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 42256,
+            "dimensions": [
+                1432,
+                700
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "attractive-businesswoman-with-crossed-arms-smiling-2022-06-16-00-29-40-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/attractive-businesswoman-with-crossed-arms-smiling-2022-06-16-00-29-40-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/career-detail.json",
+                    "name": "Career Detail"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 164762,
+            "dimensions": [
+                798,
+                798
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "young-businessman-and-cellphone-2022-03-29-08-21-12-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/young-businessman-and-cellphone-2022-03-29-08-21-12-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/career-detail.json",
+                    "name": "Career Detail"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 93146,
+            "dimensions": [
+                697,
+                697
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "attractive-business-woman-working-at-his-laptop-2021-08-26-15-54-46-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/attractive-business-woman-working-at-his-laptop-2021-08-26-15-54-46-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/career-detail.json",
+                    "name": "Career Detail"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 111279,
+            "dimensions": [
+                792,
+                792
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "logo1-1.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/logo1-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                }
+            ],
+            "filesize": 2993,
+            "dimensions": [
+                147,
+                46
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "logo2-1.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/logo2-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                }
+            ],
+            "filesize": 2992,
+            "dimensions": [
+                109,
+                70
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "logo3-1.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/logo3-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                }
+            ],
+            "filesize": 3592,
+            "dimensions": [
+                180,
+                73
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "logo4-1.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/logo4-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                }
+            ],
+            "filesize": 3666,
+            "dimensions": [
+                161,
+                88
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "logo5-1.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/logo5-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                }
+            ],
+            "filesize": 2839,
+            "dimensions": [
+                224,
+                59
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "logo6-1.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/logo6-1.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                }
+            ],
+            "filesize": 2775,
+            "dimensions": [
+                166,
+                79
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "banner.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/banner-800x500.png",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/search-result.json",
+                    "name": "Search Result"
+                },
+                {
+                    "source": "templates\/archive.json",
+                    "name": "Archive"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                },
+                {
+                    "source": "templates\/error-404.json",
+                    "name": "Error 404"
+                },
+                {
+                    "source": "templates\/products-archive.json",
+                    "name": "Products Archive"
+                },
+                {
+                    "source": "templates\/single-product.json",
+                    "name": "Single Product"
+                },
+                {
+                    "source": "templates\/cart.json",
+                    "name": "Cart"
+                },
+                {
+                    "source": "templates\/checkout.json",
+                    "name": "Checkout"
+                },
+                {
+                    "source": "templates\/myaccount.json",
+                    "name": "Myaccount"
+                },
+                {
+                    "source": "templates\/menu.json",
+                    "name": "Menu"
+                },
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                },
+                {
+                    "source": "templates\/career-detail.json",
+                    "name": "Career Detail"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                },
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                },
+                {
+                    "source": "templates\/reservation.json",
+                    "name": "Reservation"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 471524,
+            "dimensions": [
+                1067,
+                667
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "chef-cooking-at-home-kitchen-2021-08-30-02-14-17-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/chef-cooking-at-home-kitchen-2021-08-30-02-14-17-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 117087,
+            "dimensions": [
+                734,
+                864
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "bg4.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/bg4-800x375.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/careers.json",
+                    "name": "Careers"
+                }
+            ],
+            "filesize": 178408,
+            "dimensions": [
+                960,
+                450
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo-restro_Mesa-de-trabajo-1.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/logo-restro_Mesa-de-trabajo-1.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                },
+                {
+                    "source": "templates\/coming-soon.json",
+                    "name": "Coming soon"
+                }
+            ],
+            "filesize": 6386,
+            "dimensions": [
+                400,
+                132
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "bg12.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/bg12.jpg",
+            "templates": [
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 43203,
+            "dimensions": [
+                600,
+                400
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "Wood-Board.H03.2k.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/Wood-Board.H03.2k.png",
+            "templates": [
+                {
+                    "source": "templates\/products-archive.json",
+                    "name": "Products Archive"
+                }
+            ],
+            "filesize": 353562,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "Table-And-Chair-For-Cafe.H03.2k.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/Table-And-Chair-For-Cafe.H03.2k.png",
+            "templates": [
+                {
+                    "source": "templates\/products-archive.json",
+                    "name": "Products Archive"
+                }
+            ],
+            "filesize": 338530,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "Soda-Machine.H03.2k.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/Soda-Machine.H03.2k.png",
+            "templates": [
+                {
+                    "source": "templates\/products-archive.json",
+                    "name": "Products Archive"
+                }
+            ],
+            "filesize": 456411,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "Dining-Set.H03.2k.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/Dining-Set.H03.2k.png",
+            "templates": [
+                {
+                    "source": "templates\/products-archive.json",
+                    "name": "Products Archive"
+                }
+            ],
+            "filesize": 158385,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "Cooking-Line.H03.2k.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/Cooking-Line.H03.2k.png",
+            "templates": [
+                {
+                    "source": "templates\/products-archive.json",
+                    "name": "Products Archive"
+                }
+            ],
+            "filesize": 250755,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "Chef-Hat.G03.2k.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/Chef-Hat.G03.2k.png",
+            "templates": [
+                {
+                    "source": "templates\/products-archive.json",
+                    "name": "Products Archive"
+                }
+            ],
+            "filesize": 227598,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "pizza.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/pizza-800x773.png",
+            "templates": [
+                {
+                    "source": "templates\/cart.json",
+                    "name": "Cart"
+                },
+                {
+                    "source": "templates\/checkout.json",
+                    "name": "Checkout"
+                },
+                {
+                    "source": "templates\/myaccount.json",
+                    "name": "Myaccount"
+                },
+                {
+                    "source": "templates\/faq.json",
+                    "name": "Faq"
+                },
+                {
+                    "source": "templates\/testimonials.json",
+                    "name": "Testimonials"
+                }
+            ],
+            "filesize": 835137,
+            "dimensions": [
+                841,
+                813
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "asian-successful-chef-in-the-kitchen-2021-08-26-19-52-25-utc.jpg",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/asian-successful-chef-in-the-kitchen-2021-08-26-19-52-25-utc.jpg",
+            "templates": [
+                {
+                    "source": "templates\/chef.json",
+                    "name": "Chef"
+                }
+            ],
+            "filesize": 96826,
+            "dimensions": [
+                734,
+                864
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/collections\/RDUSWXFAGQ"
+        },
+        {
+            "filename": "pizza1.png",
+            "thumbnail_url": "https:\/\/htmldesigntemplates.com\/cafeteria\/wp-content\/uploads\/sites\/17\/2022\/08\/pizza1.png",
+            "templates": [
+                {
+                    "source": "templates\/gallery.json",
+                    "name": "Gallery"
+                }
+            ],
+            "filesize": 585929,
+            "dimensions": [
+                617,
+                597
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        }
+    ]
+}
